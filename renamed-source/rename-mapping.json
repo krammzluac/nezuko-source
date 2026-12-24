@@ -1,0 +1,1507 @@
+{
+ "generated": "renamed-source recovery",
+ "stats": {
+  "files_copied": 299,
+  "class_renames_applied": 179,
+  "fq_refs_rewritten": 11894,
+  "member_renames_applied": 40,
+  "comments_added": 299
+ },
+ "confidence_counts": {
+  "Tinggi": 145,
+  "Sedang": 33,
+  "Rendah": 4
+ },
+ "mapped_classes": 182,
+ "missing_files": [
+  "androidx.compose.ui.platform.f1.f973e",
+  "androidx.compose.ui.platform.f1.f979k",
+  "androidx.compose.ui.platform.f1.f984p"
+ ],
+ "member_renames": {
+  "x6.e": {
+   "a": "addFavoriteServer",
+   "b": "formatFileSize",
+   "c": "removeFavoriteServer",
+   "d": "getFloatSetting",
+   "e": "getIntSetting",
+   "f": "settingsIniFile",
+   "g": "decodeDisplayString",
+   "h": "isNetworkConnected",
+   "i": "readFileText",
+   "j": "syncSettingsToJson",
+   "k": "putFloatSetting",
+   "l": "putIntSetting",
+   "m": "writeJsonFile",
+   "f10624a": "gameDataDir",
+   "f10632i": "serversJsonFile",
+   "f10633j": "gpuType"
+  },
+  "r6.a": {
+   "a": "decryptString",
+   "f7988a": "encryptedStringTable"
+  },
+  "v4.d": {
+   "X": "decryptorMixer"
+  }
+ },
+ "classes": {
+  "r6.a": {
+   "new": "com.nezukosamp.recovered.StringDecryptor",
+   "dugaan": "String decryptor generated (bukan class asli; pola string-encryption obfuscator)",
+   "evidence": "field `String[] f7988a` berisi char terenkripsi; satu method `a(long)->String` mengekstrak panjang+char lewat mixer; 762 key di `strings-decrypted.json` terdekripsi dari pemanggilan ini; dipakai 8 file Nezuko + 6 file lain",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "generated string decryptor, bukan class asli developer"
+  },
+  "v4.d": {
+   "new": "recovered.v4.DiDalamnyaXLong",
+   "dugaan": "Bucket synthetic; di dalamnya `X(long)->long` = mixer/hash decryptor `r6.a`, `m/l/k(Object,String)` = `kotlin.jvm.internal.Intrinsics.checkNotNullParameter/checkNotNullExpressionValue`, `c(Object,Object)` = `Intrinsics.areEqual`",
+   "evidence": "`r6.a` memanggil `d.X(...)` berulang; string `\"Parameter specified as non-null is null: method ..., parameter ...\"`; pemakaian Nezuko `d.m(state, \"state\")`, `v4.d.l(view, \"requireViewById<View>(activity, viewId)\")`; file 56 KB juga berisi method Material/OkHttp/coroutines",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic; di dalamnya `X(long)->long` = mixer/hash decryptor `r6.a`, `m/l/k(Object,String)` = `kotlin.jvm.internal.Intrinsics.checkNotNullParameter/checkNotNullExpressionValue`, `c(Object,Object)` = `Intrinsics.areEqual`"
+  },
+  "x6.e": {
+   "new": "com.nezukosamp.recovered.SettingsHelper",
+   "dugaan": "`Utils`/Settings helper Nezuko (static)",
+   "evidence": "string `/Android/data/com.nezukosamp.game/`, endpoint update, Discord, `files/SAMP/settings.json`, `samp_settings`, `chat_posx/chat_posy`, `127.0.0.1:7777`; method `getInt/getFloat/putInt/putFloat` pola `e(\"page_size\")`, `d(\"chat_posx\",350f)`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "helper settings/server Nezuko"
+  },
+  "x6.a": {
+   "new": "com.nezukosamp.recovered.ServerFileEntry",
+   "dugaan": "Model server / parser `servers.json`",
+   "evidence": "field dari JSON `files/name/path/size/url/gpu`; `a(JSONObject)->ArrayList` dipakai UpdateService",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "model/parser servers.json"
+  },
+  "x6.d": {
+   "new": "com.nezukosamp.recovered.GpuType",
+   "dugaan": "Enum `GpuType`",
+   "evidence": "constant `NONE/DXT/PVR/ETC`; log `\"Restored GPU_TYPE from prefs: \"`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "enum GPU"
+  },
+  "u6.d": {
+   "new": "com.nezukosamp.recovered.UpdateStatus",
+   "dugaan": "Enum status update",
+   "evidence": "constant `Undefined/GameUpdateRequired/GameFilesUpdateRequired/Updated`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "enum status update"
+  },
+  "u6.h": {
+   "new": "com.nezukosamp.recovered.UpdateServiceMode",
+   "dugaan": "Enum mode update service",
+   "evidence": "constant `Undefined/CheckUpdate/DownloadGame/DownloadGameFiles`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "enum mode update service"
+  },
+  "u6.g": {
+   "new": "com.nezukosamp.recovered.UpdateActivityMode",
+   "dugaan": "Enum mode UpdateActivity",
+   "evidence": "constant `Undefined/GameUpdate`; dibaca dari intent extra `\"mode\"`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "enum mode UpdateActivity"
+  },
+  "u6.f": {
+   "new": "com.nezukosamp.recovered.UpdateActivityHandler",
+   "dugaan": "Handler UpdateActivity (Messenger)",
+   "evidence": "string `UpdateService.UPDATE_GAME`, `FINISH_UPDATE_GAME`, `Updating game files...`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "handler Messenger UpdateActivity"
+  },
+  "u6.k": {
+   "new": "com.nezukosamp.recovered.UpdateCheckCallback",
+   "dugaan": "Callback OkHttp cek update",
+   "evidence": "implements `a8.e`; string `app_server_status`, `game_version`, `client_url`, `lite_list_url`, `samp_list_url`",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "callback OkHttp cek update"
+  },
+  "u6.a": {
+   "new": "com.nezukosamp.recovered.NavigationClickLambda",
+   "dugaan": "Lambda klik navigasi (synthetic merged)",
+   "evidence": "`onClick` switch; dipasang di MainActivity/ServersPageFragment untuk pindah fragment",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda klik navigasi synthetic"
+  },
+  "u6.b": {
+   "new": "com.nezukosamp.recovered.SplashRunnableLambda",
+   "dugaan": "Lambda Runnable SplashActivity (synthetic merged)",
+   "evidence": "`postDelayed(new b(this,i9),2500L)`, `runOnUiThread(new b(this,1))`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda Runnable Splash synthetic"
+  },
+  "v6.g": {
+   "new": "com.nezukosamp.recovered.ServerListAdapter",
+   "dugaan": "Adapter daftar server (RecyclerView)",
+   "evidence": "extends `androidx.recyclerview.widget.g0`; string `SAMPQuery`, `Address: `, `Gamemode: `, `Players: `, `samp_server`, `nick_name`; dipakai Favorite/HostedServersFragment",
+   "confidence": "Tinggi",
+   "kind": "curated-evidence",
+   "note": "adapter daftar server"
+  },
+  "v6.b": {
+   "new": "com.nezukosamp.recovered.ServerSearchEditorActionLambda",
+   "dugaan": "Lambda editor-action server search (synthetic)",
+   "evidence": "implements `TextView.OnEditorActionListener`, dipakai widget `c`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda editor-action pencarian"
+  },
+  "w6.a": {
+   "new": "com.nezukosamp.recovered.ServerSearchEditorActionLambda2",
+   "dugaan": "Lambda editor-action pencarian server (synthetic merged)",
+   "evidence": "dipasang `setOnEditorActionListener(new a(this, editText, 0/1))` di Favorite/Hosted",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda editor-action pencarian"
+  },
+  "w6.e": {
+   "new": "com.nezukosamp.recovered.DialogSettingsEditorActionLambda",
+   "dugaan": "Lambda editor-action Dialog + settings (synthetic merged)",
+   "evidence": "string `font_size`, `chat_posx/chat_posy/chat_sizex/chat_sizey`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda editor-action dialog/settings"
+  },
+  "w6.d": {
+   "new": "com.nezukosamp.recovered.SettingsCheckboxLambda",
+   "dugaan": "Lambda checkbox settings (synthetic merged)",
+   "evidence": "string `aml_scripts`, `monet_scripts`, `modloader`, `modify_files`, `voice_chat`, `display_fps`, `cleo_scripts`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda checkbox settings"
+  },
+  "w6.i": {
+   "new": "com.nezukosamp.recovered.SettingsTextWatcher",
+   "dugaan": "TextWatcher settings (synthetic merged)",
+   "evidence": "string sama `font_size/chat_posx/...`; `addTextChangedListener(new i(this,i9))` x5",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "TextWatcher settings"
+  },
+  "d.j": {
+   "new": "recovered.d.HandlerAppCompatDialogHandler",
+   "dugaan": "Bucket Handler synthetic: AppCompat dialog handler + Handler Splash/Update Nezuko",
+   "evidence": "case 0 = `DialogInterface.OnClickListener` WeakReference (AppCompat); case lain string `SplashActivity`, `Server down!`, `Versi client tidak didukung...`, `update_files_info`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket Handler synthetic: AppCompat dialog handler + Handler Splash/Update Nezuko"
+  },
+  "b4.d": {
+   "new": "recovered.b4.ServiceConnectionControllerServiceKoneksi",
+   "dugaan": "Bucket ServiceConnection synthetic: controller service + koneksi UpdateService",
+   "evidence": "case 0 string `com.bda.controller.IControllerService`; case 1/2 dipakai Splash/UpdateActivity `new d(1/2,this)`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket ServiceConnection synthetic: controller service + koneksi UpdateService"
+  },
+  "com.nezukosamp.game.ui.widgets.c": {
+   "new": "com.nezukosamp.game.ui.widgets.WidgetClickLambda",
+   "dugaan": "Lambda klik widget (synthetic merged)",
+   "evidence": "implements `View.OnClickListener`, switch int; dipakai Dialog",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda klik widget synthetic"
+  },
+  "com.nezukosamp.game.ui.widgets.d": {
+   "new": "com.nezukosamp.game.ui.widgets.DialogClickLambda",
+   "dugaan": "Lambda klik DialogAdapter (synthetic)",
+   "evidence": "implements `DialogAdapter.OnClickListener/OnDoubleClickListener`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda klik dialog synthetic"
+  },
+  "com.nezukosamp.game.ui.widgets.nezukomenu.a": {
+   "new": "com.nezukosamp.game.ui.widgets.nezukomenu.NezukoMenuRunnableLambda",
+   "dugaan": "Lambda Runnable NezukoMenu (synthetic)",
+   "evidence": "implements Runnable, switch int",
+   "confidence": "Sedang (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda Runnable NezukoMenu"
+  },
+  "com.nezukosamp.game.ui.widgets.adapter.a": {
+   "new": "com.nezukosamp.game.ui.widgets.adapter.AddFavoriteServerLambda",
+   "dugaan": "Lambda tambah server favorit (synthetic)",
+   "evidence": "string `:7777`, `Successfully added server to favorites.`, `Invalid host. (Use format HOST:PORT or HOST)`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "curated-evidence",
+   "note": "lambda tambah server favorit"
+  },
+  "y6.l": {
+   "new": "kotlin.Unit",
+   "dugaan": "`kotlin.Unit`",
+   "evidence": "toString persis `\"kotlin.Unit\"`; singleton `f10897a` dikembalikan semua lambda",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.Unit`"
+  },
+  "i7.a": {
+   "new": "kotlin.jvm.functions.Function0",
+   "dugaan": "`kotlin.jvm.functions.Function0`",
+   "evidence": "`Object invoke()` tanpa argumen",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.functions.Function0`"
+  },
+  "i7.c": {
+   "new": "kotlin.jvm.functions.Function1",
+   "dugaan": "`kotlin.jvm.functions.Function1`",
+   "evidence": "`Object invoke(Object)`; field `$onSelect`, `$onCheckedChange`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.functions.Function1`"
+  },
+  "i7.e": {
+   "new": "kotlin.jvm.functions.Function2",
+   "dugaan": "`kotlin.jvm.functions.Function2`",
+   "evidence": "`Object invoke(Object,Object)`; composable `(Composer,int)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.functions.Function2`"
+  },
+  "i7.f": {
+   "new": "kotlin.jvm.functions.Function3",
+   "dugaan": "`kotlin.jvm.functions.Function3`",
+   "evidence": "`Object invoke(Object,Object,Object)`; receiver+Composer+changed",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.functions.Function3`"
+  },
+  "j7.i": {
+   "new": "kotlin.jvm.internal.Lambda",
+   "dugaan": "`kotlin.jvm.internal.Lambda`",
+   "evidence": "field `arity`, `getArity()`, toString via `renderLambdaToString(this)`; superclass semua lambda Nezuko",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.internal.Lambda`"
+  },
+  "j7.e": {
+   "new": "kotlin.jvm.internal.DefaultConstructorMarker",
+   "dugaan": "`kotlin.jvm.internal.DefaultConstructorMarker`",
+   "evidence": "class kosong; parameter terakhir konstruktor synthetic `NezukoSettingsState(..., e eVar)`, `NezukoMenu(..., e eVar)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.jvm.internal.DefaultConstructorMarker`"
+  },
+  "j7.h": {
+   "new": "recovered.j7.ComposeAnimationBackgroundCollections",
+   "dugaan": "Bucket synthetic (Compose animation/background + collections)",
+   "evidence": "string `Crossfade`, `$this$background`, `Index ... is out of bounds. The list has ... elements.`; pemakaian `h.d(modifier, composer)` = Spacer, `h.l(modifier,color,shape)` = background",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (Compose animation/background + collections)"
+  },
+  "j7.v": {
+   "new": "recovered.j7.CoroutinesCollectionsSocket",
+   "dugaan": "Bucket synthetic (coroutines + collections + socket)",
+   "evidence": "string `kotlin.collections.MutableCollection`, `Scope cannot be cancelled because it does not have a job:`, `getsockname failed`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (coroutines + collections + socket)"
+  },
+  "c7.e": {
+   "new": "kotlin.coroutines.Continuation",
+   "dugaan": "`kotlin.coroutines.Continuation`",
+   "evidence": "`getContext()` + `resumeWith(Object)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.coroutines.Continuation`"
+  },
+  "e7.e": {
+   "new": "kotlin.coroutines.jvm.internal.DebugMetadata",
+   "dugaan": "`kotlin.coroutines.jvm.internal.DebugMetadata`",
+   "evidence": "anotasi `@e(c=\"...NezukoComponentsKt$NezukoCustomSlider$2$1$1\", f=\"NezukoComponents.kt\", l={342}, m=\"invokeSuspend\")`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.coroutines.jvm.internal.DebugMetadata`"
+  },
+  "e7.i": {
+   "new": "kotlin.coroutines.jvm.internal.SuspendLambda",
+   "dugaan": "`kotlin.coroutines.jvm.internal.SuspendLambda`",
+   "evidence": "extends `e7.a`, implements Function; superclass lambda suspend slider",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.coroutines.jvm.internal.SuspendLambda`"
+  },
+  "e7.a": {
+   "new": "kotlin.coroutines.jvm.internal.BaseContinuationImpl",
+   "dugaan": "`kotlin.coroutines.jvm.internal.BaseContinuationImpl`",
+   "evidence": "string `create(Continuation) has not been overridden`, `Debug metadata version mismatch. Expected: 1`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.coroutines.jvm.internal.BaseContinuationImpl`"
+  },
+  "d7.a": {
+   "new": "kotlin.coroutines.intrinsics.CoroutineSingletons",
+   "dugaan": "`kotlin.coroutines.intrinsics.CoroutineSingletons`",
+   "evidence": "enum `COROUTINE_SUSPENDED/UNDECIDED/RESUMED`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.coroutines.intrinsics.CoroutineSingletons`"
+  },
+  "o7.b": {
+   "new": "kotlin.ranges.ClosedRange",
+   "dugaan": "`kotlin.ranges.ClosedRange`",
+   "evidence": "interface kosong; tipe `$range` slider",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.ranges.ClosedRange`"
+  },
+  "o7.a": {
+   "new": "kotlin.ranges.ClosedFloatingPointRange",
+   "dugaan": "`kotlin.ranges.ClosedFloatingPointRange`",
+   "evidence": "dua float, toString `start + \"..\" + endInclusive`, hashCode pola range kosong",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`kotlin.ranges.ClosedFloatingPointRange`"
+  },
+  "q7.j": {
+   "new": "recovered.q7.KotlinSequencesSequencesKtBucket",
+   "dugaan": "`kotlin.sequences.SequencesKt` (bucket)",
+   "evidence": "`y(Iterator, Function1)->g`, `x(Iterator)->g`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`kotlin.sequences.SequencesKt` (bucket)"
+  },
+  "q7.i": {
+   "new": "recovered.q7.KotlinSequencesSequencesKtBucket2",
+   "dugaan": "`kotlin.sequences.SequencesKt` lanjutan (bucket)",
+   "evidence": "extends `q7.j`; `z(f)->Object` = firstOrNull pola, dipakai ambil NavController dari sequence parent view",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`kotlin.sequences.SequencesKt` lanjutan (bucket)"
+  },
+  "s7.z": {
+   "new": "recovered.s7.KBCoroutinesJobChannel",
+   "dugaan": "Bucket synthetic raksasa (737 KB): coroutines Job/Channel + Compose padding/border/clickable + emoji",
+   "evidence": "string `RESUME_TOKEN`, `COMPLETING_WAITING_CHILDREN`, `Current context doesn't contain Job in it:`, `$this$padding`; pemakaian Nezuko `z.q(modifier,1,color,shape)`=border, `z.G/H(modifier,dp)`=padding, `z.v(...)`=clickable",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic raksasa (737 KB): coroutines Job/Channel + Compose padding/border/clickable + emoji"
+  },
+  "s7.y": {
+   "new": "kotlinx.coroutines.CoroutineScope",
+   "dugaan": "`kotlinx.coroutines.CoroutineScope`",
+   "evidence": "satu method `c7.j l()` = `getCoroutineContext()` mengembalikan Job/context",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`kotlinx.coroutines.CoroutineScope`"
+  },
+  "t.m": {
+   "new": "kotlinx.coroutines.sync.MutexImpl",
+   "dugaan": "`kotlinx.coroutines.sync.MutexImpl`",
+   "evidence": "field channel `c0.a(0,16,1)`, suspend `a(k, Continuation)` pola lock",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`kotlinx.coroutines.sync.MutexImpl`"
+  },
+  "c0.m": {
+   "new": "androidx.compose.runtime.Composer",
+   "dugaan": "`androidx.compose.runtime.Composer`",
+   "evidence": "interface kosong (method distrip/inline); parameter semua composable Nezuko, di-cast ke `c0.d0`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.Composer`"
+  },
+  "c0.d0": {
+   "new": "androidx.compose.runtime.ComposerImpl",
+   "dugaan": "`androidx.compose.runtime.ComposerImpl`",
+   "evidence": "string `null cannot be cast to non-null type androidx.compose.runtime.CompositionImpl`, `createNode()/emitNode()/useNode()`, `Compose:recompose`, `Invalid restart scope`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.ComposerImpl`"
+  },
+  "c0.e0": {
+   "new": "recovered.c0.AndroidxComposeRuntimeCompositionLocalKt",
+   "dugaan": "Bucket `androidx.compose.runtime.CompositionLocalKt` + `ComposerKt` + effects",
+   "evidence": "string `compositionLocalMap`, `providerValues`, `rememberManager`, `goo.gle/compose-feedback`; pemakaian `e0.z(value,policy)`=mutableStateOf, `e0.C(...)`=rememberUpdatedState, `e0.r(...)`=compositionLocalOf, `e0.H(changed)`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `androidx.compose.runtime.CompositionLocalKt` + `ComposerKt` + effects"
+  },
+  "c0.s2": {
+   "new": "androidx.compose.runtime.State",
+   "dugaan": "`androidx.compose.runtime.State`",
+   "evidence": "satu method `getValue()`; field `$currentState$delegate`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.State`"
+  },
+  "c0.j1": {
+   "new": "androidx.compose.runtime.MutableState",
+   "dugaan": "`androidx.compose.runtime.MutableState`",
+   "evidence": "extends `c0.s2`; delegate `$selectedSubTab$delegate` yang bisa di-set",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.MutableState`"
+  },
+  "c0.n2": {
+   "new": "androidx.compose.runtime.SnapshotMutableStateImpl",
+   "dugaan": "`androidx.compose.runtime.SnapshotMutableStateImpl`",
+   "evidence": "toString `\"MutableState(value=...)\"`, field policy; `((n2)state).a(value)` = setValue",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.SnapshotMutableStateImpl`"
+  },
+  "c0.m1": {
+   "new": "androidx.compose.runtime.ParcelableSnapshotMutableState",
+   "dugaan": "`androidx.compose.runtime.ParcelableSnapshotMutableState`",
+   "evidence": "extends `n2` implements Parcelable; string `Only known types of MutableState's SnapshotMutationPolicy are supported`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.ParcelableSnapshotMutableState`"
+  },
+  "c0.v2": {
+   "new": "androidx.compose.runtime.StructuralEqualityPolicy",
+   "dugaan": "`androidx.compose.runtime.StructuralEqualityPolicy`",
+   "evidence": "toString persis `\"StructuralEqualityPolicy\"`; singleton dipakai `mutableStateOf(..., v2.f2645a)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.StructuralEqualityPolicy`"
+  },
+  "c0.l": {
+   "new": "recovered.c0.AndroidxComposeRuntimeComposerKt",
+   "dugaan": "Holder `androidx.compose.runtime.ComposerKt` (Empty sentinel)",
+   "evidence": "field `f2533s = new s5.e(7)` dibandingkan `rememberedValue() == eVar`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "Holder `androidx.compose.runtime.ComposerKt` (Empty sentinel)"
+  },
+  "s5.e": {
+   "new": "recovered.s5.CaseComposerEmptySentinel",
+   "dugaan": "Bucket synthetic; case 7 = `Composer.Empty` sentinel",
+   "evidence": "switch int; toString case tertentu `\"Empty\"`; case lain snapshot/emoji",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic; case 7 = `Composer.Empty` sentinel"
+  },
+  "c0.s1": {
+   "new": "androidx.compose.runtime.CompositionLocal",
+   "dugaan": "`androidx.compose.runtime.CompositionLocal`",
+   "evidence": "string `defaultFactory`; tipe `LocalActiveDraggingSlider`, `LocalDraggingChanged`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.CompositionLocal`"
+  },
+  "c0.t2": {
+   "new": "androidx.compose.runtime.StaticCompositionLocal",
+   "dugaan": "`androidx.compose.runtime.StaticCompositionLocal`",
+   "evidence": "extends `s1`; semua Local* di `androidx.compose.ui.platform.f1` bertipe ini",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.StaticCompositionLocal`"
+  },
+  "c0.t1": {
+   "new": "androidx.compose.runtime.ProvidedValue",
+   "dugaan": "`androidx.compose.runtime.ProvidedValue`",
+   "evidence": "field `compositionLocal`+value+boolean; array `t1[2]` untuk CompositionLocalProvider",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.ProvidedValue`"
+  },
+  "c0.u1": {
+   "new": "androidx.compose.runtime.RecomposeScopeImpl",
+   "dugaan": "`androidx.compose.runtime.RecomposeScopeImpl`",
+   "evidence": "dikembalikan `d0Var.s()` = `endRestartGroup()`; field block Function2",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.RecomposeScopeImpl`"
+  },
+  "c0.u0": {
+   "new": "androidx.compose.runtime.DisposableEffectImpl",
+   "dugaan": "`androidx.compose.runtime.DisposableEffectImpl`",
+   "evidence": "field effect Function1; `d0Var2.e0(new u0(aVar))` pola DisposableEffect",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.DisposableEffectImpl`"
+  },
+  "c0.e": {
+   "new": "androidx.compose.runtime.Applier",
+   "dugaan": "`androidx.compose.runtime.Applier`",
+   "evidence": "method insert/remove/move/clear pola applier; cek `composer.f2429a instanceof c0.e` sebelum emit node",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.Applier`"
+  },
+  "c0.r1": {
+   "new": "recovered.c0.PathBuilderVector",
+   "dugaan": "Bucket synthetic (path builder vector)",
+   "evidence": "method `d(float x6)`=curveTo, `g/h`=lineTo pola Path; dipakai bangun ikon `Filled.Refresh`",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (path builder vector)"
+  },
+  "k0.h": {
+   "new": "recovered.k0.LocalSaveableStateRegistry",
+   "dugaan": "Holder `LocalSaveableStateRegistry`",
+   "evidence": "field `t2 f5748a`; dibaca `composer.k(h.f5748a)` lalu cast `k0.d`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "Holder `LocalSaveableStateRegistry`"
+  },
+  "k0.d": {
+   "new": "androidx.compose.runtime.saveable.SaveableStateRegistry",
+   "dugaan": "`androidx.compose.runtime.saveable.SaveableStateRegistry`",
+   "evidence": "method `a(Object)`, `Map b()`, `c(String)`, `d(String, Function0)` pola registry",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.saveable.SaveableStateRegistry`"
+  },
+  "k0.k": {
+   "new": "androidx.compose.runtime.saveable.Saver",
+   "dugaan": "`androidx.compose.runtime.saveable.Saver`",
+   "evidence": "dua field Function2/Function1 (save/restore); cast message menyebut `saveable.Saver<...>`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.saveable.Saver`"
+  },
+  "k0.b": {
+   "new": "androidx.compose.runtime.saveable.SaverScope",
+   "dugaan": "`androidx.compose.runtime.saveable.SaverScope`",
+   "evidence": "class kosong dibuat di `k0.c.invoke()` sebelum `saver.save(scope, value)`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.saveable.SaverScope`"
+  },
+  "k0.c": {
+   "new": "recovered.k0.RememberSaveable",
+   "dugaan": "Lambda rememberSaveable (synthetic)",
+   "evidence": "invoke membaca saver+state lalu `kVar.f5751a.invoke(new b(), value)`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda rememberSaveable (synthetic)"
+  },
+  "k0.e": {
+   "new": "recovered.k0.SaveableStateRegistryEntryInner",
+   "dugaan": "`SaveableStateRegistry.Entry` (inner)",
+   "evidence": "field registry+key+Function0",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`SaveableStateRegistry.Entry` (inner)"
+  },
+  "k0.a": {
+   "new": "recovered.k0.DisposableUnregisterSaveableEntry",
+   "dugaan": "Disposable unregister saveable entry (synthetic)",
+   "evidence": "`a()` menghapus key dari LinkedHashMap registry",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Disposable unregister saveable entry (synthetic)"
+  },
+  "j0.a": {
+   "new": "recovered.j0.AndroidxComposeRuntimeInternal",
+   "dugaan": "`androidx.compose.runtime.internal.ComposableLambda` (interface gabungan)",
+   "evidence": "extends Function1..4 sekaligus",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.internal.ComposableLambda` (interface gabungan)"
+  },
+  "j0.b": {
+   "new": "androidx.compose.runtime.internal.ComposableLambdaImpl",
+   "dugaan": "`androidx.compose.runtime.internal.ComposableLambdaImpl`",
+   "evidence": "cast message `kotlin.Function3<@[ParameterName(name='p1')] Any?, @[ParameterName(name='c')] androidx.compose.runtime.Composer, @[ParameterName(name='changed')] Int, Any?>`; dibuat `q4.a.C(composer, key, lambda)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.runtime.internal.ComposableLambdaImpl`"
+  },
+  "q4.a": {
+   "new": "recovered.q4.KBComposeRuntimeAndroidX",
+   "dugaan": "Bucket synthetic raksasa (550 KB): Compose runtime + AndroidX animator/typeface",
+   "evidence": "string `composer`, `block`, `TypefaceCompatUtil`, `Unknown animator name:`; pemakaian `q4.a.C(...)`=composableLambda, `q4.a.b(...)`=AnimatedVisibility",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic raksasa (550 KB): Compose runtime + AndroidX animator/typeface"
+  },
+  "a2.a": {
+   "new": "recovered.a2.StringBuilderConstraintLayoutCompose",
+   "dugaan": "Bucket synthetic (StringBuilder + ConstraintLayout + Compose)",
+   "evidence": "method `r(String)->StringBuilder`, `q(StringBuilder,String,String)` pola `$$ExternalSyntheticOutline`; string `HORIZONTAL_DIMENSION`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (StringBuilder + ConstraintLayout + Compose)"
+  },
+  "n0.o": {
+   "new": "androidx.compose.ui.Modifier",
+   "dugaan": "`androidx.compose.ui.Modifier`",
+   "evidence": "interface `c(o)->o` (then), `h(Object,Function2)`, `n(Function1)` pola Modifier.Element",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.Modifier`"
+  },
+  "n0.l": {
+   "new": "recovered.n0.AndroidxComposeUiModifier",
+   "dugaan": "`androidx.compose.ui.Modifier$Companion` (Modifier kosong)",
+   "evidence": "toString persis `\"Modifier\"`, singleton `f6638s` titik awal semua rantai modifier Nezuko",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.Modifier$Companion` (Modifier kosong)"
+  },
+  "n0.a": {
+   "new": "androidx.compose.ui.Alignment_Companion",
+   "dugaan": "`androidx.compose.ui.Alignment$Companion`",
+   "evidence": "field BiasAlignment (-1,-1),(-1,0),(0,0),(1,0),(1,1) + Vertical/Horizontal",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.Alignment$Companion`"
+  },
+  "n0.g": {
+   "new": "androidx.compose.ui.BiasAlignment",
+   "dugaan": "`androidx.compose.ui.BiasAlignment`",
+   "evidence": "toString `BiasAlignment(horizontalBias=, verticalBias=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.BiasAlignment`"
+  },
+  "n0.f": {
+   "new": "androidx.compose.ui.Alignment_Vertical",
+   "dugaan": "`androidx.compose.ui.Alignment$Vertical`",
+   "evidence": "toString `Vertical(bias=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.Alignment$Vertical`"
+  },
+  "u.w": {
+   "new": "androidx.compose.foundation.layout.ColumnScope",
+   "dugaan": "`androidx.compose.foundation.layout.ColumnScope`",
+   "evidence": "receiver content SectionCard (`$this$SectionCard`, Function3)",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.layout.ColumnScope`"
+  },
+  "u.x": {
+   "new": "recovered.u.ColumnScopeInstance",
+   "dugaan": "`ColumnScopeInstance`",
+   "evidence": "singleton implements `u.w`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`ColumnScopeInstance`"
+  },
+  "u.r": {
+   "new": "androidx.compose.foundation.layout.BoxWithConstraintsScope",
+   "dugaan": "`androidx.compose.foundation.layout.BoxWithConstraintsScope`",
+   "evidence": "parameter `\"$this$BoxWithConstraints\"`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.layout.BoxWithConstraintsScope`"
+  },
+  "u.s": {
+   "new": "recovered.u.BoxWithConstraintsScopeImpl",
+   "dugaan": "`BoxWithConstraintsScopeImpl`",
+   "evidence": "toString `BoxWithConstraintsScopeImpl(density=, constraints=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`BoxWithConstraintsScopeImpl`"
+  },
+  "u.k0": {
+   "new": "recovered.u.SizeModifierKtModifierSizeWidth",
+   "dugaan": "Bucket `SizeModifierKt` (Modifier.size/width/height)",
+   "evidence": "string `$this$height`, `$this$size`, `$this$width`; `k0.c(modifier,2)`=height(2.dp) Spacer, `k0.d(modifier,12)`=size(12.dp) ikon",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `SizeModifierKt` (Modifier.size/width/height)"
+  },
+  "u.h": {
+   "new": "recovered.u.AndroidxComposeFoundationLayout",
+   "dugaan": "`androidx.compose.foundation.layout.Arrangement` (holder)",
+   "evidence": "field Start/Center/End; method arrange `a..e(int,int[],int[],boolean)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.layout.Arrangement` (holder)"
+  },
+  "u.c": {
+   "new": "recovered.u.ArrangementStart",
+   "dugaan": "`Arrangement$Start`",
+   "evidence": "toString `Arrangement#Start`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`Arrangement$Start`"
+  },
+  "u.e": {
+   "new": "recovered.u.ArrangementSpacedAligned",
+   "dugaan": "`Arrangement$SpacedAligned`",
+   "evidence": "toString `Arrangement#spacedAligned(`; `new u.e(2f)` = spacedBy(2.dp)",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`Arrangement$SpacedAligned`"
+  },
+  "u.j0": {
+   "new": "recovered.u.RowKt",
+   "dugaan": "Bucket `RowKt`",
+   "evidence": "string `horizontalArrangement`; `j0.a(arrangement, alignment, composer)->MeasurePolicy`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `RowKt`"
+  },
+  "u.o": {
+   "new": "recovered.u.BoxKt",
+   "dugaan": "Bucket `BoxKt`",
+   "evidence": "string `modifier`, `alignment`; `o.b(alignment, propagate, composer)`, `o.a(modifier,composer,0)`=Box",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `BoxKt`"
+  },
+  "u.v": {
+   "new": "recovered.u.ColumnKt",
+   "dugaan": "Bucket `ColumnKt`",
+   "evidence": "`u.v.a(arrangement, composer)->MeasurePolicy`",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `ColumnKt`"
+  },
+  "u.a0": {
+   "new": "recovered.u.ModifierWeightFillElement",
+   "dugaan": "Modifier weight/fill element (`LayoutWeightImpl` varian)",
+   "evidence": "string `$this$measure`, `direction`; field int+float, `new a0(1,0.8f,...)`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "Modifier weight/fill element (`LayoutWeightImpl` varian)"
+  },
+  "u.b0": {
+   "new": "recovered.u.LayoutWeightImpl",
+   "dugaan": "`LayoutWeightImpl`",
+   "evidence": "toString `LayoutWeightImpl(weight=, fill=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`LayoutWeightImpl`"
+  },
+  "u.c0": {
+   "new": "recovered.u.OffsetModifier",
+   "dugaan": "`OffsetModifier`",
+   "evidence": "toString `OffsetModifier(x=, y=, rtlAware=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`OffsetModifier`"
+  },
+  "u.d0": {
+   "new": "recovered.u.ModifierThen",
+   "dugaan": "Lambda Modifier.then synthetic",
+   "evidence": "extends Lambda Function1, string `$this$$receiver`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda Modifier.then synthetic"
+  },
+  "e1.v": {
+   "new": "androidx.compose.ui.layout.MeasurePolicy",
+   "dugaan": "`androidx.compose.ui.layout.MeasurePolicy`",
+   "evidence": "`w a(y, List, long)` = measure(MeasureScope, measurables, constraints)",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.layout.MeasurePolicy`"
+  },
+  "w1.b": {
+   "new": "androidx.compose.ui.unit.Density",
+   "dugaan": "`androidx.compose.ui.unit.Density`",
+   "evidence": "`getDensity()`, konversi dp/sp/px `E/r/s/D/g/k/p`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.unit.Density`"
+  },
+  "w1.i": {
+   "new": "androidx.compose.ui.unit.LayoutDirection",
+   "dugaan": "`androidx.compose.ui.unit.LayoutDirection`",
+   "evidence": "enum `Ltr/Rtl`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.unit.LayoutDirection`"
+  },
+  "w1.a": {
+   "new": "androidx.compose.ui.unit.Constraints",
+   "dugaan": "`androidx.compose.ui.unit.Constraints`",
+   "evidence": "toString `Constraints(minWidth=, maxWidth=, minHeight=, maxHeight=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.unit.Constraints`"
+  },
+  "s0.r": {
+   "new": "recovered.s0.AndroidxComposeUiGraphics",
+   "dugaan": "`androidx.compose.ui.graphics.Color` (holder konstanta)",
+   "evidence": "toString `Color(`, field long warna; `r.f8398c` dipakai warna ikon/teks",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.graphics.Color` (holder konstanta)"
+  },
+  "s0.g0": {
+   "new": "androidx.compose.ui.graphics.SolidColor",
+   "dugaan": "`androidx.compose.ui.graphics.SolidColor`",
+   "evidence": "toString `SolidColor(value=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.graphics.SolidColor`"
+  },
+  "s0.z": {
+   "new": "recovered.s0.GraphicsShapeHolderCanvas",
+   "dugaan": "Bucket graphics (Shape holder + canvas/matrix)",
+   "evidence": "field `f8414a` = RectangleShape; string `insertReorderBarrier`, `canvas`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket graphics (Shape holder + canvas/matrix)"
+  },
+  "r.l0": {
+   "new": "androidx.compose.ui.graphics.RectangleShape",
+   "dugaan": "`androidx.compose.ui.graphics.RectangleShape`",
+   "evidence": "toString persis `RectangleShape`; nilai `s0.z.f8414a`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.graphics.RectangleShape`"
+  },
+  "r.s": {
+   "new": "androidx.compose.foundation.BorderStroke",
+   "dugaan": "`androidx.compose.foundation.BorderStroke`",
+   "evidence": "toString `BorderStroke(width=, brush=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.BorderStroke`"
+  },
+  "r.y1": {
+   "new": "recovered.r.DpTextUnitLayoutNodeEmit",
+   "dugaan": "Bucket synthetic (Dp/TextUnit + LayoutNode emit)",
+   "evidence": "string `Only Sp can convert to Px`, `DpSize is unspecified`, `invalid weight 1.0; must be greater than zero`; `y1.p()/q()`=fillMaxWidth/Height pola",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (Dp/TextUnit + LayoutNode emit)"
+  },
+  "r.j2": {
+   "new": "androidx.compose.foundation.ScrollState",
+   "dugaan": "`androidx.compose.foundation.ScrollState`",
+   "evidence": "field saver `f7626i`, value int, animateScroll suspend `d(int,Function2,Continuation)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.ScrollState`"
+  },
+  "r.h2": {
+   "new": "recovered.r.ModifierVerticalScrollComposed",
+   "dugaan": "Lambda `Modifier.verticalScroll` composed (synthetic)",
+   "evidence": "string `$this$composed`, `overscrollEffect`; dipasang `h.m(modifier, t.M, new h2(scrollState,...))`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda `Modifier.verticalScroll` composed (synthetic)"
+  },
+  "r.c2": {
+   "new": "recovered.r.ScrollRemember",
+   "dugaan": "Lambda synthetic (scroll/remember)",
+   "evidence": "Function0 `new c2(0)` di rememberSaveable DisplayCategoryPanel",
+   "confidence": "Rendah (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda synthetic (scroll/remember)"
+  },
+  "w.f": {
+   "new": "recovered.w.RoundedCornerShapeFactory",
+   "dugaan": "Holder `RoundedCornerShape` factory",
+   "evidence": "`f.a(float)->e` dipanggil `w.f.a(6f)` sebagai shape background/border; singleton `f9404a`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "Holder `RoundedCornerShape` factory"
+  },
+  "g1.m": {
+   "new": "recovered.g1.NodeComposeUILayoutNode",
+   "dugaan": "Interface node Compose UI (LayoutNode-related)",
+   "evidence": "interface kosong, companion `g1.l`; hanya diimplementasi LayoutNode `g1.i0`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "Interface node Compose UI (LayoutNode-related)"
+  },
+  "g1.l": {
+   "new": "recovered.g1.CompanionLayoutNodeFactorySetter",
+   "dugaan": "Companion LayoutNode: factory + setter lambda",
+   "evidence": "field factory Function0 + setter measurePolicy/density/layoutDirection/viewConfiguration/modifier",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "Companion LayoutNode: factory + setter lambda"
+  },
+  "g1.k": {
+   "new": "recovered.g1.FactoryLayoutNodeMerged",
+   "dugaan": "Lambda factory LayoutNode (synthetic merged)",
+   "evidence": "invoke mengembalikan `new i0(true/false,...)` / LinkedHashMap",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda factory LayoutNode (synthetic merged)"
+  },
+  "g1.j": {
+   "new": "recovered.g1.SetterLayoutNodeMerged",
+   "dugaan": "Lambda setter LayoutNode (synthetic merged)",
+   "evidence": "invoke case 0 set density `\"$this$null\"`, case lain layoutDirection/viewConfiguration",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda setter LayoutNode (synthetic merged)"
+  },
+  "androidx.compose.ui.platform.f1": {
+   "new": "recovered.androidx.compose.ui.platform.AndroidCompositionLocalsKtHolder",
+   "dugaan": "`AndroidCompositionLocalsKt` holder",
+   "evidence": "18 field StaticCompositionLocal; string `owner`, `uriHandler`, `CompositionLocal ... not present`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`AndroidCompositionLocalsKt` holder"
+  },
+  "androidx.compose.ui.platform.f1.f973e": {
+   "new": "recovered.androidx.compose.ui.platform.f1.LocalDensity",
+   "dugaan": "`LocalDensity`",
+   "evidence": "dibaca cast `w1.b` (Density)",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`LocalDensity`"
+  },
+  "androidx.compose.ui.platform.f1.f979k": {
+   "new": "recovered.androidx.compose.ui.platform.f1.LocalLayoutDirection",
+   "dugaan": "`LocalLayoutDirection`",
+   "evidence": "dibaca cast `w1.i` (Ltr/Rtl)",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`LocalLayoutDirection`"
+  },
+  "androidx.compose.ui.platform.f1.f984p": {
+   "new": "recovered.androidx.compose.ui.platform.f1.LocalViewConfiguration",
+   "dugaan": "`LocalViewConfiguration`",
+   "evidence": "dibaca cast `h2`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`LocalViewConfiguration`"
+  },
+  "androidx.compose.ui.platform.h2": {
+   "new": "androidx.compose.ui.platform.ViewConfiguration",
+   "dugaan": "`androidx.compose.ui.platform.ViewConfiguration`",
+   "evidence": "method float/long pola touchSlop/longPressTimeout/doubleTapTimeout",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.platform.ViewConfiguration`"
+  },
+  "androidx.compose.ui.platform.e1": {
+   "new": "androidx.compose.ui.platform.ComposeView",
+   "dugaan": "`androidx.compose.ui.platform.ComposeView`",
+   "evidence": "extends AbstractComposeView; `setContent(Function2)`, `getShouldCreateCompositionOnAttachedToWindow()`; field `composeView` NezukoMenu",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.platform.ComposeView`"
+  },
+  "androidx.compose.ui.platform.t": {
+   "new": "recovered.androidx.compose.ui.platform.MergedPlatform",
+   "dugaan": "Lambda synthetic merged platform",
+   "evidence": "20 singleton Function1; `t.M` dipakai key composed verticalScroll",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda synthetic merged platform"
+  },
+  "androidx.compose.material3.n": {
+   "new": "recovered.androidx.compose.material3.IconKt",
+   "dugaan": "Bucket `IconKt`",
+   "evidence": "string `painter`, `imageVector`; `n.b(icon, \"Reset\"/\"Close\"/\"Menu Icon\", modifier, tint, composer, ...)`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `IconKt`"
+  },
+  "androidx.compose.material3.c0": {
+   "new": "recovered.androidx.compose.material3.TextKtKBInlined",
+   "dugaan": "Bucket `TextKt` (257 KB inlined)",
+   "evidence": "`c0.b(String, modifier, color, fontSize, ..., composer, ...)` = Text; string `value/content/text`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `TextKt` (257 KB inlined)"
+  },
+  "androidx.compose.material3.c": {
+   "new": "androidx.compose.material3.ColorScheme",
+   "dugaan": "`androidx.compose.material3.ColorScheme`",
+   "evidence": "toString `ColorScheme(primary=, onPrimary=, primaryContainer=, ... scrim=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.material3.ColorScheme`"
+  },
+  "androidx.compose.material3.g": {
+   "new": "recovered.androidx.compose.material3.MaterialThemeKt",
+   "dugaan": "Bucket `MaterialThemeKt`",
+   "evidence": "`g.a(colorScheme, typography/shapes, content, composer,...)` dipanggil NezukoStateKt",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `MaterialThemeKt`"
+  },
+  "b0.a": {
+   "new": "recovered.b0.WarnaMaterial3ColorSchemeToken",
+   "dugaan": "Holder warna Material3 (`ColorScheme` token)",
+   "evidence": "deretan `static final long` warna diisi ke konstruktor `material3.c`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "Holder warna Material3 (`ColorScheme` token)"
+  },
+  "p1.l": {
+   "new": "androidx.compose.ui.text.font.FontWeight",
+   "dugaan": "`androidx.compose.ui.text.font.FontWeight`",
+   "evidence": "toString `FontWeight(weight=`, string range [1,1000]; `p1.l.f7034x/f7031u` = Bold/Normal pola",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.text.font.FontWeight`"
+  },
+  "v1.k": {
+   "new": "androidx.compose.ui.text.style.TextAlign",
+   "dugaan": "`androidx.compose.ui.text.style.TextAlign`",
+   "evidence": "constant `Left/Right/Center/Justify/Start/End/Invalid`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.text.style.TextAlign`"
+  },
+  "w0.e": {
+   "new": "androidx.compose.ui.graphics.vector.ImageVector",
+   "dugaan": "`androidx.compose.ui.graphics.vector.ImageVector`",
+   "evidence": "field name/defaultWidth/Height/viewport; tipe `icon` NezukoSidebarTab/DisplaySubTab",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.graphics.vector.ImageVector`"
+  },
+  "w0.d": {
+   "new": "recovered.w0.ImageVectorBuilder",
+   "dugaan": "`ImageVector.Builder`",
+   "evidence": "string `ImageVector.Builder is single use...`; `new d(\"Filled.Refresh\")`, `d.a(builder, path, brush)`, `b()->e` build",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`ImageVector.Builder`"
+  },
+  "w0.b1": {
+   "new": "recovered.w0.VectorStatikKosong",
+   "dugaan": "Holder synthetic vector (statik kosong)",
+   "evidence": "hanya `static int f9434a=0`, static init menyentuh Color",
+   "confidence": "Rendah (synthetic)",
+   "kind": "mapping-md",
+   "note": "Holder synthetic vector (statik kosong)"
+  },
+  "w0.m": {
+   "new": "recovered.w0.PathSegmentReflectiveCurveTo",
+   "dugaan": "`PathSegment` ReflectiveCurveTo",
+   "evidence": "toString `ReflectiveCurveTo(x1=, y1=, x2=, y2=`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`PathSegment` ReflectiveCurveTo"
+  },
+  "b1.w": {
+   "new": "androidx.compose.ui.input.pointer.PointerInputScope",
+   "dugaan": "`androidx.compose.ui.input.pointer.PointerInputScope`",
+   "evidence": "interface extends Density; receiver lambda detectDragGestures",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.ui.input.pointer.PointerInputScope`"
+  },
+  "b1.q": {
+   "new": "recovered.b1.PointerInputChange",
+   "dugaan": "`PointerInputChange`",
+   "evidence": "toString `PointerInputChange(id=, uptimeMillis=, position=, pressed=, pressure=, ... type= Touch/Mouse/Stylus/Eraser)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`PointerInputChange`"
+  },
+  "b1.h0": {
+   "new": "recovered.b1.ModifierPointerInput",
+   "dugaan": "Bucket `Modifier.pointerInput`",
+   "evidence": "`h0.b(modifier, key1, key2, block)` dipasang di slider Nezuko",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `Modifier.pointerInput`"
+  },
+  "s.t0": {
+   "new": "recovered.s.AndroidxComposeFoundationGestures",
+   "dugaan": "`androidx.compose.foundation.gestures.DragGestureDetector` scope (AwaitPointerEventScope pola)",
+   "evidence": "interface extends Density; receiver `m41invoked4ec7I(t0, long, Continuation)`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.foundation.gestures.DragGestureDetector` scope (AwaitPointerEventScope pola)"
+  },
+  "s.x0": {
+   "new": "recovered.s.ImplementasiAwaitPointerEventScope",
+   "dugaan": "Implementasi AwaitPointerEventScope",
+   "evidence": "string `The press gesture was canceled.`, method await suspend `a/b/c(Continuation)`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "Implementasi AwaitPointerEventScope"
+  },
+  "s.e0": {
+   "new": "recovered.s.DetectDragGestures",
+   "dugaan": "Lambda detectDragGestures (synthetic)",
+   "evidence": "Function3 suspend, singleton `s.w2.f8300a`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda detectDragGestures (synthetic)"
+  },
+  "s.u2": {
+   "new": "recovered.s.CoroutineGestureSlider",
+   "dugaan": "Lambda coroutine gesture slider (synthetic)",
+   "evidence": "SuspendLambda Function2, dipakai `v.h(new u2(...), continuation)`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda coroutine gesture slider (synthetic)"
+  },
+  "s.u": {
+   "new": "recovered.s.CoroutineGestureSlider2",
+   "dugaan": "Lambda coroutine gesture slider (synthetic)",
+   "evidence": "SuspendLambda Function2, dipakai `z.n(scope, new u(...), continuation)`",
+   "confidence": "Sedang (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda coroutine gesture slider (synthetic)"
+  },
+  "s.w2": {
+   "new": "recovered.s.DragGestureDetectorKt",
+   "dugaan": "Bucket `DragGestureDetectorKt`",
+   "evidence": "method suspend `a/b/d(PointerInputScope,...)` pola detectDragGestures",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `DragGestureDetectorKt`"
+  },
+  "s.q": {
+   "new": "recovered.s.SyntheticGestureVelocityOffset",
+   "dugaan": "Synthetic gesture (velocity/offset)",
+   "evidence": "`a(float,float)->long`",
+   "confidence": "Rendah",
+   "kind": "mapping-md",
+   "note": "Synthetic gesture (velocity/offset)"
+  },
+  "s.w": {
+   "new": "recovered.s.TapGestureDetectorKt",
+   "dugaan": "Bucket `TapGestureDetectorKt`",
+   "evidence": "method suspend `a(scope,long,int,...)`, `b(scope,long,...)` pola detectTapGestures",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `TapGestureDetectorKt`"
+  },
+  "q.g": {
+   "new": "recovered.q.AnimateAsStateKt",
+   "dugaan": "Bucket `AnimateAsStateKt`",
+   "evidence": "string `typeConverter`; `g.a(0.05f/1f, tween(150), \"WindowFade\", composer)` = animateFloatAsState",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `AnimateAsStateKt`"
+  },
+  "q.e0": {
+   "new": "androidx.compose.animation.core.MutableTransitionState",
+   "dugaan": "`androidx.compose.animation.core.MutableTransitionState`",
+   "evidence": "tiga field MutableState (current/target/isRunning pola); field `$transitionState`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.animation.core.MutableTransitionState`"
+  },
+  "p.k": {
+   "new": "androidx.compose.animation.AnimatedVisibilityScope",
+   "dugaan": "`androidx.compose.animation.AnimatedVisibilityScope`",
+   "evidence": "receiver Function3 content AnimatedVisibility",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.compose.animation.AnimatedVisibilityScope`"
+  },
+  "p.y": {
+   "new": "recovered.p.EnterExitTransitionFactory",
+   "dugaan": "Bucket `EnterExitTransition` factory",
+   "evidence": "string `animationSpec`; `y.a(tween(250),2)`/`y.b(tween(200),2)` = fadeIn/fadeOut pola",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket `EnterExitTransition` factory"
+  },
+  "d.p": {
+   "new": "androidx.appcompat.app.AppCompatActivity",
+   "dugaan": "`androidx.appcompat.app.AppCompatActivity`",
+   "evidence": "method `getSupportActionBar()`, `setSupportActionBar` pola, `onSupportNavigateUp()`; superclass Main/Splash/UpdateActivity",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.appcompat.app.AppCompatActivity`"
+  },
+  "d.m": {
+   "new": "androidx.appcompat.app.AppCompatDialog",
+   "dugaan": "`androidx.appcompat.app.AppCompatDialog`",
+   "evidence": "extends ComponentDialog, `getDelegate()`, `setContentView` overload; dibuat `p0Var.a()`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.appcompat.app.AppCompatDialog`"
+  },
+  "d.i": {
+   "new": "recovered.d.AndroidxAppcompatAppAlertDialog",
+   "dugaan": "`androidx.appcompat.app.AlertDialog$Builder` params (`AlertController.AlertParams`)",
+   "evidence": "field context/inflater/icon/title/message/buttons/listener; string `layout_inflater`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.appcompat.app.AlertDialog$Builder` params (`AlertController.AlertParams`)"
+  },
+  "androidx.fragment.app.r": {
+   "new": "androidx.fragment.app.Fragment",
+   "dugaan": "`androidx.fragment.app.Fragment`",
+   "evidence": "string `Fragment ... not attached to an activity.`, `getViewLifecycleOwner()`, `android:support:fragments`; superclass semua fragment launcher",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.fragment.app.Fragment`"
+  },
+  "androidx.recyclerview.widget.g0": {
+   "new": "androidx.recyclerview.widget.RecyclerView_Adapter",
+   "dugaan": "`androidx.recyclerview.widget.RecyclerView$Adapter`",
+   "evidence": "method `onCreateViewHolder/onBindViewHolder/getItemCount/notifyItemInserted...`, string `RV OnBindView`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.recyclerview.widget.RecyclerView$Adapter`"
+  },
+  "androidx.recyclerview.widget.h1": {
+   "new": "recovered.androidx.recyclerview.widget.RecyclerViewViewHolder",
+   "dugaan": "`RecyclerView$ViewHolder`",
+   "evidence": "field `itemView`, string `itemView may not be null`, `isRecyclable decremented below 0`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`RecyclerView$ViewHolder`"
+  },
+  "androidx.recyclerview.widget.l": {
+   "new": "androidx.recyclerview.widget.DividerItemDecoration",
+   "dugaan": "`androidx.recyclerview.widget.DividerItemDecoration`",
+   "evidence": "string `DividerItem`, `Invalid orientation. It should be either HORIZONTAL or VERTICAL`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.recyclerview.widget.DividerItemDecoration`"
+  },
+  "androidx.recyclerview.widget.p0": {
+   "new": "recovered.androidx.recyclerview.widget.AlertDialogBuilderRecyclerView",
+   "dugaan": "Bucket synthetic (AlertDialog builder + RecyclerView)",
+   "evidence": "method `k/l/m(String, OnClickListener)`, `n(CharSequence)`, `a()->d.m` pola AlertDialog.Builder; dipakai `new p0(fragment.B())`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (AlertDialog builder + RecyclerView)"
+  },
+  "androidx.recyclerview.widget.r0": {
+   "new": "recovered.androidx.recyclerview.widget.RecyclerViewLayoutManager",
+   "dugaan": "`RecyclerView$LayoutManager`",
+   "evidence": "string `Added View has RecyclerView as parent...`, method layout/scroll; field `recyclerView.E`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`RecyclerView$LayoutManager`"
+  },
+  "androidx.activity.b": {
+   "new": "recovered.androidx.activity.RunnableMergedBanyakLibrary",
+   "dugaan": "Lambda Runnable synthetic merged (banyak library)",
+   "evidence": "switch int; `runOnUiThread(new b(17,this))`, `post(new b(18, dialogAdapter))`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda Runnable synthetic merged (banyak library)"
+  },
+  "j.c0": {
+   "new": "androidx.appcompat.widget.AppCompatImageView",
+   "dugaan": "`androidx.appcompat.widget.AppCompatImageView`",
+   "evidence": "`getSupportImageTintList/Mode`, `getSupportBackgroundTintList`; tipe star_1..star_6 WantedLevel",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.appcompat.widget.AppCompatImageView`"
+  },
+  "h2.g": {
+   "new": "androidx.core.app.ActivityCompat",
+   "dugaan": "`androidx.core.app.ActivityCompat`",
+   "evidence": "`d(Activity,String[],int)` = requestPermissions; string `Permission request for permissions ... must not contain null or empty values`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.core.app.ActivityCompat`"
+  },
+  "h2.d": {
+   "new": "recovered.h2.ActivityCompatRequireViewById",
+   "dugaan": "Bucket `ActivityCompat.requireViewById`",
+   "evidence": "`a(Activity,int)->T`; string pemakaian `requireViewById<View>(activity, viewId)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "Bucket `ActivityCompat.requireViewById`"
+  },
+  "h2.m": {
+   "new": "androidx.core.app.ComponentActivity",
+   "dugaan": "`androidx.core.app.ComponentActivity`",
+   "evidence": "extends Activity, `getExtraData/putExtraData`, dumpable `--list-dumpables`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.core.app.ComponentActivity`"
+  },
+  "i2.h": {
+   "new": "androidx.core.content.ContextCompat",
+   "dugaan": "`androidx.core.content.ContextCompat`",
+   "evidence": "`a(Context,String)->int` checkSelfPermission; string `checkOpNoThrow`, `OP_POST_NOTIFICATION`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.core.content.ContextCompat`"
+  },
+  "k3.a0": {
+   "new": "androidx.navigation.NavController",
+   "dugaan": "`androidx.navigation.NavController`",
+   "evidence": "string `NavController's back stack`, `You must call setGraph() before calling getGraph()`, `android-support-nav:controller:deepLinkIds`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`androidx.navigation.NavController`"
+  },
+  "k3.b": {
+   "new": "recovered.k3.NavOptionsMerged",
+   "dugaan": "Lambda synthetic NavOptions (merged)",
+   "evidence": "string `$this$anim`, `$this$popUpTo`, `$this$navOptions`, `destination`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda synthetic NavOptions (merged)"
+  },
+  "i8.l": {
+   "new": "recovered.i8.DatabindingParcelZipOkHttp",
+   "dugaan": "Bucket synthetic (databinding + Parcel + zip + OkHttp TLS + Nav)",
+   "evidence": "string `mOverlapAnchor`, `PopupWindowCompatApi21`, `does not have a NavController set`, `TLS_NULL_WITH_NULL_NULL`; pemakaian databinding `l.h(view,id)` = findViewById generated",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (databinding + Parcel + zip + OkHttp TLS + Nav)"
+  },
+  "i8.d": {
+   "new": "recovered.i8.Emoji2ComposeAnimationMaterial",
+   "dugaan": "Bucket synthetic (emoji2 + Compose animation + Material motion)",
+   "evidence": "string `androidx.content.action.LOAD_EMOJI_FONT`, `emojicompat-emoji-font`, `cubic-bezier`, `Filled.DisplaySettings`; `d.B()` = ikon DisplaySettings, `d.Z(150,null,6)` = tween",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (emoji2 + Compose animation + Material motion)"
+  },
+  "i8.n": {
+   "new": "okhttp3.internal.platform.Platform",
+   "dugaan": "`okhttp3.internal.platform.Platform`",
+   "evidence": "string `Conscrypt`, `OpenJSSE`, `org.eclipse.jetty.alpn.ALPN`, `No System TLS:`; singleton `n.f5268a`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.internal.platform.Platform`"
+  },
+  "q1.j": {
+   "new": "recovered.q1.RunnableMerged",
+   "dugaan": "Lambda Runnable synthetic merged",
+   "evidence": "string `FragmentStrictMode`, `Policy violation with PENALTY_DEATH in`; `view.post(new j(this,10,view))` HeightProvider",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda Runnable synthetic merged"
+  },
+  "f6.a": {
+   "new": "recovered.f6.MergedInputConnectionCompatRefresh",
+   "dugaan": "Lambda synthetic merged (InputConnectionCompat + refresh)",
+   "evidence": "string `androidx.core.view.extra.INPUT_CONTENT_INFO`; `setOnRefreshListener(new f6.a(3/4,this))`",
+   "confidence": "Tinggi (synthetic)",
+   "kind": "mapping-md",
+   "note": "Lambda synthetic merged (InputConnectionCompat + refresh)"
+  },
+  "d2.d": {
+   "new": "androidx.constraintlayout.widget.ConstraintLayout_LayoutParams",
+   "dugaan": "`androidx.constraintlayout.widget.ConstraintLayout$LayoutParams`",
+   "evidence": "extends MarginLayoutParams, `resolveLayoutDirection`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "`androidx.constraintlayout.widget.ConstraintLayout$LayoutParams`"
+  },
+  "a8.r": {
+   "new": "okhttp3.HttpUrl",
+   "dugaan": "`okhttp3.HttpUrl`",
+   "evidence": "field scheme/username/password/host/port/pathSegments/query/fragment; string `https`, charset encode URL",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.HttpUrl`"
+  },
+  "a8.u": {
+   "new": "okhttp3.OkHttpClient",
+   "dugaan": "`okhttp3.OkHttpClient`",
+   "evidence": "field dispatcher/proxySelector/socketFactory/sslSocketFactory/trustManager/interceptors/timeout; string `Null interceptor:`, `certificateChainCleaner == null`; `new u()` di UpdateService",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.OkHttpClient`"
+  },
+  "a8.w": {
+   "new": "okhttp3.Request_Builder",
+   "dugaan": "`okhttp3.Request$Builder`",
+   "evidence": "field url/method/body/headers; string `method ... must have a request body.`, `ws:/wss:/https:/http:`; `wVar.a()` build request",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.Request$Builder`"
+  },
+  "e8.i": {
+   "new": "okhttp3.internal.connection.RealCall",
+   "dugaan": "`okhttp3.internal.connection.RealCall`",
+   "evidence": "field client/originalRequest/executed/canceled; string `Canceled`, `web socket`; `new i(client, request, false)`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.internal.connection.RealCall`"
+  },
+  "e8.f": {
+   "new": "okhttp3.internal.connection.RealCall_AsyncCall",
+   "dugaan": "`okhttp3.internal.connection.RealCall$AsyncCall`",
+   "evidence": "implements Runnable, string `OkHttp `, `Callback failure for`, `canceled due to`",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "`okhttp3.internal.connection.RealCall$AsyncCall`"
+  },
+  "f6.b": {
+   "new": "recovered.f6.Okhttp3DispatcherBucketTercampur",
+   "dugaan": "`okhttp3.Dispatcher` (bucket, tercampur Firebase Component)",
+   "evidence": "string `Dispatcher`, `Call wasn't in-flight!`, `readyAsyncCalls.iterator()`, `executor rejected`; field client `f482s`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "`okhttp3.Dispatcher` (bucket, tercampur Firebase Component)"
+  },
+  "f4.a": {
+   "new": "recovered.f4.PRDownloaderDownloadRequestBuilder",
+   "dugaan": "PRDownloader `DownloadRequest` builder",
+   "evidence": "string `Range`, `bytes=%d-`, `PRDownloader`, `User-Agent`; `new f4.a()` UpdateService",
+   "confidence": "Tinggi",
+   "kind": "mapping-md",
+   "note": "PRDownloader `DownloadRequest` builder"
+  },
+  "g4.a": {
+   "new": "recovered.g4.PRDownloaderConfigFactoryHolder",
+   "dugaan": "PRDownloader config/factory holder",
+   "evidence": "`a()->e4.b`, `b()->f4.a`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "PRDownloader config/factory holder"
+  },
+  "d4.a": {
+   "new": "recovered.d4.PRDownloaderSingletonHolder",
+   "dugaan": "PRDownloader singleton holder",
+   "evidence": "`a()->a`",
+   "confidence": "Rendah",
+   "kind": "mapping-md",
+   "note": "PRDownloader singleton holder"
+  },
+  "i4.a": {
+   "new": "recovered.i4.PRDownloaderFileTaskRunnable",
+   "dugaan": "PRDownloader file task Runnable",
+   "evidence": "string `.temp`",
+   "confidence": "Sedang",
+   "kind": "mapping-md",
+   "note": "PRDownloader file task Runnable"
+  },
+  "y3.z": {
+   "new": "recovered.y3.GMSFirebasePRDownloaderDB",
+   "dugaan": "Bucket synthetic GMS/Firebase + PRDownloader DB",
+   "evidence": "string `prdownloader.db`, `SELECT * FROM prdownloader WHERE id =`, `GmsClient`, `mServiceBroker is null`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic GMS/Firebase + PRDownloader DB"
+  },
+  "g4.b": {
+   "new": "recovered.g4.FirebaseInstallationsGMSBucket",
+   "dugaan": "Firebase Installations / GMS bucket",
+   "evidence": "string `generatefid.lock`, `CrossProcessLock`, `registerTriggerAsync failed with throwable`",
+   "confidence": "Sedang (bucket)",
+   "kind": "mapping-md",
+   "note": "Firebase Installations / GMS bucket"
+  },
+  "w4.c6": {
+   "new": "recovered.w4.FirebaseAnalyticsAndroidXDrawable",
+   "dugaan": "Bucket synthetic (Firebase Analytics + AndroidX drawable + coroutines)",
+   "evidence": "string `ga_conversion`, `engagement_time_msec`, `ad_event_id`; pemakaian Nezuko hanya `c6.w(obj)` = throwOnFailure/Result check coroutine",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (Firebase Analytics + AndroidX drawable + coroutines)"
+  },
+  "s4.h": {
+   "new": "recovered.s4.ComposeUnitParcelFirebase",
+   "dugaan": "Bucket synthetic (Compose unit + Parcel + Firebase + drawable)",
+   "evidence": "pemakaian `h.K(9.5d)`/`h.L(11)` = sp/dp factory; isi file campuran SQLite/Parcel/XmlPullParser",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (Compose unit + Parcel + Firebase + drawable)"
+  },
+  "a6.b": {
+   "new": "recovered.a6.OkHttpHeadersComposeText",
+   "dugaan": "Bucket synthetic (OkHttp headers + Compose text + Material)",
+   "evidence": "string `Cache-Control`, `paragraphInfoList`, `Filled.Tune`",
+   "confidence": "Tinggi (bucket)",
+   "kind": "mapping-md",
+   "note": "Bucket synthetic (OkHttp headers + Compose text + Material)"
+  }
+ },
+ "limit": "Original developer names/comments are not stored in the APK; recovered names are evidence-based reconstructions, synthetic bucket classes never had a single original name."
+}
