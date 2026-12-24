@@ -1,0 +1,15 @@
+package j8;
+
+import java.util.List;
+import javax.net.ssl.SSLSocket;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface o {
+    boolean a(SSLSocket sSLSocket);
+
+    String b(SSLSocket sSLSocket);
+
+    boolean c();
+
+    void d(SSLSocket sSLSocket, String str, List list);
+}

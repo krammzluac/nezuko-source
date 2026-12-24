@@ -1,0 +1,8 @@
+# File besar di atas batas GitHub 100MB/file
+*.apk
+*.xapk
+*.zip
+*.tar.gz
+*.jar
+ghidra.zip
+jdk.tar.gz

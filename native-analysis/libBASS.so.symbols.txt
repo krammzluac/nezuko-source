@@ -1,0 +1,455 @@
+
+Symbol table '.dynsym' contains 452 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpriority@LIBC (2)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND setpriority@LIBC (2)
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_create@LIBC (2)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_detach@LIBC (2)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_join@LIBC (2)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_init@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_settype@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_init@LIBC (2)
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_destroy@LIBC (2)
+    16: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_destroy@LIBC (2)
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_trylock@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_init@LIBC (2)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_destroy@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_wrlock@LIBC (2)
+    23: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_unlock@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_rdlock@LIBC (2)
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_init@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_broadcast@LIBC (2)
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND usleep@LIBC (2)
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_destroy@LIBC (2)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_signal@LIBC (2)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock_gettime@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_timedwait_monotonic_np@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_wait@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND mlock@LIBC (2)
+    34: 00000000     0 FUNC    GLOBAL DEFAULT  UND munlock@LIBC (2)
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND strdup@LIBC (2)
+    36: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+    37: 00000000     0 FUNC    GLOBAL DEFAULT  UND strpbrk@LIBC (2)
+    38: 00000000     0 FUNC    GLOBAL DEFAULT  UND strchr@LIBC (2)
+    39: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcasecmp@LIBC (2)
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND strrchr@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    42: 00000000     0 FUNC    GLOBAL DEFAULT  UND sprintf@LIBC (2)
+    43: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcat@LIBC (2)
+    44: 00000000     0 FUNC    GLOBAL DEFAULT  UND getaddrinfo@LIBC (2)
+    45: 00000000     0 FUNC    GLOBAL DEFAULT  UND fcntl@LIBC (2)
+    46: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncasecmp@LIBC (2)
+    47: 00000000     0 FUNC    GLOBAL DEFAULT  UND socket@LIBC (2)
+    48: 00000000     0 FUNC    GLOBAL DEFAULT  UND connect@LIBC (2)
+    49: 00000000     0 FUNC    GLOBAL DEFAULT  UND select@LIBC (2)
+    50: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (3)
+    51: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    52: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (3)
+    53: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    54: 00000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+    55: 00000000     0 FUNC    GLOBAL DEFAULT  UND freeaddrinfo@LIBC (2)
+    56: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    57: 00000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+    58: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoull@LIBC (2)
+    59: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+    60: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    61: 00000000     0 FUNC    GLOBAL DEFAULT  UND shutdown@LIBC (2)
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND send@LIBC (2)
+    63: 00000000     0 FUNC    GLOBAL DEFAULT  UND setsockopt@LIBC (2)
+    64: 00000000     0 FUNC    GLOBAL DEFAULT  UND recv@LIBC (2)
+    65: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr8
+    66: 00000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+    67: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoul@LIBC (2)
+    68: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_ANDROIDCONFIGURATION
+    69: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_ANDROIDSIMPLEBUFFERQUEUE
+    70: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_VOLUME
+    71: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_PLAY
+    72: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+    73: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceil@LIBC (4)
+    74: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceilf@LIBC (4)
+    75: 00000000     0 FUNC    GLOBAL DEFAULT  UND log@LIBC (4)
+    76: 00000000     0 FUNC    GLOBAL DEFAULT  UND pow@LIBC (4)
+    77: 00000000     0 FUNC    GLOBAL DEFAULT  UND exp@LIBC (4)
+    78: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memclr4
+    79: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    80: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_RECORD
+    81: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+    82: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memmove
+    83: 000126f5   536 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetSync
+    84: 0000bf55    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SetConfig
+    85: 0000bf65    40 FUNC    GLOBAL DEFAULT   12 BASS_SetConfig
+    86: 0000bf8d     6 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetConfig
+    87: 0000bf95    44 FUNC    GLOBAL DEFAULT   12 BASS_GetConfig
+    88: 0000bfc1   128 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SetConfigPtr
+    89: 0000c041    36 FUNC    GLOBAL DEFAULT   12 BASS_SetConfigPtr
+    90: 0000c065    56 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetConfigPtr
+    91: 0000c09d    40 FUNC    GLOBAL DEFAULT   12 BASS_GetConfigPtr
+    92: 0000c0c5     8 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetVersion
+    93: 0000c0cd     8 FUNC    GLOBAL DEFAULT   12 BASS_GetVersion
+    94: 0000c0d5     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ErrorGetCode
+    95: 0000c0d9    20 FUNC    GLOBAL DEFAULT   12 BASS_ErrorGetCode
+    96: 0000c0ed    34 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetDeviceInfo
+    97: 0000c111    96 FUNC    GLOBAL DEFAULT   12 BASS_GetDeviceInfo
+    98: 0000c225    22 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Init
+    99: 0000c23d   556 FUNC    GLOBAL DEFAULT   12 BASS_Init
+   100: 0000c8c5   212 FUNC    GLOBAL DEFAULT   12 BASS_Start
+   101: 0000c469    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SetDevice
+   102: 0000c475    68 FUNC    GLOBAL DEFAULT   12 BASS_SetDevice
+   103: 0000c4b9     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetDevice
+   104: 0000c4bd    68 FUNC    GLOBAL DEFAULT   12 BASS_GetDevice
+   105: 0000c501    10 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Free
+   106: 0000c50d   344 FUNC    GLOBAL DEFAULT   12 BASS_Free
+   107: 0000c665   260 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetInfo
+   108: 0000c769    68 FUNC    GLOBAL DEFAULT   12 BASS_GetInfo
+   109: 0000c7ad    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Update
+   110: 0000c7b9    84 FUNC    GLOBAL DEFAULT   12 BASS_Update
+   111: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettid@LIBC (2)
+   112: 0000c80d     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetCPU
+   113: 0000c811   168 FUNC    GLOBAL DEFAULT   12 BASS_GetCPU
+   114: 0000c8b9    10 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Start
+   115: 0000c999    10 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Stop
+   116: 0000c9a5    36 FUNC    GLOBAL DEFAULT   12 BASS_Stop
+   117: 0000c9c9    10 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Pause
+   118: 0000c9d5    40 FUNC    GLOBAL DEFAULT   12 BASS_Pause
+   119: 0000c9fd     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1IsStarted
+   120: 0000ca01    36 FUNC    GLOBAL DEFAULT   12 BASS_IsStarted
+   121: 0000ca25    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SetVolume
+   122: 0000ca31    72 FUNC    GLOBAL DEFAULT   12 BASS_SetVolume
+   123: 0000ca79     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1GetVolume
+   124: 0000ca7d    48 FUNC    GLOBAL DEFAULT   12 BASS_GetVolume
+   125: 0000caad    54 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1PluginLoad
+   126: 0000cae5   256 FUNC    GLOBAL DEFAULT   12 BASS_PluginLoad
+   127: 0000cbe5    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1PluginFree
+   128: 0000cbf1   264 FUNC    GLOBAL DEFAULT   12 BASS_PluginFree
+   129: 0000ccf9    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1PluginEnable
+   130: 0000cd09    64 FUNC    GLOBAL DEFAULT   12 BASS_PluginEnable
+   131: 0000cd49   656 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1PluginGetInfo
+   132: 0000cfd9    72 FUNC    GLOBAL DEFAULT   12 BASS_PluginGetInfo
+   133: 0000d021    20 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Set3DFactors
+   134: 0000d035    52 FUNC    GLOBAL DEFAULT   12 BASS_Set3DFactors
+   135: 0000d069   196 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Get3DFactors
+   136: 0000d12d    52 FUNC    GLOBAL DEFAULT   12 BASS_Get3DFactors
+   137: 0000d161   116 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Set3DPosition
+   138: 0000d26d    60 FUNC    GLOBAL DEFAULT   12 BASS_Set3DPosition
+   139: 0000d2a9    84 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Get3DPosition
+   140: 0000d2fd    60 FUNC    GLOBAL DEFAULT   12 BASS_Get3DPosition
+   141: 0000d3d5    32 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1Apply3D
+   142: 0000d3f5    32 FUNC    GLOBAL DEFAULT   12 BASS_Apply3D
+   143: 0000d415    34 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleLoad
+   144: 0000d439   672 FUNC    GLOBAL DEFAULT   12 BASS_SampleLoad
+   145: 0000e9c9   100 FUNC    GLOBAL DEFAULT   12 BASS_StreamCreateFile
+   146: 000107e5   504 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetLength
+   147: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+   148: 0000d7d1   128 FUNC    GLOBAL DEFAULT   12 BASS_SampleFree
+   149: 0000d6d9    26 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleCreate
+   150: 0000d6f5   208 FUNC    GLOBAL DEFAULT   12 BASS_SampleCreate
+   151: 0000d7c5    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleFree
+   152: 0000d851    76 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleSetData
+   153: 0000d89d    64 FUNC    GLOBAL DEFAULT   12 BASS_SampleSetData
+   154: 0000d8dd    76 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleGetData
+   155: 0000d929    52 FUNC    GLOBAL DEFAULT   12 BASS_SampleGetData
+   156: 0000d95d   632 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleGetInfo
+   157: 0000dbd5    52 FUNC    GLOBAL DEFAULT   12 BASS_SampleGetInfo
+   158: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy4
+   159: 0000dc09   508 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleSetInfo
+   160: 0000de05   132 FUNC    GLOBAL DEFAULT   12 BASS_SampleSetInfo
+   161: 0000de89     8 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleGetChannel
+   162: 0000de91  1356 FUNC    GLOBAL DEFAULT   12 BASS_SampleGetChannel
+   163: 0000e3dd    58 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleGetChannels
+   164: 0000e419    84 FUNC    GLOBAL DEFAULT   12 BASS_SampleGetChannels
+   165: 0000e46d    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1SampleStop
+   166: 0000e479    44 FUNC    GLOBAL DEFAULT   12 BASS_SampleStop
+   167: 0000e4a5    34 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1MusicLoad
+   168: 0000e4c9   500 FUNC    GLOBAL DEFAULT   12 BASS_MusicLoad
+   169: 000109f1   412 FUNC    GLOBAL DEFAULT   12 BASS_ChannelFlags
+   170: 0000e6bd    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1MusicFree
+   171: 0000e6c9    80 FUNC    GLOBAL DEFAULT   12 BASS_MusicFree
+   172: 0000e719   224 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamCreate
+   173: 0000e7f9   280 FUNC    GLOBAL DEFAULT   12 BASS_StreamCreate
+   174: 0000e965    64 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamCreateConst
+   175: 0000e9a5    34 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamCreateFile
+   176: 0000ea2d   138 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamCreateURL
+   177: 0000eab9   568 FUNC    GLOBAL DEFAULT   12 BASS_StreamCreateURL
+   178: 0000ecf1    64 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamCreateFileUser
+   179: 0000ed31    84 FUNC    GLOBAL DEFAULT   12 BASS_StreamCreateFileUser
+   180: 0000ed85    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamFree
+   181: 0000ed91    84 FUNC    GLOBAL DEFAULT   12 BASS_StreamFree
+   182: 0000ede5     8 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamGetFilePosition
+   183: 0000eded   296 FUNC    GLOBAL DEFAULT   12 BASS_StreamGetFilePosition
+   184: 0000ef15   120 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamPutData
+   185: 0000ef8d   464 FUNC    GLOBAL DEFAULT   12 BASS_StreamPutData
+   186: 0000f15d    80 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1StreamPutFileData
+   187: 0000f1ad   352 FUNC    GLOBAL DEFAULT   12 BASS_StreamPutFileData
+   188: 0000f30d    34 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordGetDeviceInfo
+   189: 0000f331    96 FUNC    GLOBAL DEFAULT   12 BASS_RecordGetDeviceInfo
+   190: 0000f391    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordInit
+   191: 0000f39d   152 FUNC    GLOBAL DEFAULT   12 BASS_RecordInit
+   192: 0000f435    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordSetDevice
+   193: 0000f441    68 FUNC    GLOBAL DEFAULT   12 BASS_RecordSetDevice
+   194: 0000f485     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordGetDevice
+   195: 0000f489    72 FUNC    GLOBAL DEFAULT   12 BASS_RecordGetDevice
+   196: 0000f4d1    10 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordFree
+   197: 0000f4dd   108 FUNC    GLOBAL DEFAULT   12 BASS_RecordFree
+   198: 0000f549   252 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordGetInfo
+   199: 0000f645    48 FUNC    GLOBAL DEFAULT   12 BASS_RecordGetInfo
+   200: 0000f675     4 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordGetInputName
+   201: 0000f679    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordSetInput
+   202: 0000f685    40 FUNC    GLOBAL DEFAULT   12 BASS_RecordSetInput
+   203: 0000f6ad    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordGetInput
+   204: 0000f6b9    32 FUNC    GLOBAL DEFAULT   12 BASS_RecordGetInput
+   205: 0000f6d9   224 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1RecordStart
+   206: 0000f7b9   332 FUNC    GLOBAL DEFAULT   12 BASS_RecordStart
+   207: 0000f959    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelBytes2Seconds
+   208: 0000f965    80 FUNC    GLOBAL DEFAULT   12 BASS_ChannelBytes2Seconds
+   209: 0000f9b5    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSeconds2Bytes
+   210: 0000f9c1   108 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSeconds2Bytes
+   211: 0000fa2d     6 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetDevice
+   212: 0000fa35   200 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetDevice
+   213: 0000fafd    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetDevice
+   214: 0000fb0d   544 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetDevice
+   215: 0000fd2d     6 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelIsActive
+   216: 0000fd35   216 FUNC    GLOBAL DEFAULT   12 BASS_ChannelIsActive
+   217: 0000fe0d   388 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetInfo
+   218: 0000ff91   420 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetInfo
+   219: 00010135  1380 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetTags
+   220: 00010699   332 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetTags
+   221: 000109dd    20 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelFlags
+   222: 00010b8d    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelUpdate
+   223: 00010b9d   136 FUNC    GLOBAL DEFAULT   12 BASS_ChannelUpdate
+   224: 00010c25    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelLock
+   225: 00010c35   200 FUNC    GLOBAL DEFAULT   12 BASS_ChannelLock
+   226: 00010cfd    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelFree
+   227: 00010d09    96 FUNC    GLOBAL DEFAULT   12 BASS_ChannelFree
+   228: 00010d69    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelPlay
+   229: 00010d79   568 FUNC    GLOBAL DEFAULT   12 BASS_ChannelPlay
+   230: 00010fb1    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelStop
+   231: 00010fbd   112 FUNC    GLOBAL DEFAULT   12 BASS_ChannelStop
+   232: 0001102d    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelPause
+   233: 00011039   284 FUNC    GLOBAL DEFAULT   12 BASS_ChannelPause
+   234: 00011155    20 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetAttribute
+   235: 00011169    20 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetAttribute
+   236: 0001117d    80 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetAttribute
+   237: 000111cd    22 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetAttribute
+   238: 000111e5   132 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetAttributeEx
+   239: 00011269    18 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetAttributeEx
+   240: 0001127d   132 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetAttributeEx
+   241: 00011301    18 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetAttributeEx
+   242: 00011313    22 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSlideAttribute
+   243: 00011329   480 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSlideAttribute
+   244: 00000000     0 FUNC    GLOBAL DEFAULT  UND log10@LIBC (4)
+   245: 00011509    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelIsSliding
+   246: 00011519    76 FUNC    GLOBAL DEFAULT   12 BASS_ChannelIsSliding
+   247: 00011565    40 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSet3DAttributes
+   248: 0001158d    76 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSet3DAttributes
+   249: 000115d9   388 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGet3DAttributes
+   250: 0001175d    64 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGet3DAttributes
+   251: 0001179d   100 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSet3DPosition
+   252: 00011801    52 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSet3DPosition
+   253: 00011835    76 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGet3DPosition
+   254: 00011881    76 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGet3DPosition
+   255: 000118cd     8 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetLength
+   256: 000118d5    24 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetPosition
+   257: 000118ed   212 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetPosition
+   258: 000119c1     8 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetPosition
+   259: 000119c9   192 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetPosition
+   260: 00011a89     6 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetLevel
+   261: 00011a91   108 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetLevel
+   262: 00011b3d  1508 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetLevelEx
+   263: 00011afd    64 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetLevelEx
+   264: 00012199  1212 FUNC    GLOBAL DEFAULT   12 BASS_ChannelGetData
+   265: 00012121   120 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelGetData
+   266: 00012655   160 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetSync
+   267: 0001290d    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveSync
+   268: 0001291d   216 FUNC    GLOBAL DEFAULT   12 BASS_ChannelRemoveSync
+   269: 000129f5   164 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetDSP
+   270: 00012a99   132 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetDSP
+   271: 00012b1d    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveDSP
+   272: 00012b2d   236 FUNC    GLOBAL DEFAULT   12 BASS_ChannelRemoveDSP
+   273: 00012c19    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetLink
+   274: 00012c29   248 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetLink
+   275: 00012d21    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveLink
+   276: 00012d31   136 FUNC    GLOBAL DEFAULT   12 BASS_ChannelRemoveLink
+   277: 00012db9    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelSetFX
+   278: 00012dc9   372 FUNC    GLOBAL DEFAULT   12 BASS_ChannelSetFX
+   279: 00012f3d    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveFX
+   280: 00012f4b     4 FUNC    GLOBAL DEFAULT   12 BASS_ChannelRemoveFX
+   281: 00012f4f    20 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1FXSetParameters
+   282: 00013011    20 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1FXGetParameters
+   283: 00013025    12 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1FXReset
+   284: 00013031   212 FUNC    GLOBAL DEFAULT   12 BASS_FXReset
+   285: 00013105    14 FUNC    GLOBAL DEFAULT   12 Java_com_un4seen_bass_BASS_BASS_1FXSetPriority
+   286: 00013115   108 FUNC    GLOBAL DEFAULT   12 BASS_FXSetPriority
+   287: 00013181    52 FUNC    GLOBAL DEFAULT   12 JNI_OnLoad
+   288: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+   289: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+   290: 00000000     0 FUNC    GLOBAL DEFAULT  UND readlink@LIBC (2)
+   291: 00000000     0 FUNC    GLOBAL DEFAULT  UND AAssetManager_fromJava
+   292: 00000000     0 FUNC    GLOBAL DEFAULT  UND AAssetManager_open
+   293: 00000000     0 FUNC    GLOBAL DEFAULT  UND AAsset_openFileDescriptor
+   294: 00000000     0 FUNC    GLOBAL DEFAULT  UND AAsset_close
+   295: 00000000     0 FUNC    GLOBAL DEFAULT  UND read@LIBC (2)
+   296: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+   297: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoll@LIBC (2)
+   298: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memset
+   299: 00000000     0 FUNC    GLOBAL DEFAULT  UND acosf@LIBC (4)
+   300: 00000000     0 FUNC    GLOBAL DEFAULT  UND slCreateEngine
+   301: 00000000     0 OBJECT  GLOBAL DEFAULT  UND SL_IID_ENGINE
+   302: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+   303: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgets@LIBC (2)
+   304: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+   305: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+   306: 0001bc3d    32 FUNC    GLOBAL DEFAULT   12 BASS_RecordGetInputName
+   307: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memmove4
+   308: 0001c87b     8 FUNC    GLOBAL DEFAULT   12 BASS_FXSetParameters
+   309: 0001c883     8 FUNC    GLOBAL DEFAULT   12 BASS_FXGetParameters
+   310: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (2)
+   311: 00000000     0 FUNC    GLOBAL DEFAULT  UND fstat@LIBC (2)
+   312: 00000000     0 FUNC    GLOBAL DEFAULT  UND lseek64@LIBC (2)
+   313: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcpy@LIBC (2)
+   314: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memcpy8
+   315: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (2)
+   316: 0003f010     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config6logvolE
+   317: 0003f014     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config6logpanE
+   318: 0003f018     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config8floatdspE
+   319: 0003f01c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9pausestopE
+   320: 0003f020     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config13sample1handleE
+   321: 0003f024     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config6bufferE
+   322: 0003f028     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9recbufferE
+   323: 0003f02c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config12updateperiodE
+   324: 0003f030     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config13updatethreadsE
+   325: 0003f034     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10devnonstopE
+   326: 0003f038     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10devtimeoutE
+   327: 0003f03c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config13mp3ignorewaveE
+   328: 0003f040     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9mp3errorsE
+   329: 0003f044     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10mp3oldgapsE
+   330: 0003f048     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10oggprescanE
+   331: 0003f04c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7defsrcqE
+   332: 0003f050     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10samdefsrcqE
+   333: 0003f054     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7gvolmodE
+   334: 0003f058     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7gvolsamE
+   335: 0003f05c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7gvolstrE
+   336: 0003f060     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config5alg3dE
+   337: 0003f064     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9netbufferE
+   338: 0003f068     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10nettimeoutE
+   339: 0003f06c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config14netreadtimeoutE
+   340: 0003f070     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9netprebufE
+   341: 0003f074     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config11netplaylistE
+   342: 0003f078     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config12netlistdepthE
+   343: 0003f07c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7netseekE
+   344: 0003f080     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config11netrestrateE
+   345: 0003f084     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10netpassiveE
+   346: 0003f088     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config13netprebufwaitE
+   347: 0003f090     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config7netmetaE
+   348: 0003f094     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config8netagentE
+   349: 0003f098     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config8netproxyE
+   350: 0003f09c     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10modvirtualE
+   351: 0003f0a0     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config11modloadprocE
+   352: 0003f0a4     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9devbufferE
+   353: 0003f0a8     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9devperiodE
+   354: 0003f0ac     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config6aaudioE
+   355: 0003f0b0     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config9sessionidE
+   356: 0003f0b4     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config5noamcE
+   357: 0003f0b8     4 OBJECT  GLOBAL DEFAULT   21 _ZN6config10aacprescanE
+   358: 0003f0bc     4 OBJECT  GLOBAL DEFAULT   21 AAudio_createStreamBuilder
+   359: 0003f0c0     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_delete
+   360: 0003f0c4     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_openStream
+   361: 0003f0c8     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setBufferCapacityInFrames
+   362: 0003f0cc     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setDataCallback
+   363: 0003f0d0     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setErrorCallback
+   364: 0003f0d4     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setFramesPerDataCallback
+   365: 0003f0d8     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setPerformanceMode
+   366: 0003f0dc     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setSampleRate
+   367: 0003f0e0     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setSessionId
+   368: 0003f0e4     4 OBJECT  GLOBAL DEFAULT   21 AAudioStreamBuilder_setUsage
+   369: 0003f0e8     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_close
+   370: 0003f0ec     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getBufferSizeInFrames
+   371: 0003f0f0     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getChannelCount
+   372: 0003f0f4     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getFormat
+   373: 0003f0f8     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getFramesPerBurst
+   374: 0003f0fc     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getPerformanceMode
+   375: 0003f100     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_getSampleRate
+   376: 0003f104     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_requestStart
+   377: 0003f108     4 OBJECT  GLOBAL DEFAULT   21 AAudioStream_requestStop
+   378: 0003f210     4 OBJECT  GLOBAL DEFAULT   22 AAudioStream_setBufferSizeInFrames
+   379: 0003f214     4 OBJECT  GLOBAL DEFAULT   22 AAudioStream_waitForStateChange
+   380: 0003f218     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_createDecoderByType
+   381: 0003f21c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_delete
+   382: 0003f220     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_configure
+   383: 0003f224     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_start
+   384: 0003f228     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_flush
+   385: 0003f22c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_getInputBuffer
+   386: 0003f230     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_getOutputBuffer
+   387: 0003f234     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_dequeueInputBuffer
+   388: 0003f238     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_queueInputBuffer
+   389: 0003f23c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_dequeueOutputBuffer
+   390: 0003f240     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_getOutputFormat
+   391: 0003f244     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_releaseOutputBuffer
+   392: 0003f248     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_getName
+   393: 0003f24c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaCodec_releaseName
+   394: 0003f250     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_new
+   395: 0003f254     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_delete
+   396: 0003f258     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_setDataSourceFd
+   397: 0003f25c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_setDataSource
+   398: 0003f260     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_setDataSourceCustom
+   399: 0003f264     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_getTrackCount
+   400: 0003f268     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_getTrackFormat
+   401: 0003f26c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_selectTrack
+   402: 0003f270     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_readSampleData
+   403: 0003f274     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_getSampleTime
+   404: 0003f278     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_advance
+   405: 0003f27c     4 OBJECT  GLOBAL DEFAULT   22 _AMediaExtractor_seekTo
+   406: 0003f280     4 OBJECT  GLOBAL DEFAULT   22 _AMediaDataSource_new
+   407: 0003f284     4 OBJECT  GLOBAL DEFAULT   22 _AMediaDataSource_delete
+   408: 0003f288     4 OBJECT  GLOBAL DEFAULT   22 _AMediaDataSource_setGetSize
+   409: 0003f110     4 OBJECT  GLOBAL DEFAULT   21 _AMediaDataSource_setReadAt
+   410: 0003f114     4 OBJECT  GLOBAL DEFAULT   21 _AMediaDataSource_setUserdata
+   411: 0003f118     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_new
+   412: 0003f11c     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_delete
+   413: 0003f120     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_getInt32
+   414: 0003f124     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_getInt64
+   415: 0003f128     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_getString
+   416: 0003f12c     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_setInt32
+   417: 0003f130     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_setString
+   418: 0003f134     4 OBJECT  GLOBAL DEFAULT   21 _AMediaFormat_setBuffer
+   419: 0003f138     4 OBJECT  GLOBAL DEFAULT   21 AMEDIAFORMAT_KEY_CHANNEL_COUNT
+   420: 0003f13c     4 OBJECT  GLOBAL DEFAULT   21 AMEDIAFORMAT_KEY_DURATION
+   421: 0003f140     4 OBJECT  GLOBAL DEFAULT   21 AMEDIAFORMAT_KEY_MIME
+   422: 0003f144     4 OBJECT  GLOBAL DEFAULT   21 AMEDIAFORMAT_KEY_IS_ADTS
+   423: 0003f148     4 OBJECT  GLOBAL DEFAULT   21 AMEDIAFORMAT_KEY_SAMPLE_RATE
+   424: 0003f150     8 OBJECT  GLOBAL DEFAULT   21 _ZN6config6verifyE
+   425: 0003f158    36 OBJECT  GLOBAL DEFAULT   21 jnifuncs
+   426: 00000000     0 FUNC    GLOBAL DEFAULT  UND cos@LIBC (4)
+   427: 00000000     0 FUNC    GLOBAL DEFAULT  UND sin@LIBC (4)
+   428: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+   429: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinf@LIBC (4)
+   430: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinh@LIBC (4)
+   431: 00000000     0 FUNC    GLOBAL DEFAULT  UND tan@LIBC (4)
+   432: 00000000     0 FUNC    GLOBAL DEFAULT  UND exp2@LIBC (4)
+   433: 00000000     0 FUNC    GLOBAL DEFAULT  UND expf@LIBC (4)
+   434: 00000000     0 FUNC    GLOBAL DEFAULT  UND lrand48@LIBC (2)
+   435: 00000000     0 FUNC    GLOBAL DEFAULT  UND logf@LIBC (4)
+   436: 00000000     0 FUNC    GLOBAL DEFAULT  UND memalign@LIBC (2)
+   437: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+   438: 00000000     0 FUNC    GLOBAL DEFAULT  UND __aeabi_memmove8
+   439: 00000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+   440: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan@LIBC (4)
+   441: 00000000     0 FUNC    GLOBAL DEFAULT  UND floor@LIBC (4)
+   442: 00000000     0 FUNC    GLOBAL DEFAULT  UND qsort@LIBC (2)
+   443: 00000000     0 FUNC    GLOBAL DEFAULT  UND ldexp@LIBC (2)
+   444: 0003f17c     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start
+   445: 00051e84     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+   446: 00000000     0 FUNC    GLOBAL DEFAULT  UND raise@LIBC (2)
+   447: 0003f17c     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+   448: 00000000     0 FUNC    WEAK   DEFAULT  UND __gnu_Unwind_Find_exidx
+   449: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_begin_cleanup
+   450: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_type_match
+   451: 00000000     0 NOTYPE  WEAK   DEFAULT  UND __cxa_call_unexpected

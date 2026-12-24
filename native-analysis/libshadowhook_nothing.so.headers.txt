@@ -1,0 +1,50 @@
+There are 7 section headers, starting at offset 0x1b4:
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .dynsym           DYNSYM          000000f4 0000f4 000010 10   A  3   1  4
+  [ 2] .hash             HASH            00000104 000104 000010 04   A  1   0  4
+  [ 3] .dynstr           STRTAB          00000114 000114 00001a 00   A  0   0  1
+  [ 4] .dynamic          DYNAMIC         00001130 000130 000048 08  WA  3   0  4
+  [ 5] .relro_padding    NOBITS          00001178 000178 000e88 00  WA  0   0  1
+  [ 6] .shstrtab         STRTAB          00000000 000178 000039 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 6 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  PHDR           0x000034 0x00000034 0x00000034 0x000c0 0x000c0 R   0x4
+  LOAD           0x000000 0x00000000 0x00000000 0x0012e 0x0012e R E 0x1000
+  LOAD           0x000130 0x00001130 0x00001130 0x00048 0x00ed0 RW  0x1000
+  DYNAMIC        0x000130 0x00001130 0x00001130 0x00048 0x00048 RW  0x4
+  GNU_RELRO      0x000130 0x00001130 0x00001130 0x00048 0x00ed0 R   0x1
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .dynsym .hash .dynstr 
+   02     .dynamic .relro_padding 
+   03     .dynamic 
+   04     .dynamic .relro_padding 
+   05     
+
+Dynamic section at offset 0x130 contains 9 entries:
+  Tag        Type                         Name/Value
+ 0x0000000e (SONAME)                     Library soname: [libshadowhook_nothing.so]
+ 0x0000001e (FLAGS)                      BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x00000006 (SYMTAB)                     0xf4
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0x114
+ 0x0000000a (STRSZ)                      26 (bytes)
+ 0x00000004 (HASH)                       0x104
+ 0x00000000 (NULL)                       0x0

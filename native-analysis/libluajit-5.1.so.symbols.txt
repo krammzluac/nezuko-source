@@ -1,0 +1,277 @@
+
+Symbol table '.dynsym' contains 274 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND pow@LIBC (3)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND sqrt@LIBC (3)
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND log@LIBC (3)
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND log10@LIBC (3)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND exp@LIBC (3)
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND sin@LIBC (3)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND cos@LIBC (3)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND tan@LIBC (3)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND asin@LIBC (3)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND acos@LIBC (3)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan@LIBC (3)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinh@LIBC (3)
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND cosh@LIBC (3)
+    16: 00000000     0 FUNC    GLOBAL DEFAULT  UND tanh@LIBC (3)
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan2@LIBC (3)
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND fmod@LIBC (3)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND ldexp@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND frexp@LIBC (3)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND modf@LIBC (3)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    23: 00000000     0 FUNC    GLOBAL DEFAULT  UND exit@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcpy@LIBC (2)
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncpy@LIBC (2)
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (2)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND read@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+    34: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputs@LIBC (2)
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (2)
+    36: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+    37: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    38: 00000000     0 FUNC    GLOBAL DEFAULT  UND setitimer@LIBC (2)
+    39: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigemptyset@LIBC (2)
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+    42: 00000000     0 FUNC    GLOBAL DEFAULT  UND ferror@LIBC (2)
+    43: 00000000     0 FUNC    GLOBAL DEFAULT  UND strerror@LIBC (2)
+    44: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+    45: 00000000     0 FUNC    GLOBAL DEFAULT  UND feof@LIBC (2)
+    46: 00000000     0 FUNC    GLOBAL DEFAULT  UND fread@LIBC (2)
+    47: 00000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (2)
+    48: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    49: 00000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+    50: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+    51: 00000000     0 FUNC    GLOBAL DEFAULT  UND mprotect@LIBC (2)
+    52: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap64@LIBC (2)
+    53: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (4)
+    54: 00000000     0 FUNC    GLOBAL DEFAULT  UND strchr@LIBC (2)
+    55: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlerror@LIBC (4)
+    56: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgets@LIBC (2)
+    57: 00000000     0 FUNC    GLOBAL DEFAULT  UND mremap@LIBC (2)
+    58: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+    59: 00000000     0 FUNC    WEAK   DEFAULT  UND getauxval@LIBC (2)
+    60: 00000000     0 FUNC    WEAK   DEFAULT  UND dl_iterate_phdr@LIBC (4)
+    61: 00000000     0 FUNC    GLOBAL DEFAULT  UND rewind@LIBC (2)
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+    63: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlcpy@LIBC (2)
+    64: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+    65: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (4)
+    66: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+    67: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+    68: 00000000     0 FUNC    GLOBAL DEFAULT  UND fstat@LIBC (2)
+    69: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendfile64@LIBC (2)
+    70: 00000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+    71: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    72: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    73: 00000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+    74: 00000000     0 FUNC    GLOBAL DEFAULT  UND atoi@LIBC (2)
+    75: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (4)
+    76: 00000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+    77: 00000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+    78: 00000000     0 FUNC    GLOBAL DEFAULT  UND strdup@LIBC (2)
+    79: 00000000     0 FUNC    GLOBAL DEFAULT  UND lseek64@LIBC (2)
+    80: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoul@LIBC (2)
+    81: 00000000     0 FUNC    GLOBAL DEFAULT  UND putchar@LIBC (2)
+    82: 00000000     0 FUNC    GLOBAL DEFAULT  UND pclose@LIBC (2)
+    83: 00000000     0 FUNC    GLOBAL DEFAULT  UND fseeko@LIBC (2)
+    84: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftello@LIBC (2)
+    85: 00000000     0 FUNC    GLOBAL DEFAULT  UND setvbuf@LIBC (2)
+    86: 00000000     0 FUNC    GLOBAL DEFAULT  UND clearerr@LIBC (2)
+    87: 00000000     0 FUNC    GLOBAL DEFAULT  UND getc@LIBC (2)
+    88: 00000000     0 FUNC    GLOBAL DEFAULT  UND ungetc@LIBC (2)
+    89: 00000000     0 FUNC    GLOBAL DEFAULT  UND fscanf@LIBC (2)
+    90: 00000000     0 FUNC    GLOBAL DEFAULT  UND popen@LIBC (2)
+    91: 00000000     0 FUNC    GLOBAL DEFAULT  UND tmpfile@LIBC (2)
+    92: 00000000     0 FUNC    GLOBAL DEFAULT  UND system@LIBC (2)
+    93: 00000000     0 FUNC    GLOBAL DEFAULT  UND remove@LIBC (2)
+    94: 00000000     0 FUNC    GLOBAL DEFAULT  UND rename@LIBC (2)
+    95: 00000000     0 FUNC    GLOBAL DEFAULT  UND mkstemp@LIBC (2)
+    96: 00000000     0 FUNC    GLOBAL DEFAULT  UND getenv@LIBC (2)
+    97: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock@LIBC (2)
+    98: 00000000     0 FUNC    GLOBAL DEFAULT  UND gmtime_r@LIBC (2)
+    99: 00000000     0 FUNC    GLOBAL DEFAULT  UND strftime@LIBC (2)
+   100: 00000000     0 FUNC    GLOBAL DEFAULT  UND time@LIBC (2)
+   101: 00000000     0 FUNC    GLOBAL DEFAULT  UND localtime_r@LIBC (2)
+   102: 00000000     0 FUNC    GLOBAL DEFAULT  UND mktime@LIBC (2)
+   103: 00000000     0 FUNC    GLOBAL DEFAULT  UND difftime@LIBC (2)
+   104: 00000000     0 FUNC    GLOBAL DEFAULT  UND setlocale@LIBC (2)
+   105: 00000000     0 FUNC    GLOBAL DEFAULT  UND strrchr@LIBC (2)
+   106: 00000000     0 FUNC    GLOBAL DEFAULT  UND dl_unwind_find_exidx@LIBC (4)
+   107: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+   108: 00000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (2)
+   109: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+   110: 000245b0   108 FUNC    GLOBAL DEFAULT   13 lua_pushlstring
+   111: 0001a500    92 FUNC    GLOBAL DEFAULT   13 lua_sethook
+   112: 00024a54   176 FUNC    GLOBAL DEFAULT   13 lua_newuserdata
+   113: 0007f8a0   624 FUNC    GLOBAL DEFAULT   13 luaopen_ffi
+   114: 00072920   128 FUNC    GLOBAL DEFAULT   13 luaL_openlib
+   115: 000729a0   212 FUNC    GLOBAL DEFAULT   13 luaL_setfuncs
+   116: 00073aac   948 FUNC    GLOBAL DEFAULT   13 xdl_lzma_decompress
+   117: 00073eac    72 FUNC    GLOBAL DEFAULT   13 xdl_util_ends_with
+   118: 00011024     4 FUNC    GLOBAL DEFAULT   13 luaL_argerror
+   119: 000217f8   100 FUNC    GLOBAL DEFAULT   13 lua_remove
+   120: 000218d4    44 FUNC    GLOBAL DEFAULT   13 lua_replace
+   121: 000259e4   376 FUNC    GLOBAL DEFAULT   13 luaL_testudata
+   122: 0003291c   168 FUNC    GLOBAL DEFAULT   13 lua_loadx
+   123: 000231e4   404 FUNC    GLOBAL DEFAULT   13 luaL_optnumber
+   124: 00073324   332 FUNC    GLOBAL DEFAULT   13 xdl_iterate_phdr_impl
+   125: 00074e60    88 FUNC    GLOBAL DEFAULT   13 xdl_info
+   126: 00072648   276 FUNC    GLOBAL DEFAULT   13 luaL_execresult
+   127: 0007318c   156 FUNC    GLOBAL DEFAULT   13 luaL_newstate
+   128: 0001102c    64 FUNC    GLOBAL DEFAULT   13 luaL_where
+   129: 00022aa0   724 FUNC    GLOBAL DEFAULT   13 lua_lessthan
+   130: 000255a0   304 FUNC    GLOBAL DEFAULT   13 lua_getupvalue
+   131: 000223b0   244 FUNC    GLOBAL DEFAULT   13 lua_isstring
+   132: 00032db0   188 FUNC    GLOBAL DEFAULT   13 luaL_loadbufferx
+   133: 0001106c    40 FUNC    GLOBAL DEFAULT   13 luaL_error
+   134: 00026720    16 FUNC    GLOBAL DEFAULT   13 lua_call
+   135: 00024120   252 FUNC    GLOBAL DEFAULT   13 lua_tocfunction
+   136: 00018dc0   428 FUNC    GLOBAL DEFAULT   13 lua_newstate
+   137: 00023f2c   148 FUNC    GLOBAL DEFAULT   13 luaL_checkoption
+   138: 00026ac8   128 FUNC    GLOBAL DEFAULT   13 lua_resume
+   139: 00026c74    24 FUNC    GLOBAL DEFAULT   13 lua_getallocf
+   140: 00026c8c    20 FUNC    GLOBAL DEFAULT   13 lua_setallocf
+   141: 00072588   192 FUNC    GLOBAL DEFAULT   13 luaL_fileresult
+   142: 00072d90    40 FUNC    GLOBAL DEFAULT   13 luaL_addstring
+   143: 00073110   124 FUNC    GLOBAL DEFAULT   13 luaL_unref
+   144: 00022774   812 FUNC    GLOBAL DEFAULT   13 lua_equal
+   145: 00032da8     8 FUNC    GLOBAL DEFAULT   13 luaL_loadfile
+   146: 00032e8c   184 FUNC    GLOBAL DEFAULT   13 luaL_loadbuffer
+   147: 00024344   228 FUNC    GLOBAL DEFAULT   13 lua_tothread
+   148: 000215c8   120 FUNC    GLOBAL DEFAULT   13 lua_checkstack
+   149: 00023974   228 FUNC    GLOBAL DEFAULT   13 lua_toboolean
+   150: 00023fc0   352 FUNC    GLOBAL DEFAULT   13 lua_objlen
+   151: 00072db8    84 FUNC    GLOBAL DEFAULT   13 luaL_pushresult
+   152: 0007b1ec    52 FUNC    GLOBAL DEFAULT   13 luaopen_os
+   153: 00082cdc   700 FUNC    GLOBAL DEFAULT   13 luaL_openlibs
+   154: 00021f04   360 FUNC    GLOBAL DEFAULT   13 luaL_checktype
+   155: 00024740   208 FUNC    GLOBAL DEFAULT   13 lua_pushcclosure
+   156: 0007d06c    52 FUNC    GLOBAL DEFAULT   13 luaopen_debug
+   157: 00017710     8 FUNC    GLOBAL DEFAULT   13 lua_getinfo
+   158: 00022ef8   396 FUNC    GLOBAL DEFAULT   13 lua_tonumberx
+   159: 00023be0   392 FUNC    GLOBAL DEFAULT   13 luaL_checklstring
+   160: 00075708   296 FUNC    GLOBAL DEFAULT   13 luaopen_base
+   161: 000246e4    92 FUNC    GLOBAL DEFAULT   13 lua_pushfstring
+   162: 00023378   380 FUNC    GLOBAL DEFAULT   13 lua_tointeger
+   163: 000252f4   360 FUNC    GLOBAL DEFAULT   13 lua_getfenv
+   164: 0007275c   268 FUNC    GLOBAL DEFAULT   13 luaL_findtable
+   165: 00072868   184 FUNC    GLOBAL DEFAULT   13 luaL_pushmodule
+   166: 00073ef4    84 FUNC    GLOBAL DEFAULT   13 xdl_util_trim_ending
+   167: 00074e50    16 FUNC    GLOBAL DEFAULT   13 xdl_iterate_phdr
+   168: 00079d58   372 FUNC    GLOBAL DEFAULT   13 luaopen_io
+   169: 00021d90   372 FUNC    GLOBAL DEFAULT   13 lua_type
+   170: 000234f4   420 FUNC    GLOBAL DEFAULT   13 lua_tointegerx
+   171: 00023a58   392 FUNC    GLOBAL DEFAULT   13 lua_tolstring
+   172: 0002461c   136 FUNC    GLOBAL DEFAULT   13 lua_pushstring
+   173: 000256d0   248 FUNC    GLOBAL DEFAULT   13 lua_upvalueid
+   174: 000267ac    56 FUNC    GLOBAL DEFAULT   13 lua_cpcall
+   175: 00072c68   296 FUNC    GLOBAL DEFAULT   13 luaL_addlstring
+   176: 00072ef0   332 FUNC    GLOBAL DEFAULT   13 luaL_addvalue
+   177: 00023698   328 FUNC    GLOBAL DEFAULT   13 luaL_checkinteger
+   178: 00026854   372 FUNC    GLOBAL DEFAULT   13 luaL_callmeta
+   179: 00032f44   200 FUNC    GLOBAL DEFAULT   13 luaL_loadstring
+   180: 000740a4   128 FUNC    GLOBAL DEFAULT   13 xdl_open
+   181: 00079398   136 FUNC    GLOBAL DEFAULT   13 luaopen_table
+   182: 000773ac    52 FUNC    GLOBAL DEFAULT   13 luaopen_bit
+   183: 00021640   132 FUNC    GLOBAL DEFAULT   13 luaL_checkstack
+   184: 00021758    20 FUNC    GLOBAL DEFAULT   13 lua_gettop
+   185: 00025e24   300 FUNC    GLOBAL DEFAULT   13 lua_rawset
+   186: 000263cc   176 FUNC    GLOBAL DEFAULT   13 luaL_setmetatable
+   187: 0007379c   488 FUNC    GLOBAL DEFAULT   13 xdl_linker_force_dlopen
+   188: 00011020     4 FUNC    GLOBAL DEFAULT   13 lua_error
+   189: 00023084   352 FUNC    GLOBAL DEFAULT   13 luaL_checknumber
+   190: 000269c8    12 FUNC    GLOBAL DEFAULT   13 lua_isyieldable
+   191: 000248dc   200 FUNC    GLOBAL DEFAULT   13 luaL_newmetatable
+   192: 00025b5c    44 FUNC    GLOBAL DEFAULT   13 luaL_checkudata
+   193: 00072b38   280 FUNC    GLOBAL DEFAULT   13 luaL_gsub
+   194: 0001a55c    12 FUNC    GLOBAL DEFAULT   13 lua_gethook
+   195: 000215c0     8 FUNC    GLOBAL DEFAULT   13 lua_status
+   196: 00074658   324 FUNC    GLOBAL DEFAULT   13 xdl_dsym
+   197: 00021ac4   240 FUNC    GLOBAL DEFAULT   13 lua_copy
+   198: 000249a4    76 FUNC    GLOBAL DEFAULT   13 lua_pushthread
+   199: 000265c4   348 FUNC    GLOBAL DEFAULT   13 lua_setupvalue
+   200: 00032b70   492 FUNC    GLOBAL DEFAULT   13 luaL_loadfilex
+   201: 00072a74   196 FUNC    GLOBAL DEFAULT   13 luaL_register
+   202: 00077898   164 FUNC    GLOBAL DEFAULT   13 luaopen_string
+   203: 00024b04   208 FUNC    GLOBAL DEFAULT   13 lua_concat
+   204: 0002486c   112 FUNC    GLOBAL DEFAULT   13 lua_createtable
+   205: 00032acc   164 FUNC    GLOBAL DEFAULT   13 lua_load
+   206: 00016dec   384 FUNC    GLOBAL DEFAULT   13 lua_getlocal
+   207: 000224a4   244 FUNC    GLOBAL DEFAULT   13 lua_isuserdata
+   208: 00024428   200 FUNC    GLOBAL DEFAULT   13 lua_topointer
+   209: 00017188    84 FUNC    GLOBAL DEFAULT   13 lua_setlocal
+   210: 00022d74   388 FUNC    GLOBAL DEFAULT   13 lua_tonumber
+   211: 00024840    44 FUNC    GLOBAL DEFAULT   13 lua_pushlightuserdata
+   212: 00026730   124 FUNC    GLOBAL DEFAULT   13 lua_pcall
+   213: 00026ea0   196 FUNC    GLOBAL DEFAULT   13 luaJIT_profile_stop
+   214: 00022260   336 FUNC    GLOBAL DEFAULT   13 lua_isnumber
+   215: 000246a4    64 FUNC    GLOBAL DEFAULT   13 lua_pushvfstring
+   216: 0001a4fc     4 FUNC    GLOBAL DEFAULT   13 luaJIT_version_2_1_1713087254
+   217: 00022154    24 FUNC    GLOBAL DEFAULT   13 lua_typename
+   218: 0002421c   296 FUNC    GLOBAL DEFAULT   13 lua_touserdata
+   219: 00024f60   384 FUNC    GLOBAL DEFAULT   13 lua_rawgeti
+   220: 00026b48   300 FUNC    GLOBAL DEFAULT   13 lua_gc
+   221: 00018228  1116 FUNC    GLOBAL DEFAULT   13 luaL_traceback
+   222: 000216c4   132 FUNC    GLOBAL DEFAULT   13 lua_xmove
+   223: 00072c50    24 FUNC    GLOBAL DEFAULT   13 luaL_buffinit
+   224: 0002185c   120 FUNC    GLOBAL DEFAULT   13 lua_insert
+   225: 00022598   476 FUNC    GLOBAL DEFAULT   13 lua_rawequal
+   226: 00024e74   236 FUNC    GLOBAL DEFAULT   13 lua_rawget
+   227: 000260e4   744 FUNC    GLOBAL DEFAULT   13 lua_setmetatable
+   228: 0007303c   212 FUNC    GLOBAL DEFAULT   13 luaL_ref
+   229: 00021c9c   244 FUNC    GLOBAL DEFAULT   13 lua_pushvalue
+   230: 0001a578    12 FUNC    GLOBAL DEFAULT   13 lua_gethookcount
+   231: 00024bd4   308 FUNC    GLOBAL DEFAULT   13 lua_gettable
+   232: 0002206c   232 FUNC    GLOBAL DEFAULT   13 luaL_checkany
+   233: 00025b88   308 FUNC    GLOBAL DEFAULT   13 lua_settable
+   234: 0003300c    92 FUNC    GLOBAL DEFAULT   13 lua_dump
+   235: 00074acc   780 FUNC    GLOBAL DEFAULT   13 xdl_addr
+   236: 00011010    16 FUNC    GLOBAL DEFAULT   13 lua_atpanic
+   237: 000191c0  1100 FUNC    GLOBAL DEFAULT   13 lua_close
+   238: 0002176c   140 FUNC    GLOBAL DEFAULT   13 lua_settop
+   239: 0002216c   244 FUNC    GLOBAL DEFAULT   13 lua_iscfunction
+   240: 00023d68   452 FUNC    GLOBAL DEFAULT   13 luaL_optlstring
+   241: 00025270   132 FUNC    GLOBAL DEFAULT   13 luaL_getmetafield
+   242: 000257c8   540 FUNC    GLOBAL DEFAULT   13 lua_upvaluejoin
+   243: 00025f50   404 FUNC    GLOBAL DEFAULT   13 lua_rawseti
+   244: 0002647c   328 FUNC    GLOBAL DEFAULT   13 lua_setfenv
+   245: 00073e70    60 FUNC    GLOBAL DEFAULT   13 xdl_util_starts_with
+   246: 00081c3c   132 FUNC    GLOBAL DEFAULT   13 luaopen_string_buffer
+   247: 0007bc50   936 FUNC    GLOBAL DEFAULT   13 luaopen_package
+   248: 000244f0    40 FUNC    GLOBAL DEFAULT   13 lua_pushnil
+   249: 00074280   552 FUNC    GLOBAL DEFAULT   13 xdl_sym
+   250: 00076e94   160 FUNC    GLOBAL DEFAULT   13 luaopen_math
+   251: 0001a16c   648 FUNC    GLOBAL DEFAULT   13 luaJIT_setmode
+   252: 000269d4   244 FUNC    GLOBAL DEFAULT   13 lua_yield
+   253: 00074224    92 FUNC    GLOBAL DEFAULT   13 xdl_close
+   254: 00072e0c   228 FUNC    GLOBAL DEFAULT   13 luaL_prepbuffer
+   255: 00073f48   348 FUNC    GLOBAL DEFAULT   13 xdl_util_get_api_level
+   256: 00074dd8   120 FUNC    GLOBAL DEFAULT   13 xdl_addr_clean
+   257: 00021748    16 FUNC    GLOBAL DEFAULT   13 lua_version
+   258: 000237e0   404 FUNC    GLOBAL DEFAULT   13 luaL_optinteger
+   259: 00024810    48 FUNC    GLOBAL DEFAULT   13 lua_pushboolean
+   260: 00024d08   364 FUNC    GLOBAL DEFAULT   13 lua_getfield
+   261: 0002545c   324 FUNC    GLOBAL DEFAULT   13 lua_next
+   262: 0001a568    16 FUNC    GLOBAL DEFAULT   13 lua_gethookmask
+   263: 00024518   108 FUNC    GLOBAL DEFAULT   13 lua_pushnumber
+   264: 00025cbc   360 FUNC    GLOBAL DEFAULT   13 lua_setfield
+   265: 00026f64    72 FUNC    GLOBAL DEFAULT   13 luaJIT_profile_dumpstack
+   266: 0007df3c   340 FUNC    GLOBAL DEFAULT   13 luaopen_jit
+   267: 00011028     4 FUNC    GLOBAL DEFAULT   13 luaL_typerror
+   268: 00017718   212 FUNC    GLOBAL DEFAULT   13 lua_getstack
+   269: 000249f0   100 FUNC    GLOBAL DEFAULT   13 lua_newthread
+   270: 00024584    44 FUNC    GLOBAL DEFAULT   13 lua_pushinteger
+   271: 000250e0   400 FUNC    GLOBAL DEFAULT   13 lua_getmetatable
+   272: 00026d18   392 FUNC    GLOBAL DEFAULT   13 luaJIT_profile_start
+   273: 00073470    56 FUNC    GLOBAL DEFAULT   13 xdl_iterate_get_full_pathname

@@ -1,0 +1,958 @@
+Android
+r26-beta2
+10636728
+<z}1)
+48sF	1.H
+M@9.v
+vwPjBJ
+4Mv,30F
+__cxa_finalize
+__cxa_atexit
+log10
+atan2
+ldexp
+frexp
+strlen
+lua_atpanic
+lua_error
+luaL_argerror
+luaL_typerror
+luaL_where
+luaL_error
+memchr
+memcmp
+strcpy
+strncpy
+lua_getlocal
+lua_setlocal
+lua_getinfo
+lua_getstack
+luaL_traceback
+lua_pushfstring
+lua_pushlstring
+lua_concat
+syscall
+close
+lua_newstate
+lua_close
+luaJIT_profile_stop
+luaJIT_setmode
+luaJIT_version_2_1_1713087254
+lua_sethook
+lua_gethook
+lua_gethookmask
+lua_gethookcount
+__errno
+fwrite
+fputs
+fputc
+lua_call
+lua_status
+lua_checkstack
+luaL_checkstack
+lua_xmove
+lua_version
+lua_gettop
+lua_settop
+lua_remove
+lua_insert
+lua_replace
+lua_copy
+lua_pushvalue
+lua_type
+luaL_checktype
+luaL_checkany
+lua_typename
+lua_iscfunction
+lua_isnumber
+lua_isstring
+lua_isuserdata
+lua_rawequal
+lua_equal
+lua_lessthan
+lua_tonumber
+lua_tonumberx
+luaL_checknumber
+luaL_optnumber
+lua_tointeger
+lua_tointegerx
+luaL_checkinteger
+luaL_optinteger
+lua_toboolean
+lua_tolstring
+luaL_checklstring
+luaL_optlstring
+luaL_checkoption
+strcmp
+lua_objlen
+lua_tocfunction
+lua_touserdata
+lua_tothread
+lua_topointer
+lua_pushnil
+lua_pushnumber
+lua_pushinteger
+lua_pushstring
+lua_pushvfstring
+lua_pushcclosure
+lua_pushboolean
+lua_pushlightuserdata
+lua_createtable
+luaL_newmetatable
+lua_pushthread
+lua_newthread
+lua_newuserdata
+lua_gettable
+lua_getfield
+lua_rawget
+lua_rawgeti
+lua_getmetatable
+luaL_getmetafield
+lua_getfenv
+lua_next
+lua_getupvalue
+lua_upvalueid
+lua_upvaluejoin
+luaL_testudata
+luaL_checkudata
+lua_settable
+lua_setfield
+lua_rawset
+lua_rawseti
+lua_setmetatable
+luaL_setmetatable
+lua_setfenv
+lua_setupvalue
+lua_pcall
+lua_cpcall
+luaL_callmeta
+lua_isyieldable
+lua_yield
+lua_resume
+lua_gc
+lua_getallocf
+lua_setallocf
+luaJIT_profile_start
+setitimer
+sigemptyset
+sigaction
+luaJIT_profile_dumpstack
+luaopen_ffi
+lua_loadx
+lua_load
+luaL_loadfilex
+fopen
+ferror
+strerror
+fclose
+fread
+luaL_loadfile
+luaL_loadbufferx
+luaL_loadbuffer
+luaL_loadstring
+lua_dump
+fflush
+memcpy
+memset
+munmap
+mprotect
+mmap64
+xdl_sym
+dlsym
+strchr
+xdl_open
+dlerror
+fgets
+xdl_close
+luaL_findtable
+mremap
+luaL_fileresult
+luaL_execresult
+luaL_pushmodule
+luaL_openlib
+luaL_setfuncs
+luaL_register
+luaL_gsub
+strstr
+luaL_addlstring
+luaL_buffinit
+luaL_addstring
+luaL_pushresult
+luaL_prepbuffer
+luaL_addvalue
+luaL_ref
+luaL_unref
+luaL_newstate
+xdl_iterate_phdr_impl
+xdl_util_get_api_level
+getauxval
+dl_iterate_phdr
+xdl_iterate_get_full_pathname
+rewind
+sscanf
+xdl_util_trim_ending
+strlcpy
+strncmp
+xdl_linker_force_dlopen
+dlopen
+pthread_mutex_lock
+pthread_mutex_unlock
+fstat
+sendfile64
+xdl_dsym
+xdl_lzma_decompress
+realloc
+malloc
+xdl_util_starts_with
+xdl_util_ends_with
+__system_property_get
+dlclose
+snprintf
+xdl_addr
+xdl_addr_clean
+xdl_iterate_phdr
+xdl_info
+calloc
+strdup
+lseek64
+luaopen_base
+strtoul
+putchar
+luaopen_math
+luaopen_bit
+luaopen_string
+luaopen_string_buffer
+luaopen_table
+luaopen_io
+pclose
+fseeko
+ftello
+setvbuf
+clearerr
+ungetc
+fscanf
+popen
+tmpfile
+luaopen_os
+system
+remove
+rename
+mkstemp
+getenv
+clock
+gmtime_r
+strftime
+localtime_r
+mktime
+difftime
+setlocale
+luaopen_package
+strrchr
+luaopen_debug
+luaopen_jit
+luaL_openlibs
+dl_unwind_find_exidx
+memmove
+fprintf
+abort
+libm.so
+libdl.so
+libc.so
+libluajit-5.1.so
+not enough memory
+error in error handling
+C++ exception
+string length overflow
+userdata length overflow
+stack overflow
+stack overflow (%s)
+table overflow
+table index is NaN
+table index is nil
+invalid key to 'next'
+attempt to call a %s value
+attempt to %s %s '%s' (a %s value)
+attempt to %s a %s value
+attempt to compare %s with %s
+attempt to compare two %s values
+loop in gettable
+loop in settable
+index
+perform arithmetic on
+concatenate
+get length of
+calling '%s' on bad self (%s)
+bad argument #%d to '%s' (%s)
+%s expected, got %s
+invalid value
+value expected
+coroutine expected
+nil or table expected
+Lua function expected
+function or level expected
+string/function/table expected
+boolean or proxy expected
+'for' initial value must be a number
+'for' limit must be a number
+'for' step must be a number
+no calling environment
+attempt to yield across C-call boundary
+bad light userdata pointer
+bad action while in __gc metamethod
+assertion failed!
+cannot change a protected metatable
+too many results to unpack
+reader function must return a string
+'tostring' must return a string to 'print'
+number out of range
+index out of range
+base out of range
+level out of range
+invalid level
+invalid option
+invalid option '%s'
+invalid format
+'setfenv' cannot change environment of given object
+cannot resume running coroutine
+cannot resume dead coroutine
+cannot resume non-suspended coroutine
+wrong number of arguments to 'insert'
+invalid value (%s) at index %d in table for 'concat'
+invalid order function for sorting
+attempt to use a closed file
+standard file is closed
+unable to generate a unique filename
+field '%s' missing in date table
+unable to dump given function
+string slice too long
+missing '[' after '%f' in pattern
+invalid pattern capture
+malformed pattern (ends with '%')
+malformed pattern (missing ']')
+unbalanced pattern
+pattern too complex
+invalid capture index
+too many captures
+unfinished capture
+invalid option '%s' to 'format'
+invalid replacement value (a %s)
+name conflict for module '%s'
+runtime code generation failed, restricted kernel?
+JIT compiler disabled
+unknown or malformed optimization flag '%s'
+attempt to load chunk with wrong mode
+%s near '%s'
+chunk has too many lines
+chunk has too many syntax levels
+malformed number
+unfinished long string
+unfinished long comment
+unfinished string
+invalid escape sequence
+invalid long string delimiter
+'%s' expected
+control structure too long
+function or expression too complex
+chunk has more than %d local variables
+main function has more than %d %s
+function at line %d has more than %d %s
+'%s' expected (to close '%s' at line %d)
+function too long for return fixup
+<name> or '...' expected
+ambiguous syntax (function call x new statement)
+function arguments expected
+unexpected symbol
+cannot use '...' outside a vararg function
+syntax error
+'=' or 'in' expected
+no loop to break
+undefined label '%s'
+duplicate label '%s'
+<goto %s> jumps into the scope of local '%s'
+cannot load incompatible bytecode
+cannot load malformed bytecode
+invalid C type
+size of C type is unknown or too large
+bad storage class
+declaration specifier expected
+undeclared or implicit tag '%s'
+attempt to redefine '%s'
+wrong number of type parameters
+too many initializers for '%s'
+cannot convert '%s' to '%s'
+attempt to get length of '%s'
+attempt to concatenate '%s' and '%s'
+attempt to perform arithmetic on '%s' and '%s'
+attempt to compare '%s' with '%s'
+'%s' is not callable
+wrong number of arguments for function call
+'%s' has no member named '%s'
+'%s' cannot be indexed
+'%s' cannot be indexed with '%s'
+'%s' has no '%s' metamethod
+attempt to write to constant location
+missing declaration for symbol '%s'
+bad callback
+too many callbacks
+NYI: packed bit fields
+NYI: cannot call this C function (yet)
+cannot put buffer into itself
+bad options table
+cannot serialize '%s'
+cannot deserialize tag 0x%02x
+cannot deserialize dictionary index %d
+too deep to serialize
+duplicate table key
+unexpected end of buffer
+left-over data in buffer
+ in function '%s'
+stdin
+ctype
+numeric
+collate
+monetary
+	no module '%s' in file '%s'
+short_src
+namewhat
+count
+Unknown ARM float register
+unknown personality routine
+builtin:%s
+repeat
+CrcGenerateTable
+isdst
+'package.preload' must be a table
+_NAME
+strhash
+strid
+mcode
+local
+0123456789ABCDEFPX
+break
+upvalues
+abort
+android_create_namespace
+xdl-namespace
+file (%p)
+loadlib
+'package.loaders' must be a table
+upval
+%p:%d
+(null)
+pairs
+start
+cannot resolve symbol '%s': %s
+XzUnpacker_IsStreamWasFinished
+[vdso]
+cannot close standard file
+LUA_PATH
+(*vararg)
+<string>
+__loader_android_create_namespace
+/system/lib
+running
+table.new
+file (closed)
+require
+_Unwind_VRS_Pop
+return
+loop or previous error loading module '%s'
+stitch
+_Unwind_Resume
+unsupported arm register
+elseif
+source
+trace
+"%s":%d
+[builtin#
+char(%d)
+local variables
+%s at line %d
+XzUnpacker_Code
+stderr
+loaders
+unknown register
+/dev/urandom
+VM handler failed: 
+XzUnpacker_Free
+/system/bin/app_process32
+.symtab
+LOADLIB: %s
+up-recursion
+metatable
+libunwind: %s - %s
+getRegister
+global
+0123456789abcdef
+variable names
+struct
+android_dlopen_ext
+app_process32
+table.clear
+module '%s' not found:%s
+jit.profile
+bytecodes
+cdata<%s>: %p
+cdata<%s>: %d
+ in function <%s:%d>
+<name>
+not found
+undefined symbol: %s
+tail return
+_Unwind_Resume() can't return
+[builtin:
+while
+too many arguments
+searchpath
+C type
+setFloatRegister
+%s:%d: %s
+metamethod
+[string]
+0123456789abcdefpx
+/sdcard
+%s/%s
+./?.lua;/usr/local/share/luajit-2.1/?.lua;/usr/local/share/lua/5.1/?.lua;/usr/local/share/lua/5.1/?/init.lua
+__index
+gcconsts
+unwind_phase2
+dlopen failed
+linker
+external hook
+(error object is not a string)
+buffer
+boolean
+until
+/storage
+package
+loaded
+currentline
+children
+32bit
+softfp
+index inlined table detected but pr function requires extra words
+^$*+?.([%-
+upvalue
+cannot read %s: %s
+_PRELOAD
+%x-%x r
+linedefined
+stackslots
+down-recursion
+ProcessDescriptors
+_Unwind_VRS_Get_Internal
+setRegister
+string
+proto
+_VMEVENTS
+bytecode instructions
+union
+PANIC: unprotected error in call to Lua API (
+ (deleted)
+suspended
+'package.%s' must be a string
+nexit
+during phase1 personality function said it would stop here, but now in phase2 it did not stop here
+getInfoFromEHABISection
+userdata
+/system/build.prop
+module
+string/number/__tostring
+ at %p
+too many captures
+isvararg
+LuaJIT 2.1.1713087254
+[string "
+stack traceback:
+GROUP
+ro.build.version.sdk
+config
+lua_debug> 
+interpreter
+thread
+cdata
+/* GNU ld script
+_PACKAGE
+debug
+nparams
+=(debug command)
+maxtrace	maxrecord
+maxirconst
+maxside
+maxsnap	minstitch
+hotloop
+hotexit
+tryside
+instunroll
+loopunroll
+callunroll	recunroll	sizemcode
+maxmcode
+%s:%d
+(*temporary)
+%s.so
+LUA_CPATH
+jit.util
+params
+nconsts
+linktype
+table
+method
+%s: %s
+pragma
+too many nested functions
+flnSu
+tail-recursion
+string.buffer
+FILE*
+luaJIT_BC_%s
+Invalid descriptor kind found.
+number
+false
+constants
+/system/lib:/vendor/lib
+	no file '%s'
+lastlinedefined
+_Unwind_VRS_Set
+<eof>
+cannot open %s: %s
+flush
+lib%s
+too many upvalues
+/system/lib/liblzma.so
+clear
+closed file
+narrow
+ctype<%s>
+tostring
+INPUT
+type parameter
+align
+=(load)
+normal
+stdout
+unsupported register class
+Type matching not implemented
+no value
+field
+0123456789ABCDEF
+_LOADED
+ro.build.version.sdk=
+Lua 5.1
+luaopen_%s
+__index__newindex__gc__mode__eq__len__lt__le__concat__call__add__sub__mul__div__mod__pow__unm__metatable__tostring__new__pairs__ipairs
+ in main chunk
+signal
+XzUnpacker_Construct
+month
+cpath
+preload
+seeall
+path too long
+activelines
+getFloatRegister
+	[builtin#%d]:
+<number>
+(binary)
+=stdin
+Crc64GenerateTable
+coroutine
+jit.opt
+__mode
+LUA_NOENV
+error loading module '%s' from file '%s':
+'module' not called from a Lua function
+ARMv6
+ARMv6T2
+ARMv7
+ARMv8
+VFPv2
+VFPv3
+function
+<identifier>
+<integer>
+aligned
+__aligned__
+packed
+__packed__
+__mode__
+vector_size
+__vector_size__
+ERROR in finalizer: 
+/system/bin/linker
+/memfd:
+/proc/self/maps
+.gnu_debugdata
+restart
+collect
+count
+setpause
+setstepmul
+	isrunning
+_LOADLIB
+./?.so;/usr/local/lib/lua/5.1/?.so;/usr/local/lib/lua/5.1/loadall.so
+	no field package.preload['%s']
+Linux
+__tostring
+*`-(+\,
+-,.`/
+0$0@0\0x0
+1T285D6
+6$7T5
+	2K2K
+K2K2K2
+(for index)
+(for limit)
+(for step)
+(for generator)
+(for state)
+(for control)
+o*do^
+wJbvn
+va_list
+__builtin_va_list
+__gnuc_va_list
+ptrdiff_t
+size_t
+wchar_t
+int8_t
+int16_t
+int32_t
+int64_t
+uint8_t
+uint16_t
+uint32_t
+uint64_t
+intptr_t
+uintptr_t
+ssize_t
+_Bool
+__int8
+__int16
+__int32
+__int64
+float
+double
+short
+_Complex
+complex
+__complex
+__complex__
+signed
+__signed
+__signed__
+unsigned
+const
+__const
+__const__
+volatile
+__volatile
+__volatile__
+restrict
+__restrict
+__restrict__
+inline
+__inline
+__inline__
+typedef
+extern
+static
+register
+__extension__
+__attribute
+__attribute__
+__asm
+__asm__
+__declspec
+__cdecl
+__thiscall
+__fastcall
+__stdcall
+__ptr32
+__ptr64
+struct
+union
+sizeof
+__alignof
+__alignof__
+Fassert
+boolean
+userdata
+string
+upval
+thread
+proto
+function
+trace
+cdata
+table
+number
+typeDnext
+Epairs@
+Fipairs
+getmetatableLsetmetatable
+getfenv
+setfenvFrawget
+rawset
+rawequal
+unpack
+selectHtonumberHtostring
+errorEpcall
+xpcall
+loadfile
+loadstring
+dofile
+gcinfo
+collectgarbage
+newproxy
+tostring
+print
+_VERSION
+status
+running
+isyieldable
+createEyieldFresume
+floor
+ceilDsqrt
+log10
+frexp
+modfClog
+Eatan2
+fmodEldexpCmin
+random
+randomseed
+EtobitDbnotEbswapFlshift
+rshift
+arshift
+rorDband
+tohex
+DbyteDcharCsub
+repGreverse
+lower
+upper
+match
+gmatch
+format
+foreachi
+foreach
+insert
+remove
+concat
+close
+write
+flush
+setvbuf
+lines
+__tostring
+__index
+popen
+tmpfile
+close
+write
+flush
+input
+output
+lines
+execute
+remove
+rename
+tmpname
+getenv
+clock
+difftime	setlocale
+/tmp/lua_XXXXXX
+getregistry
+getmetatable
+setmetatable
+getfenv
+setfenv
+getinfo
+getlocal
+setlocal
+getupvalue
+setupvalue	upvalueid
+upvaluejoin
+sethook
+gethook
+debug	traceback
+flush
+status
+security
+attach
+version_num
+version
+start
+start
+stop	dumpstack
+funcinfo
+funcbc
+funck
+funcuvname	traceinfo
+traceir
+tracek	tracesnap
+tracemc
+traceexitstub
+ircalladdr
+__index
+__newindex
+__len
+__concat
+__call
+__add
+__sub
+__mul
+__div
+__mod
+__pow
+__unm
+__tostring
+__pairs
+__ipairs
+__metatable
+__index
+__newindex
+__index
+typeof
+typeinfo
+istype
+sizeof
+alignof
+offsetof
+errno
+string
+metatype
+reset
+putcdata
+reserve
+commit
+encode
+decode
+__tostring
+__len
+buffer
+__metatable
+__index
+encode
+decode
+0`BM 
+/Ap@-
+aeabi
+C2.09
+.fini_array
+.ARM.exidx
+.text
+.note.android.ident
+.got.plt
+.rel.plt
+.ARM.attributes
+.dynstr
+.gnu.version_r
+.data.rel.ro
+.rel.dyn
+.gnu.version
+.dynsym
+.gnu.hash
+.dynamic
+.ARM.extab
+.shstrtab
+.rodata
+.data

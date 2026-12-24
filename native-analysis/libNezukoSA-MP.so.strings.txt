@@ -1,0 +1,7127 @@
+Android
+13750724
+G@ "H
+&l542
+nh*cd^(
+H4DNV
+[R`t7(
+~86r@5}
+__cxa_finalize
+__cxa_atexit
+_ZNSt6__ndk16chrono12steady_clock3nowEv
+__stack_chk_fail
+__stack_chk_guard
+_ZNSt6__ndk111this_thread9sleep_forERKNS_6chrono8durationIxNS_5ratioILx1ELx1000000000EEEEE
+__vsnprintf_chk
+dladdr
+_ZdlPv
+__cxa_end_cleanup
+__gxx_personality_v0
+__cxa_allocate_exception
+__cxa_throw
+__cxa_free_exception
+_ZTISt12length_error
+_ZNSt12length_errorD1Ev
+_ZNSt11logic_errorC2EPKc
+_ZTVSt12length_error
+_Znwj
+strlen
+_ZNSt6__ndk115__thread_structC1Ev
+pthread_create
+_ZNSt6__ndk16thread6detachEv
+_ZNSt6__ndk16threadD1Ev
+_ZNSt6__ndk120__throw_system_errorEiPKc
+strchr
+__strncpy_chk
+strncpy
+strcasecmp
+_ZNSt6__ndk119__thread_local_dataEv
+pthread_setspecific
+_ZNSt6__ndk115__thread_structD1Ev
+dlsym
+Java_com_nvidia_devtech_NvEventQueueActivity_mouseMoveEvent
+Java_com_nvidia_devtech_NvEventQueueActivity_updateCursorPos
+Java_com_nvidia_devtech_NvEventQueueActivity_mouseButtonEvent
+Java_com_nvidia_devtech_NvEventQueueActivity_onCaptureStatusChanged
+usleep
+pthread_exit
+__android_log_print
+strcmp
+shadowhook_hook_func_addr
+DobbyHook
+_ZTVN10__cxxabiv117__class_type_infoE
+_ZTVN10__cxxabiv120__si_class_type_infoE
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEjPKcj
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcj
+__strlen_chk
+__cxa_guard_acquire
+__cxa_guard_release
+__cxa_guard_abort
+__vsprintf_chk
+gettimeofday
+Java_com_nezukosamp_game_SAMP_initializeSAMP
+Java_com_nezukosamp_game_ui_UI_keyboardSend
+Java_com_nezukosamp_game_ui_UI_sendDirectInput
+Java_com_nvidia_devtech_NvEventQueueActivity_onNativeKeyEvent
+JNI_OnLoad
+sigemptyset
+sigaction
+dlopen
+shadowhook_init
+_exit
+__cxa_begin_catch
+__cxa_end_catch
+_ZSt9terminatev
+memchr
+_ZNSt20bad_array_new_lengthC1Ev
+_ZTISt20bad_array_new_length
+_ZNSt20bad_array_new_lengthD1Ev
+_ZTISt12out_of_range
+_ZNSt12out_of_rangeD1Ev
+_ZTVSt12out_of_range
+_ZNKSt6__ndk18ios_base6getlocEv
+_ZNKSt6__ndk16locale9use_facetERNS0_2idE
+_ZNSt6__ndk16localeD1Ev
+memcmp
+_ZNSt6__ndk14stoiERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPji
+_ZNSt6__ndk14stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPj
+_ZNSt6__ndk15ctypeIcE2idE
+_ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE5closeEv
+_ZNSt6__ndk18ios_base5clearEj
+_ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEED1Ev
+_ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED2Ev
+_ZNSt6__ndk19basic_iosIcNS_11char_traitsIcEEED2Ev
+_ZTTNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+_ZNSt6__ndk18ios_base4initEPv
+_ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEEC1Ev
+_ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE4openEPKcj
+_ZTVNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEf
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE3putEc
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE5flushEv
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEi
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED2Ev
+_ZTTNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+_ZTVNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+_ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEE6sentryC1ERS3_b
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc
+__cxa_rethrow
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev
+_ZNSt6__ndk18ios_base33__set_badbit_and_consider_rethrowEv
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5eraseEjj
+getpid
+_ZNSt6__ndk19to_stringEy
+_ZNSt6__ndk19to_stringEi
+_ZNSt6__ndk1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_
+_ZNSt6__ndk19to_stringEx
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_
+strtoull
+_ZTVSt9exception
+_ZTISt9exception
+_ZNSt9exceptionD1Ev
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev
+access
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEj
+strtoll
+__memcpy_chk
+EVP_PKEY_new_raw_public_key
+EVP_MD_CTX_new
+EVP_DigestVerifyInit
+EVP_DigestVerify
+EVP_MD_CTX_free
+EVP_PKEY_free
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEjc
+munmap
+close
+__open_2
+lseek
+malloc
+inflateInit2_
+inflate
+inflateEnd
+pthread_detach
+sleep
+fopen
+fread
+fclose
+__strcpy_chk
+_ZNSt11logic_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+_ZTVSt16invalid_argument
+_ZTISt16invalid_argument
+_ZNSt16invalid_argumentD1Ev
+_ZNSt6__ndk15mutex4lockEv
+_ZNSt6__ndk15mutex6unlockEv
+shutdown
+_ZNSt6__ndk15mutexD1Ev
+_ZNSt6__ndk115recursive_mutexD1Ev
+inet_pton
+socket
+getaddrinfo
+setsockopt
+fcntl
+connect
+__errno
+getsockopt
+_ZTVNSt6__ndk117bad_function_callE
+_ZTINSt6__ndk117bad_function_callE
+_ZNSt9exceptionD2Ev
+freeaddrinfo
+recvfrom
+sendto
+getpeername
+getnameinfo
+getsockname
+TLS_client_method
+SSL_CTX_new
+SSL_CTX_ctrl
+ERR_get_error
+SSL_CTX_free
+SSL_CTX_set_default_passwd_cb_userdata
+SSL_CTX_use_certificate_chain_file
+SSL_CTX_use_PrivateKey_file
+SSL_shutdown
+SSL_free
+SSL_ctrl
+_ZNSt6__ndk111__call_onceERVmPvPFvS2_E
+SSL_CTX_get_ex_data
+SSL_CTX_set_verify
+SSL_new
+BIO_new_socket
+SSL_set_bio
+SSL_get_verify_result
+SSL_get1_peer_certificate
+SSL_get0_param
+X509_VERIFY_PARAM_set_hostflags
+X509_VERIFY_PARAM_set1_host
+CRYPTO_get_ex_new_index
+SSL_CTX_load_verify_locations
+SSL_CTX_set_default_verify_paths
+SSL_get_rbio
+BIO_ctrl
+SSL_connect
+SSL_get_error
+X509_check_ip_asc
+X509_check_host
+SSL_get_ex_data_X509_STORE_CTX_idx
+X509_STORE_CTX_get_ex_data
+SSL_get_SSL_CTX
+_ZNSt6__ndk119__shared_weak_count14__release_weakEv
+X509_STORE_CTX_get_current_cert
+X509_STORE_CTX_get_error_depth
+X509_STORE_CTX_get_error
+X509_verify_cert_error_string
+SSL_is_server
+SSL_get_verify_mode
+X509_free
+_ZNSt6__ndk19to_stringEj
+SSL_peek
+strncmp
+strcspn
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEED2Ev
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED1Ev
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEEC2Ev
+_ZTVNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEEE
+__emutls_get_address
+__cxa_thread_atexit
+ceilf
+_ZNSt6__ndk112__next_primeEj
+_ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEj
+_ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED2Ev
+_ZTTNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+_ZTVNSt6__ndk115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+_ZNSt6__ndk113random_deviceclEv
+_ZNSt6__ndk113random_deviceD1Ev
+_ZTVNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+EVP_sha256
+EVP_sha512
+EVP_md5
+EVP_DigestInit_ex
+EVP_DigestUpdate
+EVP_DigestFinal_ex
+_ZNSt6__ndk113random_deviceC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+SSL_pending
+SSL_read
+SSL_write
+_ZNSt6__ndk115recursive_mutexC1Ev
+_ZNSt6__ndk115recursive_mutex4lockEv
+_ZNSt6__ndk115recursive_mutex6unlockEv
+pthread_self
+i2d_X509
+SSL_CTX_get_cert_store
+X509_STORE_get0_objects
+OPENSSL_sk_num
+OPENSSL_sk_value
+X509_OBJECT_get_type
+X509_OBJECT_get0_X509
+X509_up_ref
+BIO_new_mem_buf
+PEM_read_bio_X509
+X509_STORE_add_cert
+ERR_peek_last_error
+BIO_free
+ERR_clear_error
+SSL_CTX_set_ex_data
+SSL_CTX_set_options
+SSL_CTX_set_num_tickets
+SSL_CTX_get_verify_mode
+_ZNSt6__ndk119__shared_weak_countD2Ev
+_ZTVN10__cxxabiv120__function_type_infoE
+_ZTVN10__cxxabiv119__pointer_type_infoE
+_ZTSNSt6__ndk117bad_function_callE
+_ZNKSt9exception4whatEv
+_ZTSNSt6__ndk110__function6__baseIFvvEEE
+_ZTINSt6__ndk110__function6__baseIFvvEEE
+_ZTSNSt6__ndk110__function6__baseIFbvEEE
+_ZTINSt6__ndk110__function6__baseIFbvEEE
+_ZTSNSt6__ndk110__function6__baseIFbPKcS3_EEE
+_ZTINSt6__ndk110__function6__baseIFbPKcS3_EEE
+_ZTSNSt6__ndk110__function6__baseIFvPKcS3_EEE
+_ZTINSt6__ndk110__function6__baseIFvPKcS3_EEE
+_ZTSNSt6__ndk110__function6__baseIFvPKcjS3_jEEE
+_ZTINSt6__ndk110__function6__baseIFvPKcjS3_jEEE
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE6setbufEPci
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7seekdirEj
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE7seekposENS_4fposI9mbstate_tEEj
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE4syncEv
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPci
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9underflowEv
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE5uflowEv
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9pbackfailEi
+_ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE8overflowEi
+_ZTINSt6__ndk115basic_streambufIcNS_11char_traitsIcEEEE
+_ZTSNSt6__ndk110__function6__baseIFbPKcjEEE
+_ZTINSt6__ndk110__function6__baseIFbPKcjEEE
+_ZTSNSt6__ndk110__function6__baseIFbPKcjjjEEE
+_ZTINSt6__ndk110__function6__baseIFbPKcjjjEEE
+_ZTSNSt6__ndk110__function6__baseIFbjjEEE
+_ZTINSt6__ndk110__function6__baseIFbjjEEE
+_ZNKSt6__ndk119__shared_weak_count13__get_deleterERKSt9type_info
+_ZTINSt6__ndk119__shared_weak_countE
+atoll
+fwrite
+realloc
+floorf
+sscanf
+_Znaj
+__cxa_pure_virtual
+localtime
+strftime
+__strncpy_chk2
+calloc
+strcpy
+_ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEjjPKcj
+_ZTVN10__cxxabiv121__vmi_class_type_infoE
+opus_decoder_create
+opus_decoder_destroy
+opus_decoder_ctl
+opus_decode
+_ZNSt6__ndk16thread4joinEv
+inet_addr
+_ZdaPv
+_ZTVNSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+_ZTVNSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+_ZTVNSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+_ZTSPFvvE
+_ZTIPFvvE
+_ZTSPDoFvvE
+_ZTIPDoFvvE
+_ZTSPFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+_ZTIPFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+_ZTINSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+_ZTSNSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+_ZTSFvvE
+_ZTIFvvE
+_ZTINSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+_ZTSNSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+_ZTINSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+_ZTSNSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+_ZTSNSt6__ndk110__function6__baseIFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtEEE
+_ZTINSt6__ndk110__function6__baseIFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtEEE
+_ZTSFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+_ZTIFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+opus_encoder_create
+opus_encoder_ctl
+opus_encoder_destroy
+opus_encode
+_ZNSt6__ndk16chrono12system_clock3nowEv
+inet_ntoa
+pthread_attr_init
+pthread_attr_setdetachstate
+pthread_mutex_lock
+pthread_mutex_unlock
+__memset_chk
+fseek
+ftell
+pthread_mutex_init
+pthread_mutex_destroy
+gethostbyname
+gethostname
+strrchr
+dlerror
+fgetc
+ungetc
+ferror
+strtol
+ldexpf
+qsort
+strstr
+fflush
+vfprintf
+__strchr_chk
+sincosf
+sysconf
+mprotect
+fgets
+sh_a32_get_rewrite_inst_len
+sh_a32_rewrite
+sh_a32_absolute_jump
+sh_a32_restore_ip
+sh_a32_relative_jump
+shadowhook_interceptor_glue
+shadowhook_interceptor_glue_vfpv3d16
+shadowhook_interceptor_glue_vfpv3d32
+sh_inst_hook
+sh_inst_rehook
+sh_inst_unhook
+sh_inst_free_after_dlclose
+sh_inst_build_glue_launcher
+sh_t16_get_rewrite_inst_len
+sh_t16_rewrite
+sh_t16_parse_it
+sh_t16_rewrite_it_else
+sh_t16_rewrite_it_then
+sh_t32_get_rewrite_inst_len
+sh_t32_rewrite
+sh_t32_absolute_jump
+sh_t32_restore_ip
+sh_t32_relative_jump
+sh_txx_is_addr_need_fix
+sh_txx_fix_addr
+bytesig_init
+bytesig_protect
+bytesig_unprotect
+sh_errno_is_invalid
+sh_errno_reset
+sh_errno_set
+sh_errno_get
+sh_errno_to_errmsg
+sh_log_get_debuggable
+sh_log_priority
+sh_log_set_debuggable
+sh_ref_init
+sh_ref_uninit
+sh_ref_lock
+sh_ref_unlock
+sh_ref_increment_count
+sh_ref_decrement_count
+sh_ref_is_destroyed
+sh_ref_delayed_destroy
+sh_trampo_init_mgr
+sh_trampo_alloc
+sh_trampo_alloc_between
+sh_trampo_free
+sh_util_starts_with
+sh_util_ends_with
+sh_util_get_api_level
+sh_util_get_arm_cpu_features
+sh_util_init
+sh_util_get_page_size
+sh_util_page_start
+sh_util_page_end
+sh_util_mprotect
+sh_util_clear_cache
+sh_util_is_thumb32
+sh_util_arm_expand_imm
+sh_util_write_inst
+sh_util_write
+sh_util_localtime_r
+sh_util_vsnprintf
+sh_util_snprintf
+sh_util_get_process_uptime
+sh_util_get_stable_timestamp
+sh_util_match_pathname
+sh_elf_alloc
+sh_elf_free
+sh_elf_cleanup_after_dlclose
+sh_enter_init
+sh_enter_alloc
+sh_enter_free
+sh_hub_record
+sh_hub_get_trampo_addr
+sh_hub_pop_stack
+sh_hub_create
+sh_hub_get_orig_addr
+sh_hub_destroy
+sh_hub_is_proxy_duplicated
+sh_hub_add_proxy
+sh_hub_del_proxy
+sh_hub_get_proxy_count
+sh_hub_allow_reentrant
+sh_hub_disallow_reentrant
+sh_hub_get_prev_func
+sh_hub_get_return_address
+sh_island_init
+sh_island_alloc
+sh_island_free
+sh_island_free_after_dlclose
+sh_island_cleanup_after_dlclose
+shadowhook_proxy_android_linker_soinfo_call_constructors
+shadowhook_proxy_android_linker_soinfo_call_destructors
+sh_linker_init
+sh_linker_register_dl_init_callback
+sh_linker_unregister_dl_init_callback
+sh_linker_register_dl_fini_callback
+sh_linker_unregister_dl_fini_callback
+sh_linker_get_addr_info_by_addr
+sh_linker_free_addr_info
+sh_linker_get_addr_info_by_name
+sh_linker_get_addr_info_by_handle
+sh_linker_close_handle
+sh_linker_copy_addr_info
+sh_linker_is_addr_in_elf_pt_load
+sh_recorder_get_recordable
+sh_recorder_set_recordable
+sh_recorder_add_op
+sh_recorder_add_unop
+sh_recorder_get
+sh_recorder_dump
+sh_recorder_trace_append
+sh_recorder_trace_backup_len
+sh_safe_init
+sh_safe_set_orig_addr
+sh_safe_pthread_getspecific
+sh_safe_pthread_setspecific
+sh_safe_pthread_mutex_lock
+sh_safe_pthread_mutex_unlock
+sh_safe_abort
+sh_safe_mmap
+sh_safe_munmap
+sh_safe_prctl
+sh_switch_init
+shadowhook_interceptor_caller
+sh_switch_hook
+sh_switch_hook_invisible
+sh_switch_unhook
+sh_switch_intercept
+sh_switch_unintercept
+sh_switch_free_after_dlclose
+sh_task_create_hook_by_target_addr
+sh_task_destroy
+sh_task_create_hook_by_sym_name
+sh_task_create_intercept_by_target_addr
+sh_task_create_intercept_by_sym_name
+sh_task_init
+sh_task_do
+sh_task_undo_and_destroy
+sh_xdl_open
+sh_xdl_sym
+sh_xdl_sym_dynsym
+sh_xdl_sym_symtab
+shadowhook_get_version
+shadowhook_get_init_errno
+shadowhook_get_mode
+shadowhook_get_debuggable
+shadowhook_set_debuggable
+shadowhook_get_recordable
+shadowhook_set_recordable
+shadowhook_get_disable
+shadowhook_set_disable
+shadowhook_get_errno
+shadowhook_to_errmsg
+shadowhook_hook_func_addr_2
+shadowhook_hook_sym_addr
+shadowhook_hook_sym_addr_2
+shadowhook_hook_sym_name
+shadowhook_hook_sym_name_2
+shadowhook_hook_sym_name_callback
+shadowhook_hook_sym_name_callback_2
+shadowhook_unhook
+shadowhook_intercept_instr_addr
+shadowhook_intercept_func_addr
+shadowhook_intercept_sym_addr
+shadowhook_intercept_sym_name
+shadowhook_intercept_sym_name_callback
+shadowhook_unintercept
+shadowhook_get_records
+shadowhook_dump_records
+shadowhook_dlopen
+shadowhook_dlclose
+xdl_close
+shadowhook_dlsym
+shadowhook_dlsym_dynsym
+shadowhook_dlsym_symtab
+shadowhook_register_dl_init_callback
+shadowhook_unregister_dl_init_callback
+shadowhook_register_dl_fini_callback
+shadowhook_unregister_dl_fini_callback
+shadowhook_get_prev_func
+shadowhook_pop_stack
+shadowhook_allow_reentrant
+shadowhook_disallow_reentrant
+shadowhook_get_return_address
+pthread_key_create
+pthread_getspecific
+__system_property_get
+getpagesize
+getauxval
+gettid
+syscall
+sigsetjmp
+write
+dlclose
+sigaddset64
+sigismember64
+sigfillset64
+sigemptyset64
+sigfillset
+sigismember
+sigaddset
+siglongjmp
+xdl_sym
+xdl_info
+strdup
+xdl_open2
+xdl_open
+xdl_dsym
+abort
+prctl
+pthread_rwlock_rdlock
+pthread_rwlock_unlock
+pthread_rwlock_wrlock
+xdl_addr4
+xdl_addr_clean
+pthread_key_delete
+strlcpy
+xdl_addr
+xdl_linker_force_dlopen
+xdl_util_ends_with
+xdl_iterate_phdr_impl
+xdl_util_get_api_level
+fstat
+xdl_iterate_get_full_pathname
+xdl_iterate_phdr
+xdl_util_get_pagesize
+__read_chk
+xdl_lzma_decompress
+xdl_linker_lock
+dl_iterate_phdr
+xdl_linker_unlock
+rewind
+xdl_util_trim_ending
+xdl_util_starts_with
+hysteresis_decision
+celt_lcg_rand
+bitexact_cos
+bitexact_log2tan
+compute_band_energies
+normalise_bands
+denormalise_bands
+anti_collapse
+spreading_decision
+haar1
+quant_all_bands
+resampling_factor
+comb_filter
+init_caps
+opus_strerror
+opus_get_version_string
+tf_select_table
+celt_encoder_get_size
+celt_encoder_init
+opus_custom_encoder_ctl
+celt_preemphasis
+celt_encode_with_ec
+celt_decoder_get_size
+celt_decoder_init
+opus_custom_decoder_ctl
+celt_decode_with_ec
+encode_pulses
+decode_pulses
+ec_tell_frac
+ec_dec_init
+ec_decode
+ec_decode_bin
+ec_dec_update
+ec_dec_bit_logp
+ec_dec_icdf
+ec_dec_uint
+ec_dec_bits
+ec_enc_init
+ec_encode
+ec_encode_bin
+ec_enc_bit_logp
+ec_enc_icdf
+ec_enc_uint
+ec_enc_bits
+ec_enc_patch_initial_bits
+ec_enc_shrink
+ec_enc_done
+opus_fft_impl
+opus_fft_c
+opus_ifft_c
+ec_laplace_encode
+ec_laplace_decode
+isqrt32
+frac_div32
+celt_rcp
+celt_rsqrt_norm
+celt_sqrt
+celt_cos_norm
+clt_mdct_forward_c
+clt_mdct_backward_c
+opus_custom_mode_create
+pitch_downsample
+celt_pitch_xcorr_c
+pitch_search
+remove_doubling
+_celt_lpc
+celt_fir_c
+celt_iir
+_celt_autocorr
+quant_coarse_energy
+quant_fine_energy
+quant_energy_finalise
+unquant_coarse_energy
+unquant_fine_energy
+unquant_energy_finalise
+amp2Log2
+eMeans
+clt_compute_allocation
+exp_rotation
+op_pvq_search_c
+alg_quant
+alg_unquant
+renormalise_vector
+stereo_itheta
+silk_CNG_Reset
+silk_CNG
+silk_encode_signs
+silk_decode_signs
+silk_init_decoder
+silk_decode_core
+silk_decode_frame
+silk_decode_parameters
+silk_decode_indices
+silk_decode_pulses
+silk_decoder_set_fs
+silk_Get_Decoder_Size
+silk_InitDecoder
+silk_Decode
+silk_Get_Encoder_Size
+silk_InitEncoder
+silk_Encode
+silk_encode_indices
+silk_encode_pulses
+silk_gains_quant
+silk_gains_dequant
+silk_gains_ID
+silk_interpolate
+silk_LP_variable_cutoff
+silk_NLSF_decode
+silk_NSQ_c
+silk_NSQ_del_dec_c
+silk_PLC_Reset
+silk_PLC
+silk_PLC_glue_frames
+silk_shell_encoder
+silk_shell_decoder
+silk_gain_iCDF
+silk_delta_gain_iCDF
+silk_LTP_per_index_iCDF
+silk_LTP_gain_iCDF_ptrs
+silk_LTP_gain_BITS_Q5_ptrs
+silk_LTP_vq_ptrs_Q7
+silk_LTP_vq_gain_ptrs_Q7
+silk_LTP_vq_sizes
+silk_NLSF_CB_NB_MB
+silk_NLSF_CB_WB
+silk_stereo_pred_quant_Q13
+silk_stereo_pred_joint_iCDF
+silk_stereo_only_code_mid_iCDF
+silk_LBRR_flags_iCDF_ptr
+silk_lsb_iCDF
+silk_LTPscale_iCDF
+silk_type_offset_VAD_iCDF
+silk_type_offset_no_VAD_iCDF
+silk_NLSF_interpolation_factor_iCDF
+silk_Quantization_Offsets_Q10
+silk_LTPScales_table_Q14
+silk_uniform3_iCDF
+silk_uniform4_iCDF
+silk_uniform5_iCDF
+silk_uniform6_iCDF
+silk_uniform8_iCDF
+silk_NLSF_EXT_iCDF
+silk_Transition_LP_B_Q28
+silk_Transition_LP_A_Q28
+silk_pitch_lag_iCDF
+silk_pitch_delta_iCDF
+silk_pitch_contour_iCDF
+silk_pitch_contour_NB_iCDF
+silk_pitch_contour_10_ms_iCDF
+silk_pitch_contour_10_ms_NB_iCDF
+silk_max_pulses_table
+silk_pulses_per_block_iCDF
+silk_pulses_per_block_BITS_Q5
+silk_rate_levels_iCDF
+silk_rate_levels_BITS_Q5
+silk_shell_code_table0
+silk_shell_code_table1
+silk_shell_code_table2
+silk_shell_code_table3
+silk_shell_code_table_offsets
+silk_sign_iCDF
+silk_VAD_Init
+silk_VAD_GetSA_Q8_c
+silk_control_audio_bandwidth
+silk_quant_LTP_gains
+silk_VQ_WMat_EC_c
+silk_HP_variable_cutoff
+silk_NLSF_encode
+silk_NLSF_VQ
+silk_NLSF_unpack
+silk_NLSF_del_dec_quant
+silk_process_NLSFs
+silk_stereo_LR_to_MS
+silk_stereo_MS_to_LR
+check_control_input
+silk_control_SNR
+silk_init_encoder
+silk_control_encoder
+silk_A2NLSF
+silk_ana_filt_bank_1
+silk_biquad_alt_stride1
+silk_biquad_alt_stride2_c
+silk_bwexpander_32
+silk_bwexpander
+silk_decode_pitch
+silk_inner_prod_aligned_scale
+silk_lin2log
+silk_log2lin
+silk_LPC_analysis_filter
+silk_LPC_inverse_pred_gain_c
+silk_LSFCosTab_FIX_Q12
+silk_NLSF2A
+silk_NLSF_stabilize
+silk_NLSF_VQ_weights_laroia
+silk_CB_lags_stage2_10_ms
+silk_CB_lags_stage3_10_ms
+silk_Lag_range_stage3_10_ms
+silk_CB_lags_stage2
+silk_CB_lags_stage3
+silk_Lag_range_stage3
+silk_nb_cbk_searchs_stage3
+silk_resampler_init
+silk_resampler
+silk_resampler_down2_3
+silk_resampler_down2
+silk_resampler_private_AR2
+silk_resampler_private_down_FIR
+silk_resampler_private_IIR_FIR
+silk_resampler_private_up2_HQ
+silk_resampler_private_up2_HQ_wrapper
+silk_Resampler_3_4_COEFS
+silk_Resampler_2_3_COEFS
+silk_Resampler_1_2_COEFS
+silk_Resampler_1_3_COEFS
+silk_Resampler_1_4_COEFS
+silk_Resampler_1_6_COEFS
+silk_Resampler_2_3_COEFS_LQ
+silk_resampler_frac_FIR_12
+silk_sigm_Q15
+silk_insertion_sort_increasing
+silk_insertion_sort_decreasing_int16
+silk_insertion_sort_increasing_all_values_int16
+silk_sum_sqr_shift
+silk_stereo_decode_pred
+silk_stereo_decode_mid_only
+silk_stereo_encode_pred
+silk_stereo_encode_mid_only
+silk_stereo_find_predictor
+silk_stereo_quant_pred
+silk_LPC_fit
+silk_LTP_analysis_filter_FIX
+silk_LTP_scale_ctrl_FIX
+silk_corrVector_FIX
+silk_corrMatrix_FIX
+silk_encode_do_VAD_FIX
+silk_encode_frame_FIX
+silk_find_LPC_FIX
+silk_find_LTP_FIX
+silk_find_pitch_lags_FIX
+silk_find_pred_coefs_FIX
+silk_noise_shape_analysis_FIX
+silk_process_gains_FIX
+silk_residual_energy_FIX
+silk_warped_autocorrelation_FIX_c
+silk_apply_sine_window
+silk_autocorr
+silk_burg_modified_c
+silk_k2a
+silk_k2a_Q16
+silk_pitch_analysis_core
+silk_scale_copy_vector16
+silk_scale_vector32_Q26_lshift_18
+silk_inner_prod_aligned
+silk_inner_prod16_aligned_64_c
+silk_schur64
+silk_schur
+encode_size
+opus_packet_get_samples_per_frame
+opus_packet_parse_impl
+opus_packet_parse
+opus_decoder_get_size
+opus_decoder_init
+opus_decode_native
+opus_packet_get_bandwidth
+opus_packet_get_nb_channels
+opus_packet_get_nb_frames
+opus_packet_get_nb_samples
+opus_decoder_get_nb_samples
+opus_encoder_get_size
+opus_encoder_init
+downmix_int
+frame_size_select
+compute_stereo_width
+opus_encode_native
+opus_packet_pad
+opus_repacketizer_init
+opus_repacketizer_cat
+opus_repacketizer_out_range_impl
+opus_repacketizer_get_size
+opus_repacketizer_create
+opus_repacketizer_destroy
+opus_repacketizer_get_nb_frames
+opus_repacketizer_out_range
+opus_repacketizer_out
+opus_packet_unpad
+opus_multistream_packet_pad
+opus_multistream_packet_unpad
+memcpy
+memmove
+memset
+fprintf
+libssl_3.so
+OPENSSL_3.0.0
+libcrypto_3.so
+libm.so
+libdl.so
+libc.so
+liblog.so
+libz.so
+libandroid.so
+libGLESv2.so
+libOpenSLES.so
+libdobby.so
+libc++_shared.so
+libNezukoSA-MP.so
+Usage: /fontsize [-3 to 5]
+%s: %s
+font_size=
+ui_scaling=
+mapping_targeting=
+TheCamera
+sessionToken
+challenge|
+range
+server
+Microphone Access
+Not Set
+SPACE
+BASS_StreamGetFilePosition
+BASS_RecordInit
+BASS_ChannelSetPosition
+0-pixel image
+invalid filter
+unknown code
+wrong channel count
+bad code lengths
+bad sizes
+###NavWindowingList
+false
+Unop on an error status task
+libandroidfw.so
+__dl___linker_init
+__dl__ZL29__linker_init_post_relocationR19KernelArgumentBlock
+txx rewrite: fix addr %x -> %x
+strtab_out_of_bounds_error
+app_process32
+/odm/lib/vndk-sp/
+_ZN7CCamera22m_f3rdPersonCHairMultXE
+Connected. Joining the game...
+0.3.7-R4
+page_size
+death_window_visible
+death_window_visible=
+button_panel_height=
+probes
+","dexHash":"
+HTTP/1.
+", response="
+map::at:  key not found
+[sv:err:record:init] : failed to set packet loss percent for encoder (code:%d)
+BASS_SetConfigPtr
+bad ctype
+outofdata
+no IDAT
+bad COM len
+bad SOF len
+max value > 65535
+shadowhook: unintercept(%p) FAILED. %d - %s
+Duplicate intercept
+FAILED
+switch-interceptor: size %zu: add(new) pre %x, data %x
+/system/lib/liblzma.so
+XzUnpacker_IsStreamWasFinished
+libunwind: %s - %s
+{FFFFFF}Client commands: {FF85A2}/nzkmenu /rec /q /quit /dl /odl /togdw /headmove /timestamp /pagesize [5-30] /fontsize [-3 to 5] /btn /ccmds /jigglepc /ntg /chatt /fpslimit
+, opaque="
+samp_version
+Select
+[sv:dbg:playback:free] : module released
+[sv:err:record:init] : failed to set inband fec for encoder (code:%d)
+127.0.0.1
+tRNS before PLTE
+bad DRI len
+%*s%.*s
+/proc/self/maps
+shadowhook: hook_sym_name(%s, %s, %p, %u) OK. return: %p. %d - %s
+Pending task
+Init linker mod failed
+Open ELF crashed
+switch: create, target_addr %x
+Type matching not implemented
+FrameLimiter: {00FF00}%d FPS
+ui_scaling
+mapping_show_menu
+button_panel_height
+mapping_attack=
+/base.apk
+http not initialized
+content-range
+Buttons
+Frame Limiter
+BACKSPACE
+NUM -
+[sv:dbg:channel:push] : lost packet to channel (speaker:%hu) (pack:%u;expPack:%u)
+[sv:dbg:network:sendcontrol] : sent cmd(%u) dataSize(%u) -> result(%d)
+[sv:err:network:receive] : network not initialized.
+[sv:err:bassinithook] : failed to initializing bass
+/data/data/com.nezukosamp.game/lib/libBASS.so
+BASS_Init
+bad png sig
+bad compression
+Adobe
+bad SOS len
+#RESIZE
+memWrite err buffer (%p) is null
+shadowhook: unintercept(%p) OK
+Init task mod failed
+linker: hook(invisible) soinfo::call_constructors
+switch: free_after_dlclose OK. target_addr %x
+G|%x;
+thumb: %shook (with island) OK. target %x
+[vdso]
+PC Jiggle: %s
+SA-MP/0.3
+_ZN5CDraw7ms_fFOVE
+protectAddr (_PROT_RWX_) failed: 0x%X -> using _PROT_RW_
+signature
+Basic 
+HTTP/1.0
+nzsec1
+Voice
+Controls
+Button Panel
+[sv:err:effect:apply] : failed to create effect (code:%d)
+[dbg:raknet:client:connect] : connecting to game server '%s:%i...'
+[sv:inf:network:serverInfo] : Record module already initialized or auto-init result
+[sv:dbg:record:init] : module initializing...
+[dbg:render:free] : module releasing...
+BASS_ChannelPause
+bad filter method
+first not IHDR
+no clear code
+too many codes
+bad TQ
+bad codelengths
+imgui.ini
+[%s][%s]
+memWrite err couldn't revert protection of address (%p, len: %zu, prot: %d)
+shadowhook: dlsym crashed - %p, %s
+failed
+in ELF-gap
+switch: hook in %s mode OK: target_addr %x, new_addr %x
+thumb detect tail aligned: crashed
+%s/%s
+/vendor/lib/vndk-sp/
+thread constructor failed
+Memory
+bf759ca95c705c4c46005b4ad9ecf6373f86e9ce676de876dd0360e8e6008519
+WWW-Authenticate
+nick_name
+NUM .
+PAD A
+PAD Z
+[sv:dbg:channel:push] : late packet to channel (speaker:%hu) (pack:%u;expPack:%u)
+[sv:err:playback:setsoundfilter] : failed to set filter effect (code:%d)
+[sv:err:record:startrecording] : failed to init device (code:%d)
+[sv:dbg:record:stopchecking] : checking device stoped
+BASS_ChannelGetTags
+BASS_ErrorGetCode
+invalid PLTE
+not enough pixels
+read past buffer
+Size=%f,%f
+shadowhook version 2.0.1
+%s: shadowhook init(default_mode: %s, debuggable: %s), init-errno: %d, real-init: %s
+Find symbol in ELF crashed
+Symbol size too small
+ELF with an unsupported architecture
+ro.build.version.sdk=
+elf: delayed destroy, load_bias %p
+XzUnpacker_Free
+ccmds
+page_size=
+voice_posx=
+fps_limit=
+fonts/arial_bold.ttf
+{FFFFFF}Nezuko {FF85A2}SA-MP Mobile {FFFFFF}Started
+PATCH
+chat_sizey
+Death Window
+SCROLL
+%u	%s	%d	%u
+[sv:dbg:channel:push] : playing channel (speaker:%hu)
+[sv:err:network:sendcontrol] : failed to send cmd(%u), status is %d (expected Connected=%d)
+[sv:err:network:receive] : invalid packet length (%u < %zu).
+[sv:dbg:network:receive] : control_cmd(%hu) ctrl_len(%hu) ctrl_size(%u) full_size(%u)
+[sv:dbg:network:pluginInit] : plugin init packet (bitrate:%u;mute:%hhu)
+tRNS with alpha
+bad offset
+wrong version
+bad AC huff
+%s/%s_%08X
+Couldn't open file %s.
+getAllMaps err couldn't find any map
+Init hub mod failed
+Unop on an unfinished task
+elf: free addr %x(load_bias %x, %x), size %zu, gap %zu, idx [%zu, %zu)
+_ZN7android14AndroidRuntime5startEPKcRKNS_6VectorINS_7String8EEE
+__dl_g_dl_mutex
+switch: delayed destroy, target_addr %x
+thumb detect tail aligned: OK %x
+t32 rewrite: type %d, high inst %x, low inst %x
+Hooking %s (0x%X) from %s (0x%X)
+unknown file
+%s (%d)
+cursor_key=
+mapping_show_menu=
+set-cookie
+content-encoding
+trailer
+clientSecret
+MAPPING_TARGETING
+Players: %d
+[sv:err:network:pluginInit] : length mismatch (got:%hu, expected:%zu)
+size < 2
+[sv:dbg:playback:bassinithook] : calling function BASS_Init(device:-1, freq:%u, flags:0x%x)...
+sampgui
+unsupported bit depth
+Pos=%f,%f
+Collapsed=%d
+--------------------------------
+unknown
+shadowhook: %s(%p, %p, %p) FAILED. %d - %s
+Invalid argument
+Alloc island for exit failed
+Alloc island for enter failed
+libhwui.so
+libbinder.so
+__dl__ZN6soinfo16CallConstructorsEv
+switch: create glue_launcher, target_addr %x
+switch: destroy, target_addr %x
+a32: %shook (with island) OK. target %x
+invalid argument
+fontsize
+pc_jiggle
+mapping_hide_cursor
+unsupported method
+retry-after
+, cnonce="
+unique_lock::lock: references null mutex
+_minus
+UI Scaling
+[dbg:raknet:client:connect] : connected
+[sv:inf:playback:bassinithook] : BASS is already initialized, reusing existing session.
+[sv:dbg:stream:push] : channel %p was occupied by player %hu (stream:%s)
+BASS_IsStarted
+too large
+missing color table
+corrupt
+no SOF
+bad DQT type
+bad V
+bad palette
+Size=%d,%d
+memWrite err invalid len
+shadowhook: dlsym_symtab crashed - %p, %s
+shadowhook: intercept_sym_name(%s, %s, %p, %p) OK. return: %p. %d - %s
+Init safe mod failed
+__dl__ZL29__linker_init_post_relocationR19KernelArgumentBlockR6soinfo
+elf: find phdr gap %x-%x(load_bias %x, %x-%x)
+linker: soinfo memory scan post OK
+H|%x|%x
+task: start linker DL-init/fini monitor ...
+XzUnpacker_Code
+_ZN7CCamera22m_f3rdPersonCHairMultYE
+nonce
+,"nonce":"
+MAPPING_ATTACK
+MAPPING_HIDE_CURSOR
+PAUSE
+NUM ,
+[dbg:samp:init] : module initialized
+bad interlace method
+no PLTE
+not BMP
+integer parse overflow
+bad zlib header
+/system/bin/linker
+shadowhook: unhook(%p) ...
+shadowhook: hook_sym_name(%s, %s, %p, %u) ...
+Out of memory
+Dladdr crashed
+Register callback not supported
+pthread_mutex_lock
+libandroid_runtime.so
+xdl: open from linker %s, %s
+_ZN3art7Runtime4InitEONS_18RuntimeArgumentMapE
+linker: call_ctors post, load_bias %x, name %s
+hub: add(new) func %x
+%s: free_after_dlclose OK. target %x
+.symtab
+__dl__Z9do_dlopenPKciPK17android_dlextinfoPv
+__dl__Z8__dlopenPKciPKv
+togdw
+pagesize
+cursor_key
+mapping_targeting
+mapping_voice
+SHA-256
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+PRTSCR
+BASS_Set3DFactors
+BASS_RecordGetDevice
+BASS_RecordFree
+BASS_ChannelSlideAttribute
+bad comp method
+bad DHT header
+can't merge dc and ac
+Window
+memWrite err couldn't find address (%p) in any map
+MProtect failed
+Write to arbitrary address crashed
+Duplicate init fini callback
+shadowhook-hub-trampo
+thumb rewrite: len %zu to %zu
+a32 rewrite: fix addr %x -> %x
+/system/bin/app_process32
+buffer too small
+_ZN6CTimer12ms_fTimeStepE
+Please choose another nick between and 3-20 characters
+headmove=
+mapping_hide_cursor=
+status
+%016llx
+location
+", nonce="
+, nc=
+NUM ENTER
+[sv:err:channel] : failed to create opus decoder (code:%d)
+[sv:err:network:receive] : null packet pointer.
+[sv:err:playback:setsoundbalancer] : failed to set parameters (code:%d)
+[sv:dbg:stream:push] : channel %p for player %hu created (stream:%s)
+BASS_SetConfig
+BASS_StreamCreateURL
+can't fopen
+1/2/4/8/16-bit only
+hook_sym_addr
+intercept_sym_addr
+_ZN7android14AndroidRuntime7startVmEPP7_JavaVMPP7_JNIEnvb
+(NULL)
+linker: hook ctors and dtors %s
+(Ljava/lang/String;I)V
+%s address: 0x%X 
+%sSAMP/nzsettings.ini
+proxy-authenticate
+warning
+http://
+PC Jiggle
+[sv:err:network:receive] : unexpected packet id (%hhu, expected %hhu).
+bad tRNS len
+bad DNL len
+bad SOS component count
+unsupported data layout
+Pos=%d,%d
+Collapsed=%d
+#SCROLLX
+shadowhook: %s(%p, %p, %u) OK. return: %p
+Disabled
+Unknown error number
+linker: memory_scan_post, check val != 0 FAILED
+switch-interceptor: size %zu: del pre %x, data %x
+hub: fill in code crashed
+unintercept
+%s: unhook OK. target %x
+task: reset finished flag for: %s lib_name %s, sym_name %s
+memory allocation failed
+voice_posy
+fps_limit
+button_panel_visible=
+voice_scale=
+,"signature":"
+","probes":"
+expect
+max-forwards
+Cursor Sensitivity
+NUM %d
+[sv:err:network:rpc] : no svConnectCallbacks.
+[sv:err:network:receive] : null packet data pointer.
+[sv:err:record:init] : failed to create check stream (code:%d)
+[sv:err:speakerlist:init] : failed to create speaker icon
+BASS_ChannelRemoveFX
+unsupported
+bad BMP
+bad size list
+bad component count
+#?RADIANCE
+##Tooltip_%02d
+##MainMenuBar
+Init bytesig mod SIGBUS failed
+Verify original instruction crashed
+pthread_getspecific
+_ZN7android14AndroidRuntime7startVmEPP7_JavaVMPP7_JNIEnvbb
+linker: dlopen nothing.so FAILED
+N|%x;
+__loader_dlopen
+/vendor/lib/hw/
+/vendor/lib/
+success
+setPointerCapture
+mic_mode
+cursor_size
+mapping_voice=
+' is specified.
+authorization
+proxy-authorization
+","versionCode":
+Chat Position X
+Always Active
+Button Position X
+PAD Y
+[sv:dbg:network:serverInfo] : connectionStatus set to Connected (3)
+bad H
+bad DC huff
+#?RADIANCE
+#SCROLLY
+%llx-%llx %s %llx %s %lu %s
+sigprocmask
+__dl__ZL10g_dl_mutex
+%04d-%02d-%02dT%02d:%02d:%02d.%03ld%c%02ld:%02ld,
+thumb rewrite: offset %zu, pc %x
+t16 rewrite: type %d, inst %x
+request not implemented
+Use /quit to exit or press ESC and select Quit Game
+chat_posx
+mic_mode=
+timestamp=
+0.66.0
+content-length
+auth-int
+unique_lock::lock: already locked
+nzpb1
+%sSAMP/settings.json
+Toggle
+Press any key on your keyboard or click any mouse button...
+Cancel
+[%H:%M:%S] 
+[sv:dbg:playback:init] : module initializing...
+[sv:err:playback:init] : failed to create device output channel (code:%d)
+[sv:err:record:init] : failed to set count channels for encoder (code:%d)
+[dbg:render:free] : module released
+BASS_ChannelSetSync
+bad bpp
+..-         -XXXXXXX-    X    -           X           -XXXXXXX          -          XXXXXXX-     XX          ..-         -X.....X-   X.X   -          X.X          -X.....X          -          X.....X-    X..X         ---         -XXX.XXX-  X...X  -         X...X         -X....X           -           X....X-    X..X         X           -  X.X  - X.....X -        X.....X        -X...X            -            X...X-    X..X         XX          -  X.X  -X.......X-       X.......X       -X..X.X           -           X.X..X-    X..X         X.X         -  X.X  -XXXX.XXXX-       XXXX.XXXX       -X.X X.X          -          X.X X.X-    X..XXX       X..X        -  X.X  -   X.X   -          X.X          -XX   X.X         -         X.X   XX-    X..X..XXX    X...X       -  X.X  -   X.X   -    XX    X.X    XX    -      X.X        -        X.X      -    X..X..X..XX  X....X      -  X.X  -   X.X   -   X.X    X.X    X.X   -       X.X       -       X.X       -    X..X..X..X.X X.....X     -  X.X  -   X.X   -  X..X    X.X    X..X  -        X.X      -      X.X        -XXX X..X..X..X..XX......X    -  X.X  -   X.X   - X...XXXXXX.XXXXXX...X -         X.X   XX-XX   X.X         -X..XX........X..XX.......X   -  X.X  -   X.X   -X.....................X-          X.X X.X-X.X X.X          -X...X...........XX........X  -  X.X  -   X.X   - X...XXXXXX.XXXXXX...X -           X.X..X-X..X.X           - X..............XX.........X -XXX.XXX-   X.X   -  X..X    X.X    X..X  -            X...X-X...X            -  X.............XX..........X-X.....X-   X.X   -   X.X    X.X    X.X   -           X....X-X....X           -  X.............XX......XXXXX-XXXXXXX-   X.X   -    XX    X.X    XX    -          X.....X-X.....X          -   X............XX...X..X    ---------   X.X   -          X.X          -          XXXXXXX-XXXXXXX          -   X...........X X..X X..X   -       -XXXX.XXXX-       XXXX.XXXX       -------------------------------------    X..........X X.X  X..X   -       -X.......X-       X.......X       -    XX           XX    -           -    X..........X XX    X..X  -       - X.....X -        X.....X        -   X.X           X.X   -           -     X........X        X..X          -  X...X  -         X...X         -  X..X           X..X  -           -     X........X         XX           -   X.X   -          X.X          - X...XXXXXXXXXXXXX...X -           -     XXXXXXXXXX  ------------        -    X    -           X           -X.....................X-           ------------------                    ----------------------------------- X...XXXXXXXXXXXXX...X -                                                                                   -  X..X           X..X  -                                                                                   -   X.X           X.X   -                                                                                   -    XX           XX    -                             
+memWrite err couldn't add write perm to address (%p, len: %zu, prot: %d)
+intercept_instr_addr
+Monitor dlopen failed
+elf: lazy find sym gap %x-%x
+L|%x|
+error,
+hook_invisible_sym_addr
+E|%x|
+task: call_dtors() post callback. load_bias %x, name %s
+-> Head movements enabled
+resetVirtualCursorPosition
+chat_visible
+player_tags_visible
+_plus
+General
+MAPPING_SHOW_MENU
+THUMB R
+voicepassive
+[sv:dbg:network:init] : module initializing...
+[sv:dbg:network:serverInfo] : connecting to voiceserver '%s:%hu' (key:0x%X)...
+[sv:err:record:init] : failed to add device
+[sv:inf:record:init] : failed to find microphone
+0.0.0.0
+BASS_RecordGetDeviceInfo
+BASS_RecordStart
+tRNS after IDAT
+bad DQT table
+#?RGBE
+ProggyClean.ttf, %dpx
+FALSE
+Verify exit instruction failed
+pthread_mutex_unlock
+linker: memory_scan_pre, NULL == handle
+linker: soinfo memory scan pre OK. load_bias %zu, name %zu, phdr %zu, phnum %zu, called %zu
+hook_instr_addr
+intercept
+[Audio Stream]: %s
+font_size
+button_panel_width
+button_panel_opacity
+chat_posy=
+cursor_sensitivity=
+1.2.8
+, qop=
+-----BEGIN CERTIFICATE-----
+MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
+TzELMAkGA1UEBhMCVVMxKTAnBgNVBAoTIEludGVybmV0IFNlY3VyaXR5IFJlc2Vh
+cmNoIEdyb3VwMRUwEwYDVQQDEwxJU1JHIFJvb3QgWDEwHhcNMTUwNjA0MTEwNDM4
+WhcNMzUwNjA0MTEwNDM4WjBPMQswCQYDVQQGEwJVUzEpMCcGA1UEChMgSW50ZXJu
+ZXQgU2VjdXJpdHkgUmVzZWFyY2ggR3JvdXAxFTATBgNVBAMTDElTUkcgUm9vdCBY
+MTCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBAK3oJHP0FDfzm54rVygc
+h77ct984kIxuPOZXoHj3dcKi/vVqbvYATyjb3miGbESTtrFj/RQSa78f0uoxmyF+
+0TM8ukj13Xnfs7j/EvEhmkvBioZxaUpmZmyPfjxwv60pIgbz5MDmgK7iS4+3mX6U
+A5/TR5d8mUgjU+g4rk8Kb4Mu0UlXjIB0ttov0DiNewNwIRt18jA8+o+u3dpjq+sW
+T8KOEUt+zwvo/7V3LvSye0rgTBIlDHCNAymg4VMk7BPZ7hm/ELNKjD+Jo2FR3qyH
+B5T0Y3HsLuJvW5iB4YlcNHlsdu87kGJ55tukmi8mxdAQ4Q7e2RCOFvu396j3x+UC
+B5iPNgiV5+I3lg02dZ77DnKxHZu8A/lJBdiB3QW0KtZB6awBdpUKD9jf1b0SHzUv
+KBds0pjBqAlkd25HN7rOrFleaJ1/ctaJxQZBKT5ZPt0m9STJEadao0xAH0ahmbWn
+OlFuhjuefXKnEgV4We0+UXgVCwOPjdAvBbI+e0ocS3MFEvzG6uBQE3xDk3SzynTn
+jh8BCNAw1FtxNrQHusEwMFxIt4I7mKZ9YIqioymCzLq9gwQbooMDQaHWBfEbwrbw
+qHyGO0aoSCqI3Haadr8faqU9GY/rOPNk3sgrDQoo//fb4hVC1CLQJ13hef4Y53CI
+rU7m2Ys6xt0nUW7/vGT1M0NPAgMBAAGjQjBAMA4GA1UdDwEB/wQEAwIBBjAPBgNV
+HRMBAf8EBTADAQH/MB0GA1UdDgQWBBR5tFnme7bl5AFzgAiIyBpY9umbbjANBgkq
+hkiG9w0BAQsFAAOCAgEAVR9YqbyyqFDQDLHYGmkgJykIrGF1XIpu+ILlaS/V9lZL
+ubhzEFnTIZd+50xx+7LSYK05qAvqFyFWhfFQDlnrzuBZ6brJFe+GnY+EgPbk6ZGQ
+3BebYhtF8GaV0nxvwuo77x/Py9auJ/GpsMiu/X1+mvoiBOv/2X/qkSsisRcOj/KK
+NFtY2PwByVS5uCbMiogziUwthDyC3+6WVwW6LLv3xLfHTjuCvjHIInNzktHCgKQ5
+ORAzI4JMPJ+GslWYHb4phowim57iaztXOoJwTdwJx4nLCgdNbOhdjsnvzqvHu7Ur
+TkXWStAmzOVyyghqpZXjFaH3pO3JLF+l+/+sKAIuvtd7u+Nxe5AW0wdeRlN8NwdC
+jNPElpzVmbUq4JUagEiuTDkHzsxHpFKVK7q4+63SM1N95R1NbdWhscdCb+ZAJzVc
+oyi3B43njTOQ5yOf+1CceWxG1bQVs5ZufpsMljq4Ui0/1lvh+wjChP4kqKOJ2qxq
+4RgqsahDYVvTH9w7jXbyLeiNdd8XM2w9U/t7y0Ff/9yi0GE44Za4rF2LN9d11TPA
+mRGunUHBcnWEvgJBQl9nJEiU0Zsnvgc/ubhPgXRR4Xq37Z0j4r7g1SgEEzwxA57d
+emyPxgcYxn/eR44/KJ4EBs+lVDR3veyJm+kXQ99b21/+jh5Xos1AnX5iItreGCc=
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIICGzCCAaGgAwIBAgIQQdKd0XLq7qeAwSxs6S+HUjAKBggqhkjOPQQDAzBPMQsw
+CQYDVQQGEwJVUzEpMCcGA1UEChMgSW50ZXJuZXQgU2VjdXJpdHkgUmVzZWFyY2gg
+R3JvdXAxFTATBgNVBAMTDElTUkcgUm9vdCBYMjAeFw0yMDA5MDQwMDAwMDBaFw00
+MDA5MTcxNjAwMDBaME8xCzAJBgNVBAYTAlVTMSkwJwYDVQQKEyBJbnRlcm5ldCBT
+ZWN1cml0eSBSZXNlYXJjaCBHcm91cDEVMBMGA1UEAxMMSVNSRyBSb290IFgyMHYw
+EAYHKoZIzj0CAQYFK4EEACIDYgAEzZvVn4CDCuwJSvMWSj5cz3es3mcFDR0HttwW
++1qLFNvicWDEukWVEYmO6gbf9yoWHKS5xcUy4APgHoIYOIvXRdgKam7mAHf7AlF9
+ItgKbppbd9/w+kHsOdx1ymgHDB/qo0IwQDAOBgNVHQ8BAf8EBAMCAQYwDwYDVR0T
+AQH/BAUwAwEB/zAdBgNVHQ4EFgQUfEKWrt5LSDv6kviejM9ti6lyN5UwCgYIKoZI
+zj0EAwMDaAAwZQIwe3lORlCEwkSHRhtFcP9Ymd70/aTSVaYgLXTWNLxBo1BfASdW
+tL4ndQavEi51mI38AjEAi/V3bNTIZargCyzuFJ0nN6T5U6VR5CmD1/iQMVtCnwr1
+/q4AaOeMSQ+2b1tbFfLn
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIFVzCCAz+gAwIBAgINAgPlk28xsBNJiGuiFzANBgkqhkiG9w0BAQwFADBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjEwHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAw
+MDAwWjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjEwggIiMA0GCSqGSIb3DQEBAQUA
+A4ICDwAwggIKAoICAQC2EQKLHuOhd5s73L+UPreVp0A8of2C+X0yBoJx9vaMf/vo
+27xqLpeXo4xL+Sv2sfnOhB2x+cWX3u+58qPpvBKJXqeqUqv4IyfLpLGcY9vXmX7w
+Cl7raKb0xlpHDU0QM+NOsROjyBhsS+z8CZDfnWQpJSMHobTSPS5g4M/SCYe7zUjw
+TcLCeoiKu7rPWRnWr4+wB7CeMfGCwcDfLqZtbBkOtdh+JhpFAz2weaSUKK0Pfybl
+qAj+lug8aJRT7oM6iCsVlgmy4HqMLnXWnOunVmSPlk9orj2XwoSPwLxAwAtcvfaH
+szVsrBhQf4TgTM2S0yDpM7xSma8ytSmzJSq0SPly4cpk9+aCEI3oncKKiPo4Zor8
+Y/kB+Xj9e1x3+naH+uzfsQ55lVe0vSbv1gHR6xYKu44LtcXFilWr06zqkUspzBmk
+MiVOKvFlRNACzqrOSbTqn3yDsEB750Orp2yjj32JgfpMpf/VjsPOS+C12LOORc92
+wO1AK/1TD7Cn1TsNsYqiA94xrcx36m97PtbfkSIS5r762DL8EGMUUXLeXdYWk70p
+aDPvOmbsB4om3xPXV2V4J95eSRQAogB/mqghtqmxlbCluQ0WEdrHbEg8QOB+DVrN
+VjzRlwW5y0vtOUucxD/SVRNuJLDWcfr0wbrM7Rv1/oFB2ACYPTrIrnqYNxgFlQID
+AQABo0IwQDAOBgNVHQ8BAf8EBAMCAYYwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4E
+FgQU5K8rJnEaK0gnhS9SZizv8IkTcT4wDQYJKoZIhvcNAQEMBQADggIBAJ+qQibb
+C5u+/x6Wki4+omVKapi6Ist9wTrYggoGxval3sBOh2Z5ofmmWJyq+bXmYOfg6LEe
+QkEzCzc9zolwFcq1JKjPa7XSQCGYzyI0zzvFIoTgxQ6KfF2I5DUkzps+GlQebtuy
+h6f88/qBVRRiClmpIgUxPoLW7ttXNLwzldMXG+gnoot7TiYaelpkttGsN/H9oPM4
+7HLwEXWdyzRSjeZ2axfG34arJ45JK3VmgRAhpuo+9K4l/3wV3s6MJT/KYnAK9y8J
+ZgfIPxz88NtFMN9iiMG1D53Dn0reWVlHxYciNuaCp+0KueIHoI17eko8cdLiA6Ef
+MgfdG+RCzgwARWGAtQsgWSl4vflVy2PFPEz0tv/bal8xa5meLMFrUKTX5hgUvYU/
+Z6tGn6D/Qqc6f1zLXbBwHSs09dR2CQzreExZBfMzQsNhFRAbd03OIozUhfJFfbdT
+6u9AWpQKXCBfTkBdYiJ23//OYb2MI3jSNwLgjt7RETeJ9r/tSQdirpLsQBqvFAnZ
+0E6yove+7u7Y/9waLd64NnHi/Hm3lCXRSHNboTXns5lndcEZOitHTtNCjv0xyBZm
+2tIMPNuzjsmhDYAPexZ3FL//2wmUspO8IFgV6dtxQ/PeEMMA3KgqlbbC1j+Qa3bb
+bP6MvPJwNQzcmRk13NfIRmPVNnGuV/u3gm3c
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIIFVzCCAz+gAwIBAgINAgPlrsWNBCUaqxElqjANBgkqhkiG9w0BAQwFADBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjIwHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAw
+MDAwWjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzIExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjIwggIiMA0GCSqGSIb3DQEBAQUA
+A4ICDwAwggIKAoICAQDO3v2m++zsFDQ8BwZabFn3GTXd98GdVarTzTukk3LvCvpt
+nfbwhYBboUhSnznFt+4orO/LdmgUud+tAWyZH8QiHZ/+cnfgLFuv5AS/T3KgGjSY
+6Dlo7JUle3ah5mm5hRm9iYz+re026nO8/4Piy33B0s5Ks40FnotJk9/BW9BuXvAu
+MC6C/Pq8tBcKSOWIm8Wba96wyrQD8Nr0kLhlZPdcTK3ofmZemde4wj7I0BOdre7k
+RXuJVfeKH2JShBKzwkCX44ofR5GmdFrS+LFjKBC4swm4VndAoiaYecb+3yXuPuWg
+f9RhD1FLPD+M2uFwdNjCaKH5wQzpoeJ/u1U8dgbuak7MkogwTZq9TwtImoS1mKPV
++3PBV2HdKFZ1E66HjucMUQkQdYhMvI35ezzUIkgfKtzra7tEscszcTJGr61K8Yzo
+dDqs5xoic4DSMPclQsciOzsSrZYuxsN2B6ogtzVJV+mSSeh2FnIxZyuWfoqjx5RW
+Ir9qS34BIbIjMt/kmkRtWVtd9QCgHJvGeJeNkP+byKq0rxFROV7Z+2et1VsRnTKa
+G73VululycslaVNVJ1zgyjbLiGH7HrfQy+4W+9OmTN6SpdTi3/UGVN4unUu0kzCq
+gc7dGtxRcw1PcOnlthYhGXmy5okLdWTK1au8CcEYof/UVKGFPP0UJAOyh9OktwID
+AQABo0IwQDAOBgNVHQ8BAf8EBAMCAYYwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4E
+FgQUu//KjiOfT5nK2+JopqUVJxce2Q4wDQYJKoZIhvcNAQEMBQADggIBAB/Kzt3H
+vqGf2SdMC9wXmBFqiN495nFWcrKeGk6c1SuYJF2ba3uwM4IJvd8lRuqYnrYb/oM8
+0mJhwQTtzuDFycgTE1XnqGOtjHsB/ncw4c5omwX4Eu55MaBBRTUoCnGkJE+M3DyC
+B19m3H0Q/gxhswWV7uGugQ+o+MePTagjAiZrHYNSVc61LwDKgEDg4XSsYPWHgJ2u
+NmSRXbBoGOqKYcl3qJfEycel/FVL8/B/uWU9J2jQzGv6U53hkRrJXRqWbTKH7QMg
+yALOWr7Z6v2yTcQvG99fevX4i8buMTolUVVnjWQye+mew4K6Ki3pHrTgSAai/Gev
+HyICc/sgCq+dVEuhzf9gR7A/Xe8bVr2XIZYtCtFenTgCR2y59PYjJbigapordwj6
+xLEokCZYCDzifqrXPW+6MYgKBesntaFJ7qBFVHvmJ2WZICGoo7z7GJa7Um8M7YNR
+TOlZ4iBgxcJlkoKM8xAfDoqXvneCbT+PHV28SSe9zE8P4c52hgQjxcCMElv924Sg
+JPFI/2R80L5cFtHvma3AH/vLrrw4IgYmZNralw4/KBVEqE8AyvCazM90arQ+POuV
+7LXTWtiBmelDGDfrs7vRWGJB82bSj6p4lVQgw1oudCvV0b4YacCs1aTPObpRhANl
+6WLAYv7YTVWW4tAR+kg0Eeye7QUd5MjWHYbL
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIICCTCCAY6gAwIBAgINAgPluILrIPglJ209ZjAKBggqhkjOPQQDAzBHMQswCQYD
+VQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIG
+A1UEAxMLR1RTIFJvb3QgUjMwHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAwMDAw
+WjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2Vz
+IExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjMwdjAQBgcqhkjOPQIBBgUrgQQAIgNi
+AAQfTzOHMymKoYTey8chWEGJ6ladK0uFxh1MJ7x/JlFyb+Kf1qPKzEUURout736G
+jOyxfi//qXGdGIRFBEFVbivqJn+7kAHjSxm65FSWRQmx1WyRRK2EE46ajA2ADDL2
+4CejQjBAMA4GA1UdDwEB/wQEAwIBhjAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQW
+BBTB8Sa6oC2uhYHP0/EqEr24Cmf9vDAKBggqhkjOPQQDAwNpADBmAjEA9uEglRR7
+VKOQFhG/hMjqb2sXnh5GmCCbn9MN2azTL818+FsuVbu/3ZL3pAzcMeGiAjEA/Jdm
+ZuVDFhOD3cffL74UOO0BzrEXGhF16b0DjyZ+hOXJYKaV11RZt+cRLInUue4X
+-----END CERTIFICATE-----
+-----BEGIN CERTIFICATE-----
+MIICCTCCAY6gAwIBAgINAgPlwGjvYxqccpBQUjAKBggqhkjOPQQDAzBHMQswCQYD
+VQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEUMBIG
+A1UEAxMLR1RTIFJvb3QgUjQwHhcNMTYwNjIyMDAwMDAwWhcNMzYwNjIyMDAwMDAw
+WjBHMQswCQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2Vz
+IExMQzEUMBIGA1UEAxMLR1RTIFJvb3QgUjQwdjAQBgcqhkjOPQIBBgUrgQQAIgNi
+AATzdHOnaItgrkO4NcWBMHtLSZ37wWHO5t5GvWvVYRg1rkDdc/eJkTBa6zzuhXyi
+QHY7qca4R9gq55KRanPpsXI5nymfopjTX15YhmUPoYRlBtHci8nHc8iMai/lxKvR
+HYqjQjBAMA4GA1UdDwEB/wQEAwIBhjAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQW
+BBSATNbrdP9JNqPV2Py1PsVq8JQdjDAKBggqhkjOPQQDAwNpADBmAjEA6ED/g94D
+9J+uHXqnLrmvT/aDHQ4thQEd0dlq7A/Cr8deVl5c1RxYIigL9zC2L7F8AjEA8GE8
+p/SgguMh1YQdc4acLa/KNJvxn7kjNuK8YAOdgLOaVsjh4rsUecrNIdSUtUlD
+-----END CERTIFICATE-----
+","sessionToken":"
+":{"text":"
+settings
+PAD C
+THUMB L
+BASS_StreamFree
+BASS_ChannelSetFX
+not GIF
+wrong color format
+#?RGBE
+bad dist
+%*s%.*s
+##Foreground
+shadowhook: %s(%s, %s, %p, %p, %p %u) ...
+Instruction rewrite crashed
+/system/build.prop
+abort
+elf: create, load_bias %p
+|%x-%x
+%s!/lib/armeabi-v7a/%s
+B|%s|%shook;
+Usage: /fpslimit [10-144]
+{00FF00}ON
+0.3.7
+CONNECTION REJECTED: Bad mod version.
+voice_posx
+mapping_attack
+{"certHash":"
+,"probeNonce":"
+","certHash":"
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+voice_chat
+chat_strings
+On Demand
+MAPPING_VOICE
+ENTER
+NUM =
+PAD X
+[sv:dbg:channel:push] : init channel (speaker:%hu)
+[sv:err:network:serverInfo] : connect error (errno:%d).
+[sv:dbg:record:startrecording] : channel recording starting...
+[sv:err:record:startrecording] : failed to create record stream (code:%d)
+unknown BMP
+BMP RLE
+not PSD
+SHARED
+hook_func_addr
+linker
+xdl: open from cache %s, %s
+__dl__ZN6soinfo16call_destructorsEv
+unhook
+R|%x;
+Not connected to a server.
+-> UI Scaling disabled (OFF)
+setCursorSize
+button_panel_visible
+transfer-encoding
+cookie
+Digest username="
+-----BEGIN CERTIFICATE-----
+-----END CERTIFICATE-----
+chat_sizex
+Player Tags
+DPAD CTR
+[sv:err:effect:apply] : failed to set parameters (code:%d)
+[sv:dbg:network:rpc] : rpc received.
+BASS_ChannelSetAttribute
+IDAT size limit
+bad format
+zlib corrupt
+Duplicate shared hook
+Verify original instruction failed
+_ZN7android14AndroidRuntime7startVmEPP7_JavaVMPP7_JNIEnv
+linker: call_ctors pre, load_bias %x, name %s
+libshadowhook_nothing.so
+linker: check soinfo_offset_scan_ok FAILED
+hub: del func %x
+error
+thumb
+t16 rewrite: type IT, inst %x
+task: call_ctors() pre callback. load_bias %x, name %s
+aspect_ratio
+[sv:dbg:network:connect] : raknet connecting... (version:%hhu;micro:%hhu)
+[sv:dbg:network:receive] : pkt_id(%hhu) pkt_len(%u) cur_status(%d)
+[sv:err:playback:bassinithook] : failed to init bass library (code:%d)
+[dbg:render:init] : module initialized
+[dbg:samp:init] : module initializing...
+unsupported format
+shadowhook set disable = %s
+Verify exit instruction crashed
+sigaction
+linker: hook(invisible) soinfo::call_destructors
+switch: hook invisible OK: target_addr %x, new_addr %x
+U|%x;
+/libc.so
+{FF0000}OFF
+Reconnecting to server...
+nzkmenu
+pragma
+","signature":"
+apiKey
+Aspect Ratio
+Field Of View
+Voice Activation
+[sv:dbg:playback:bassinithook] : module loaded
+[sv:err:record:init] : failed to set bitrate for encoder (code:%d)
+[sv:dbg:record:free] : module released
+BASS_Free
+bad APP len
+(Main menu bar)
+shadowhook: unintercept(%p) ...
+Not initialized
+Duplicate unique ook
+sigaction64
+shadowhook-island
+__dl__ZL29__linker_init_post_relocationR19KernelArgumentBlockj
+_ZN3art7Runtime5StartEv
+CrcGenerateTable
+unknown symbol
+getLibraryAddress: %s
+voice_scale
+X-API-Key: 
+Bearer 
+Chat Window
+[sv:dbg:network:free] : module releasing...
+[sv:dbg:network:free] : module released
+[sv:err:network:rpc] : not initStatus || invalid rpc id (%i).
+[sv:err:network:serverInfo] : length mismatch (got:%hu, expected:%zu)
+[sv:dbg:playback:bassinithook] : module loading...
+BASS_StreamCreate
+BASS_RecordSetInput
+bad req_comp
+##Background
+(Untitled)
+%s, %.0fpx
+shadowhook: %s(%p, %p, %p) OK. return: %p
+Find symbol in ELF failed
+Find dlinfo failed
+Mode conflict
+_ZN7android14AndroidRuntime5startEPKcRKNS_6VectorINS_7String8EEEb
+linker: call_dtors pre, load_bias %x, name %s
+__dl__ZN6soinfo17call_constructorsEv
+switch-interceptor: size %zu: add(re-enable) pre %x, data %x
+Usage: /pagesize [5-30]
+chatt
+setCaretPosition
+setDialogMode
+vector
+CONNECTION REJECTED: Unacceptable NickName
+player_tags_visible=
+request failed
+' scheme is not supported.
+Connection established
+patchres|
+Button Size Y
+Mapping keys
+NUM /
+KEY %d
+[sv:err:channel] : failed to create bass channel (code:%d)
+[sv:dbg:record:free] : module releasing...
+[dbg:samp:free] : module released
+Loading BASS library..
+BASS_ChannelGetData
+BASS_StreamPutData
+FORMAT=32-bit_rle_rgbe
+shadowhook: dlopen crashed - %s
+Instruction rewrite failed
+Alloc island for rewrite failed
+via anon-page
+_ZN3art7Runtime4InitERKNSt3__16vectorINS1_4pairINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPKvEENS7_ISC_EEEEb
+elf: destroy, load_bias %p
+linker: memory_scan_pre, UINTPTR_MAX == l_ld
+__dl__ZN6soinfo15CallDestructorsEv
+9999-99-99T00:00:00.000+00:00,
+/system/lib
+/odm/lib/
+{FFFFFF}
+CONNECTION REJECTED: Incorrect Version.
+cursor_size=
+button_panel_posx=
+,"timestamp":
+Button Opacity
+Cursor Size
+voiceactive
+[sv:dbg:record:init] : module initialized
+speaker
+BASS_ChannelSet3DAttributes
+no SOI
+not HDR
+shadowhook: intercept_sym_name(%s, %s, %p, %p) FAILED. %d - %s
+Init errno mod failed
+Alloc enter failed
+Linker with an unsupported architecture
+elf: alloc addr %x(load_bias %x, %x), size %zu, idx [%zu, %zu)
+hub: create trampo at %x, size %zu + %zu = %zu
+task: delayed destroy, target_addr %x
+basic_string
+No map for lib: 
+CONNECTION REJECTED: Unable to allocate a player slot.
+aspect_ratio=
+[dbg:samp:load] : module loading...
+", realm="
+","probeNonce":"
+display_fps
+Chat Position Y
+SHIFT
+[sv:err:network:receive] : size mismatch (ctrl_size:%u != full_size:%u).
+[sv:dbg:playback:free] : module releasing...
+BASS_Set3DPosition
+BASS_ChannelSet3DPosition
+unknown image type
+illegal code in raster
+expected marker
+bad DNL height
+bad huffman code
+imgui_log.txt
+Unop not found
+linker: memory_scan_pre, read val_0...val_6 crashed
+hub: add(re-enable) func %x
+X|%x|%zu|
+a32 rewrite: type %d, inst %x
+.gnu_debugdata
+/vendor/lib/egl/
+Invalid descriptor kind found.
+jigglepc
+FollowPedSA
+_ZN5CDraw15ms_fAspectRatioE
+setCursorSensitivity
+voice_mode
+pc_jiggle=
+g_ikChainMan
+{FFFFFF}Client commands: {FF85A2}/nzkmenu /rec /q /dl /odl /togdw /headmove /timestamp /pagesize [5-30] /fontsize [-3 to 5] /btn /ccmds /jigglepc /ntg /chatt /fpslimit
+","textHash":"
+{"sessionKey":
+invalid URL
+www-authenticate
+expires
+SHA-512
+", uri="
+Voice Icon Size
+Button Position Y
+PAD B
+[sv:err:record:init] : failed to create encoder (code:%d)
+[dbg:render:init] : module initializing...
+[dbg:samp:free] : module releasing...
+BASS_ChannelIsActive
+BASS_SetVolume
+invalid width
+Debug##Default
+shadowhook: dlsym_dynsym crashed - %p, %s
+ro.build.version.sdk
+shadowhook-hub-stack
+hook_sym_name
+__dl__ZL10dlopen_extPKciPK17android_dlextinfoPv
+invalid state
+fpslimit
+headmove
+button_panel_opacity=
+[dbg:samp:load] : module loaded
+0123456789abcdef
+cache-control
+content-type
+client
+fast_connect
+Sidebar
+Voice Position Y
+RIGHT
+NUM *
+START
+[sv:dbg:network:init] : module initialized
+[sv:dbg:playback:init] : module initialized
+[sv:err:record:init] : failed to enable prediction for encoder (code:%d)
+BASS_ChannelStop
+BASS_FXSetParameters
+multiple IHDR
+outofmem
+no header height
+MULTI
+intercept_func_addr
+shadowhook: intercept_sym_name(%s, %s, %p, %p %u) ...
+sigprocmask64
+pthread_setspecific
+island: alloc %s, addr %x, size %zu, pc %x, range [%zx, %zx]
+linker: call_dtors post, load_bias %x, name %s
+linker: memory_scan_pre, check offsets FAILED, %zu, %zu, %zu, %zu, %zu
+libshadowhook.so
+switch: unhook in %s mode OK: target_addr %x, new_addr %x
+task: destroy, target_addr %x
+dynstr_out_of_bounds_error
+corrupted stream
+timestamp
+showKeyboard
+setInputText
+voice_posy=
+button_panel_posy=
+","dexCount":
+Prohibited header name '
+unique_lock::unlock: not locked
+password
+system_keyboard
+fonts/gtaweap3.ttf
+Content
+Button Size X
+SELECT
+[sv:err:record:init] : failed to set lsb depth for encoder (code:%d)
+BASS_Apply3D
+%sSAMP/sampgui.png
+bad header
+bad Image Descriptor
+unknown marker
+only 8-bit
+(Popup)
+UNIQUE
+shadowhook: %s(%s, %s, %p, %p, %u) ...
+Unregister not-existed init fini callback
+Duplicate multi hook
+shadowhook-enter
+Crc64GenerateTable
+-> Head movements disabled
+-> UI Scaling enabled (ON)
+uiscale
+chat_visible=
+","timestamp":
+Accept
+","channel":"
+NUM +
+[sv:dbg:network:receive] : promoted connectionStatus to Connected upon control packet cmd(%hu)
+[sv:err:record:init] : failed to set audiosignal type for encoder (code:%d)
+bad file
+no preset dict
+output buffer limit
+ %.*s
+shadowhook: unhook(%p) OK
+xdl: save to cache %s
+linker: get dlinfo by target addr: target_addr %p, sym_name %s, sym_sz %zu, load_bias %x, pathname %s
+/libart.so
+/apex/com.android.vndk.v
+XzUnpacker_Construct
+internal error
+chat_posy
+cursor_sensitivity
+button_panel_posx
+chat_posx=
+voice_mode=
+button_panel_width=
+https
+ HTTP/1.1
+Nezuko Menu
+16:10
+DELETE
+[sv:err:network:voicethread] : socket recv error (errno:%d), recreating socket and retrying...
+[sv:err:playback:setsoundbalancer] : failed to set balancer effect (code:%d)
+[sv:err:record:init] : failed to set complexity for encoder (code:%d)
+[sv:err:record:init] : failed to set dtx for encoder (code:%d)
+bad bits_per_channel
+bad IHDR len
+invalid
+0 width
+%s/%08X
+KittyMemory
+memWrite err address (%p) is null
+shadowhook_tag
+libc.so
+shadowhook-interceptor-glue-launcher
+intercept_sym_name
+%x-%x r
+Please use only a-z, A-Z, 0-9
+button_panel_posy
+/dev/null
+Proxy-Authenticate
+", algorithm=
+Voice Position X
+NUMLOCK
+[sv:err:playback:setsoundfilter] : failed to set parameters (code:%d)
+[sv:dbg:record:init] : device detect [ id(%d) enabled(%hhu) loopback(%hhu) name(%s) type(0x%x) ]
+[sv:dbg:record:stoprecording] : channel recording stoped
+%s (%hu)
+BASS_ChannelPlay
+bad masks
+BMP JPEG/PNG
+bad SOS
+bad delta
+bad PNM
+invalid decoded scanline length
+shadowhook: unhook(%p) FAILED. %d - %s
+shadowhook: %s(%p, %p, %u) FAILED. %d - %s
+shadowhook: hook_sym_name(%s, %s, %p, %u) FAILED. %d - %s
+Init bytesig mod SIGSEGV failed
+Create hub failed
+(null)
+libart.so
+T|%x|
+ProcessDescriptors
+"	ffii
+10CPlayerPed
+7CEntity
+hojmcbb
+nnkjZ
+u>;.;u>;.;u957t4? /15);7*t=;7?u638u638
+u>;.;u>;.;u957t4? /15);7*t=;7?u638u638);7*t)5Z
+iiiffffiii
+100-continue
+Accept-Encoding
+Authorization
+CONNECT
+localhost
+Content-Encoding
+, response="
+LocalPlayer
+application/json
+Connection
+Transfer-Encoding
+ (deleted)
+Content-Type
+x-nz-nonce
+text/plain
+cpp-httplib/
+User-Agent
+/dev/urandom
+LONGESTNICKNICK_NICKNICK
+Proxy-Authorization
+Content-Length
+algorithm
+N7httplib6detail17InvalidClientImplE
+N7httplib10ClientImplE
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+NSt6__ndk110__function6__funcIPFiRN7httplib6StreamERKNS2_6detail26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS5_11case_ignore8equal_toEEEENSA_ISJ_EEFiS4_RSF_EEE
+NSt6__ndk110__function6__baseIFiRN7httplib6StreamERNS2_6detail26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS5_11case_ignore8equal_toEEEEEE
+PFiRN7httplib6StreamERKNS_6detail26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS2_11case_ignore8equal_toEEEE
+FiRN7httplib6StreamERKNS_6detail26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS2_11case_ignore8equal_toEEEE
+NSt6__ndk117bad_function_callE
+NSt6__ndk110__function6__funcIZN7httplib6detail13create_socketIZNS3_20create_client_socketERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESC_iibbNS_8functionIFviEEEllllllSC_RNS2_5ErrorERKNSD_IFbvEEEEUliR8addrinfoRbE_EEiSC_SC_iiibbSF_T_lEUlvE_NS8_ISR_EEFvvEEE
+NSt6__ndk110__function6__baseIFvvEEE
+ZN7httplib6detail13create_socketIZNS0_20create_client_socketERKNSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEESA_iibbNS2_8functionIFviEEEllllllSA_RNS_5ErrorERKNSB_IFbvEEEEUliR8addrinfoRbE_EEiSA_SA_iiibbSD_T_lEUlvE_
+NSt6__ndk110__function6__funcIZNK7httplib10ClientImpl14stop_interruptEvEUlvE_NS_9allocatorIS4_EEFbvEEE
+NSt6__ndk110__function6__baseIFbvEEE
+ZNK7httplib10ClientImpl14stop_interruptEvEUlvE_
+N7httplib6detail12SocketStreamE
+N7httplib6StreamE
+N7httplib9SSLClientE
+NSt6__ndk110__function6__funcIZN7httplib9SSLClient14initialize_sslERNS2_10ClientImpl6SocketERNS2_5ErrorEEUlvE_NS_9allocatorIS9_EEFvvEEE
+ZN7httplib9SSLClient14initialize_sslERNS_10ClientImpl6SocketERNS_5ErrorEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib3tls19connect_nonblockingEPvillPNS3_8TlsErrorERKNS_8functionIFbvEEEEUlvE_NS_9allocatorISC_EEFvvEEE
+ZN7httplib3tls19connect_nonblockingEPvillPNS0_8TlsErrorERKNSt6__ndk18functionIFbvEEEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib6detail24setup_client_tls_sessionERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPvRSC_ibllPNS3_21ClientTlsSessionErrorERKNS3_23ClientTlsSessionOptionsEEUlvE_NS7_ISJ_EEFvvEEE
+ZN7httplib6detail24setup_client_tls_sessionERKNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPvRSA_ibllPNS0_21ClientTlsSessionErrorERKNS0_23ClientTlsSessionOptionsEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib9SSLClient18connect_with_proxyERNS2_10ClientImpl6SocketENS_6chrono10time_pointINS7_12steady_clockENS7_8durationIxNS_5ratioILx1ELx1000000000EEEEEEERNS2_8ResponseERbRNS2_5ErrorEEUlRNS2_6StreamEE_NS_9allocatorISM_EEFbSL_EEE
+NSt6__ndk110__function6__baseIFbRN7httplib6StreamEEEE
+NSt6__ndk110__function6__funcIN7httplib7Request20is_connection_closedMUlvE_ENS_9allocatorIS5_EEFbvEEE
+N7httplib7Request20is_connection_closedMUlvE_E
+NSt6__ndk110__function6__funcIZN7httplib6detail16has_header_tokenERKNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEERKSA_SH_EUlPKcSJ_E_NS8_ISK_EEFbSJ_SJ_EEE
+NSt6__ndk110__function6__baseIFbPKcS3_EEE
+ZN7httplib6detail16has_header_tokenERKNS0_26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEENS0_11case_ignore8equal_toEEERKS8_SF_EUlPKcSH_E_
+N7httplib6detail12BufferStreamE
+NSt6__ndk110__function6__funcIZN7httplib6detail22normalize_query_stringERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEUlPKcSD_E_NS7_ISE_EEFvSD_SD_EEE
+NSt6__ndk110__function6__baseIFvPKcS3_EEE
+NSt6__ndk110__function6__funcIZN7httplib6detail17divide_query_pairEPKcS5_RNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESC_EUlS5_jS5_jE_NS9_ISD_EEFvS5_jS5_jEEE
+NSt6__ndk110__function6__baseIFvPKcjS3_jEEE
+ZN7httplib6detail17divide_query_pairEPKcS2_RNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEESA_EUlS2_jS2_jE_
+ZN7httplib6detail22normalize_query_stringERKNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEEUlPKcSB_E_
+NSt6__ndk110__function6__funcIZN7httplib6detail16parse_query_textEPKcjRNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8equal_toISC_EEEEEUlS5_S5_E_NSA_ISH_EEFvS5_S5_EEE
+ZN7httplib6detail16parse_query_textEPKcjRNS0_26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS4_8equal_toISA_EEEEEUlS2_S2_E_
+NSt6__ndk110__function6__funcIZN7httplib3tls14is_peer_closedEPviEUlvE_NS_9allocatorIS5_EEFvvEEE
+ZN7httplib3tls14is_peer_closedEPviEUlvE_
+N7httplib6detail12nocompressorE
+N7httplib6detail10compressorE
+NSt6__ndk110__function6__funcIN7httplib8DataSink11is_writableMUlvE_ENS_9allocatorIS5_EEFbvEEE
+N7httplib8DataSink11is_writableMUlvE_E
+NSt6__ndk110__function6__funcIN7httplib8DataSink4doneMUlvE_ENS_9allocatorIS5_EEFvvEEE
+N7httplib8DataSink4doneMUlvE_E
+NSt6__ndk110__function6__funcIN7httplib8DataSink17done_with_trailerMUlRKNS2_6detail26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS5_11case_ignore8equal_toEEEE_ENSA_ISI_EEFvSH_EEE
+NSt6__ndk110__function6__baseIFvRKN7httplib6detail26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEEEEE
+N7httplib8DataSink17done_with_trailerMUlRKNS_6detail26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS2_11case_ignore8equal_toEEEE_E
+N7httplib8DataSink19data_sink_streambufE
+NSt6__ndk110__function6__funcIZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_EUlPKcjE_NS_9allocatorIST_EEFbSS_jEEE
+NSt6__ndk110__function6__baseIFbPKcjEEE
+NSt6__ndk110__function6__funcIZZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_ENKUlPKcjE_clESS_jEUlSS_jE_NS_9allocatorISU_EEFbSS_jEEE
+ZZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_ENKUlPKcjE_clESQ_jEUlSQ_jE_
+ZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_EUlPKcjE_
+NSt6__ndk110__function6__funcIZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_EUlvE_NS_9allocatorISR_EEFbvEEE
+ZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_EUlvE_
+NSt6__ndk110__function6__funcIZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_EUlvE0_NS_9allocatorISR_EEFvvEEE
+NSt6__ndk110__function6__funcIZZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_ENKUlPKNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEEE_clES12_EUlPKcjE_NSV_IS16_EEFbS15_jEEE
+ZZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_ENKUlPKNS0_26insertion_ordered_multimapINSC_12basic_stringIcNSC_11char_traitsIcEENSC_9allocatorIcEEEENS0_11case_ignore8equal_toEEEE_clES10_EUlPKcjE_
+ZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_EUlvE0_
+NSt6__ndk110__function6__funcIZN7httplib6detail21write_content_chunkedIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_NS3_10compressorEEEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEERKT_RT0_SC_EUlRKNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEEE_NSV_IS13_EEFvS12_EEE
+ZN7httplib6detail21write_content_chunkedIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_NS0_10compressorEEEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEERKT_RT0_S9_EUlRKNS0_26insertion_ordered_multimapINSC_12basic_stringIcNSC_11char_traitsIcEENSC_9allocatorIcEEEENS0_11case_ignore8equal_toEEEE_
+NSt6__ndk110__function6__funcIZN7httplib6detail27write_content_with_progressIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_EEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEEjjT_RKNSE_IFbjjEEESC_EUlPKcjE_NS_9allocatorISS_EEFbSR_jEEE
+ZN7httplib6detail27write_content_with_progressIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_EEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEEjjT_RKNSC_IFbjjEEES9_EUlPKcjE_
+NSt6__ndk110__function6__funcIZN7httplib6detail27write_content_with_progressIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_EEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEEjjT_RKNSE_IFbjjEEESC_EUlvE_NS_9allocatorISQ_EEFbvEEE
+ZN7httplib6detail27write_content_with_progressIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_EEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEEjjT_RKNSC_IFbjjEEES9_EUlvE_
+NSt6__ndk110__function6__funcIZN7httplib6detail27write_content_with_progressIZNKS2_10ClientImpl27write_content_with_providerERNS2_6StreamERKNS2_7RequestERNS2_5ErrorEEUlvE_EEbS7_RKNS_8functionIFbjjRNS2_8DataSinkEEEEjjT_RKNSE_IFbjjEEESC_EUlvE0_NS_9allocatorISQ_EEFvvEEE
+ZN7httplib6detail27write_content_with_progressIZNKS_10ClientImpl27write_content_with_providerERNS_6StreamERKNS_7RequestERNS_5ErrorEEUlvE_EEbS4_RKNSt6__ndk18functionIFbjjRNS_8DataSinkEEEEjjT_RKNSC_IFbjjEEES9_EUlvE0_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl15process_requestERNS2_6StreamERNS2_7RequestERNS2_8ResponseEbRNS2_5ErrorEEUlPKcjjjE_NS_9allocatorISE_EEFbSD_jjjEEE
+NSt6__ndk110__function6__baseIFbPKcjjjEEE
+ZN7httplib10ClientImpl15process_requestERNS_6StreamERNS_7RequestERNS_8ResponseEbRNS_5ErrorEEUlPKcjjjE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl15process_requestERNS2_6StreamERNS2_7RequestERNS2_8ResponseEbRNS2_5ErrorEEUlPKcjjjE0_NS_9allocatorISE_EEFbSD_jjjEEE
+ZN7httplib10ClientImpl15process_requestERNS_6StreamERNS_7RequestERNS_8ResponseEbRNS_5ErrorEEUlPKcjjjE0_
+NSt6__ndk110__function6__funcIZN7httplib6detail28is_chunked_transfer_encodingERKNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEEEUlPKcSH_E_NS8_ISI_EEFvSH_SH_EEE
+ZN7httplib6detail28is_chunked_transfer_encodingERKNS0_26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEENS0_11case_ignore8equal_toEEEEUlPKcSF_E_
+NSt6__ndk110__function6__funcIZN7httplib6detail14parse_trailersERNS3_18stream_line_readerERNS3_26insertion_ordered_multimapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_11case_ignore8equal_toEEERKSF_EUlPKcSK_E_NSA_ISL_EEFvSK_SK_EEE
+ZN7httplib6detail14parse_trailersERNS0_18stream_line_readerERNS0_26insertion_ordered_multimapINSt6__ndk112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS0_11case_ignore8equal_toEEERKSD_EUlPKcSI_E_
+NSt6__ndk110__function6__funcIZN7httplib6detail24prepare_content_receiverINS2_8ResponseEZNS3_12read_contentIS5_EEbRNS2_6StreamERT_jRiNS_8functionIFbjjEEENSC_IFbPKcjjjEEEbEUlRKSI_E_EEbSA_SB_SI_bjRbT0_EUlSG_jjjE0_NS_9allocatorISO_EESH_EE
+ZN7httplib6detail24prepare_content_receiverINS_8ResponseEZNS0_12read_contentIS2_EEbRNS_6StreamERT_jRiNSt6__ndk18functionIFbjjEEENSA_IFbPKcjjjEEEbEUlRKSG_E_EEbS7_S8_SG_bjRbT0_EUlSE_jjjE0_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl15process_requestERNS2_6StreamERNS2_7RequestERNS2_8ResponseEbRNS2_5ErrorEEUljjE_NS_9allocatorISC_EEFbjjEEE
+NSt6__ndk110__function6__baseIFbjjEEE
+ZN7httplib10ClientImpl15process_requestERNS_6StreamERNS_7RequestERNS_8ResponseEbRNS_5ErrorEEUljjE_
+ZN7httplib9SSLClient18connect_with_proxyERNS_10ClientImpl6SocketENSt6__ndk16chrono10time_pointINS5_12steady_clockENS5_8durationIxNS4_5ratioILx1ELx1000000000EEEEEEERNS_8ResponseERbRNS_5ErrorEEUlRNS_6StreamEE_
+NSt6__ndk110__function6__funcIZN7httplib6detail22parse_www_authenticateERKNS2_8ResponseERNS_3mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESD_NS_4lessISD_EENSB_INS_4pairIKSD_SD_EEEEEEbEUlPKcSN_E_NSB_ISO_EEFvSN_SN_EEE
+ZN7httplib6detail22parse_www_authenticateERKNS_8ResponseERNSt6__ndk13mapINS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEESB_NS4_4lessISB_EENS9_INS4_4pairIKSB_SB_EEEEEEbEUlPKcSL_E_
+NSt6__ndk110__function6__funcIZN7httplib9SSLClient18connect_with_proxyERNS2_10ClientImpl6SocketENS_6chrono10time_pointINS7_12steady_clockENS7_8durationIxNS_5ratioILx1ELx1000000000EEEEEEERNS2_8ResponseERbRNS2_5ErrorEEUlRNS2_6StreamEE0_NS_9allocatorISM_EEFbSL_EEE
+ZN7httplib9SSLClient18connect_with_proxyERNS_10ClientImpl6SocketENSt6__ndk16chrono10time_pointINS5_12steady_clockENS5_8durationIxNS4_5ratioILx1ELx1000000000EEEEEEERNS_8ResponseERbRNS_5ErrorEEUlRNS_6StreamEE0_
+N7httplib6detail15SSLSocketStreamE
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS2_7RequestEPKcjNS_8functionIFbjjRNS2_8DataSinkEEEENS8_IFbjSA_EEERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS8_IFbS7_jEEERNS2_5ErrorEEUlS7_jE_NSI_ISR_EESN_EE
+NSt6__ndk110__function6__funcIZZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS2_7RequestEPKcjNS_8functionIFbjjRNS2_8DataSinkEEEENS8_IFbjSA_EEERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS8_IFbS7_jEEERNS2_5ErrorEENKUlS7_jE_clES7_jEUlS7_jE_NSI_ISS_EESN_EE
+ZZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS_7RequestEPKcjNSt6__ndk18functionIFbjjRNS_8DataSinkEEEENS6_IFbjS8_EEERKNS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS6_IFbS4_jEEERNS_5ErrorEENKUlS4_jE_clES4_jEUlS4_jE_
+ZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS_7RequestEPKcjNSt6__ndk18functionIFbjjRNS_8DataSinkEEEENS6_IFbjS8_EEERKNS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS6_IFbS4_jEEERNS_5ErrorEEUlS4_jE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS2_7RequestEPKcjNS_8functionIFbjjRNS2_8DataSinkEEEENS8_IFbjSA_EEERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS8_IFbS7_jEEERNS2_5ErrorEEUlvE_NSI_ISR_EEFvvEEE
+ZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS_7RequestEPKcjNSt6__ndk18functionIFbjjRNS_8DataSinkEEEENS6_IFbjS8_EEERKNS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS6_IFbS4_jEEERNS_5ErrorEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS2_7RequestEPKcjNS_8functionIFbjjRNS2_8DataSinkEEEENS8_IFbjSA_EEERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS8_IFbS7_jEEERNS2_5ErrorEEUlS7_jE0_NSI_ISR_EESN_EE
+ZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS_7RequestEPKcjNSt6__ndk18functionIFbjjRNS_8DataSinkEEEENS6_IFbjS8_EEERKNS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS6_IFbS4_jEEERNS_5ErrorEEUlS4_jE0_
+NSt6__ndk110__function6__funcIN7httplib6detail22ContentProviderAdapterENS_9allocatorIS4_EEFbjjRNS2_8DataSinkEEEE
+NSt6__ndk110__function6__baseIFbjjRN7httplib8DataSinkEEEE
+N7httplib6detail22ContentProviderAdapterE
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS2_7RequestEPKcjNS_8functionIFbjjRNS2_8DataSinkEEEENS8_IFbjSA_EEERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS8_IFbS7_jEEERNS2_5ErrorEEUlS7_jjjE_NSI_ISR_EEFbS7_jjjEEE
+ZN7httplib10ClientImpl39send_with_content_provider_and_receiverERNS_7RequestEPKcjNSt6__ndk18functionIFbjjRNS_8DataSinkEEEENS6_IFbjS8_EEERKNS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS6_IFbS4_jEEERNS_5ErrorEEUlS4_jjjE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl4sendERNS2_7RequestERNS2_8ResponseERNS2_5ErrorEEUlvE_NS_9allocatorISA_EEFvvEEE
+ZN7httplib10ClientImpl4sendERNS_7RequestERNS_8ResponseERNS_5ErrorEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl5send_ERNS2_7RequestERNS2_8ResponseERNS2_5ErrorEEUlvE_NS_9allocatorISA_EEFvvEEE
+ZN7httplib10ClientImpl5send_ERNS_7RequestERNS_8ResponseERNS_5ErrorEEUlvE_
+NSt6__ndk110__function6__funcIZN7httplib10ClientImpl5send_ERNS2_7RequestERNS2_8ResponseERNS2_5ErrorEEUlRNS2_6StreamEE_NS_9allocatorISC_EEFbSB_EEE
+NSt6__ndk110__function6__funcIZN7httplib3tls12get_ca_certsEPvRNS_6vectorIS4_NS_9allocatorIS4_EEEEEUlvE_NS6_ISA_EEFvvEEE
+ZN7httplib3tls12get_ca_certsEPvRNSt6__ndk16vectorIS1_NS2_9allocatorIS1_EEEEEUlvE_
+NSt6__ndk120__shared_ptr_emplaceINS_8functionIFbRKN7httplib3tls13VerifyContextEEEENS_9allocatorIS8_EEEE
+ZN7httplib10ClientImpl5send_ERNS_7RequestERNS_8ResponseERNS_5ErrorEEUlRNS_6StreamEE_
+c}*[k\W
+T"g\5z
+q*W+B
+5;CD?H
+#-:xz
+JgVL#
+n6Re|
+|O@v r
+w;P:Ly
+e_6g4(6
+9Y>)F$
+raB3G
+[*QmU
+mr"iR
+-sSO\
+X5AHx
+Z~$|7
+s\ax}?
+tC7Ddx
+eax~Z
+ekhHD
+k*do^
+:V!2m
+STv/N
+xg^Jp5|
+;	Fzo
+{zel#|67
+0123456789ABCDEFuuuuuuuubtnufruuuuuuuuuuuuuuuuuu
+U1(\Q
+~)p$w
+11eU%
+0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777879808182838485868788899091929394959697989913ImGuiRenderer
+12ImGuiWrapper
+12GlobalStream
+11LocalStream
+9Parameter
+NSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+PFvvE
+NSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+PDoFvvE
+NSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+NSt6__ndk110__function6__baseIFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtEEE
+PFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+FvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+NSt6__ndk110__function6__funcIPFvRN2SV13ConnectPacketEENS_9allocatorIS6_EES5_EE
+NSt6__ndk110__function6__baseIFvRN2SV13ConnectPacketEEEE
+PFvRN2SV13ConnectPacketEE
+FvRN2SV13ConnectPacketEE
+NSt6__ndk110__function6__funcIPFbRKN2SV16PluginInitPacketEENS_9allocatorIS7_EES6_EE
+NSt6__ndk110__function6__baseIFbRKN2SV16PluginInitPacketEEEE
+PFbRKN2SV16PluginInitPacketEE
+FbRKN2SV16PluginInitPacketEE
+NSt6__ndk110__function6__funcIPDoFvRK6StreamtENS_9allocatorIS6_EEFvS4_tEEE
+NSt6__ndk110__function6__baseIFvRK6StreamtEEE
+PDoFvRK6StreamtE
+FvRK6StreamtE
+13SetController
+15SlideController
+6Stream
+14StreamAtObject
+14StreamAtPlayer
+13StreamAtPoint
+15StreamAtVehicle
+9RakClient
+18RakClientInterface
+7RakPeer
+16RakPeerInterface
+5CSHA1
+12CDXUTControl
+11CDXUTDialog
+11CDXUTStatic
+11CDXUTButton
+12CDXUTEditBox
+14CDXUTScrollBar
+12CDXUTListBox
+15CDXUTIMEEditBox
+!(0)"
+#*1892+$
+%,3:;4-&
+'.5<=6/7>????????????????RGB
+																																																																																																																
+Qkkbal
+wn>Jj
+7])#######hV0qs'/###[),##/l:$#Q6>##5[n42>c-TH`->>#/e>11NNV=Bv(*:.F?uu#(gRU.o0XGH`$vhLG1hxt9?W`#,5LsCp#-i>.r$<$6pD>Lb';9Crc6tgXmKVeU2cD4Eo3R/2*>]b(MC;$jPfY.;h^`IWM9<Lh2TlS+f-s$o6Q<BWH`YiU.xfLq$N;$0iR/GX:U(jcW2p/W*q?-qmnUCI;jHSAiFWM.R*kU@C=GH?a9wp8f$e.-4^Qg1)Q-GL(lf(r/7GrRgwV%MS=C#`8ND>Qo#t'X#(v#Y9w0#1D$CIf;W'#pWUPXOuxXuU(H9M(1<q-UE31#^-V'8IRUo7Qf./L>=Ke$$'5F%)]0^#0X@U.a<r:QLtFsLcL6##lOj)#.Y5<-R&KgLwqJfLgN&;Q?gI^#DY2uLi@^rMl9t=cWq6##weg>$FBjVQTSDgEKnIS7EM9>ZY9w0#L;>>#Mx&4Mvt//L[MkA#W@lK.N'[0#7RL_&#w+F%HtG9M#XL`N&.,GM4Pg;-<nLENhvx>-VsM.M0rJfLH2eTM`*oJMHRC`NkfimM2J,W-jXS:)r0wK#@Fge$U>`w'N7G#$#fB#$E^$#:9:hk+eOe--6x)F7*E%?76%^GMHePW-Z5l'&GiF#$956:rS?dA#fiK:)Yr+`&#0j@'DbG&#^$PG.Ll+DNa<XCMKEV*N)LN/N*b=%Q6pia-Xg8I$<MR&,VdJe$<(7G;Ckl'&hF;;$<_=X(b.RS%%)###MPBuuE1V:v&cX&#2m#(&cV]`k9OhLMbn%s$G2,B$BfD3X*sp5#l,$R#]x_X1xKX%b5U*[r5iMfUo9U`N99hG)tm+/Us9pG)XPu`<0s-)WTt(gCRxIg(%6sfh=ktMKn3j)<6<b5Sk_/0(^]AaN#(p/L>&VZ>1i%h1S9u5o@YaaW$e+b<TWFn/Z:Oh(Cx2$lNEoN^e)#CFY@@I;BOQ*sRwZtZxRcU7uW6CXow0i(?$Q[cjOd[P4d)]>ROPOpxTO7Stwi1::iB1q)C_=dV26J;2,]7op$]uQr@_V7$q^%lQwtuHY]=DX,n3L#0PHDO4f9>dC@O>HBuKPpP*E,N+b3L#lpR/MrTEH.IAQk.a>D[.e;mc.x]Ip.PH^'/aqUO/$1WxLoW0[iLA<QT;5HKD+@qQ'NQ(3_PLhE48R.qAPSwQ0/WK?Z,[x?-J;jQTWA0X@KJ(_Y8N-:/M74:/-ZpKrUss?d#dZq]DAbkU*JqkL+nwX@@47`5>w=4h(9.`GCRUxHPeR`5Mjol(dUWxZa(>STrPkrJiWx`5U7F#.g*jrohGg`cg:lSTvEY/EV_7H4Q9[Z%cnv;JQYZ5q.l7Zeas:HOIZOB?G<Nald$qs]@]L<J7bR*>gv:[7MI2k).'2($5FNP&EQ(,)U]W]+fh18.vsai00);D3@4ku5P?DP8aJt+;qUM]=+b'8@;mViBKx0DE[-auGl8:PJ&Dj+M6OC]O^((##]`0i)drT;-7X`=-H3[igUnPG-NZlo.#k@h#=Ork$m>a>$-?Tm$UV(?#P6YY#'/###xe7q.73rI3*pP/$1>s9)W,JrM7SN]'/4C#v$U`0#V.[0>xQsH$fEmPMgY2u7Kh(G%siIfLSoS+MK2eTM$=5,M8p`A.;_R%#u[K#$x4AG8.kK/HSB==-'Ie/QTtG?-.*^N-4B/ZM_3YlQC7(p7q)&](`6_c)$/*JL(L-^(]$wIM`dPtOdGA,U3:w2M-0<q-]L_?^)1vw'.,MRsqVr.L;aN&#/EgJ)PBc[-f>+WomX2u7lqM2iEumMTcsF?-aT=Z-97UEnXglEn1K-bnEO`guFt(c%=;Am_Qs@jLooI&NX;]0#j4#F14;gl8-GQpgwhrq8'=l_f-b49'UOqkLu7-##oDY2L(te+Mch&gLYtJ,MEtJfLh'x'M=$CS-ZZ%P]8bZ>#S?YY#%Q&q'3^Fw&?D)UDNrocM3A76//oL?#h7gl85[qW/NDOk%16ij;+:1a'iNIdb-ou8.P*w,v5#EI$TWS>Pot-R*H'-SEpA:g)f+O$%%`kA#G=8RMmG1&O`>to8bC]T&$,n.LoO>29sp3dt-52U%VM#q7'DHpg+#Z9%H[K<L%a2E-grWVM3@2=-k22tL]4$##6We'8UJCKE[d_=%wI;'6X-GsLX4j^SgJ$##R*w,vP3wK#iiW&#*h^D&R?jp7+/u&#(AP##XU8c$fSYW-J95_-Dp[g9wcO&#M-h1OcJlc-*vpw0xUX&#OQFKNX@QI'IoPp7nb,QU//MQ&ZDkKP)X<WSVL(68uVl&#c'[0#(s1X&xm$Y%B7*K:eDA323j998GXbA#pwMs-jgD$9QISB-A_(aN4xoFM^@C58D0+Q+q3n0#3U1InDjF682-SjMXJK)(h$hxua_K]ul92%'BOU&#BRRh-slg8KDlr:%L71Ka:.A;%YULjDPmL<LYs8i#XwJOYaKPKc1h:'9Ke,g)b),78=I39B;xiY$bgGw-&.Zi9InXDuYa%G*f2Bq7mn9^#p1vv%#(Wi-;/Z5ho;#2:;%d&#x9v68C5g?ntX0X)pT`;%pB3q7mgGN)3%(P8nTd5L7GeA-GL@+%J3u2:(Yf>et`e;)f#Km8&+DC$I46>#Kr]]u-[=99tts1.qb#q72g1WJO81q+eN'03'eM>&1XxY-caEnOj%2n8)),?ILR5^.Ibn<-X-Mq7[a82Lq:F&#ce+S9wsCK*x`569E8ew'He]h:sI[2LM$[guka3ZRd6:t%IG:;$%YiJ:Nq=?eAw;/:nnDq0(CYcMpG)qLN4$##&J<j$UpK<Q4a1]MupW^-sj_$%[HK%'F####QRZJ::Y3EGl4'@%FkiAOg#p[##O`gukTfBHagL<LHw%q&OV0##F=6/:chIm0@eCP8X]:kFI%hl8hgO@RcBhS-@Qb$%+m=hPDLg*%K8ln(wcf3/'DW-$.lR?n[nCH-eXOONTJlh:.RYF%3'p6sq:UIMA945&^HFS87@$EP2iG<-lCO$%c`uKGD3rC$x0BL8aFn--`ke%#HMP'vh1/R&O_J9'um,.<tx[@%wsJk&bUT2`0uMv7gg#qp/ij.L56'hl;.s5CUrxjOM7-##.l+Au'A&O:-T72L]P`&=;ctp'XScX*rU.>-XTt,%OVU4)S1+R-#dg0/Nn?Ku1^0f$B*P:Rowwm-`0PKjYDDM'3]d39VZHEl4,.j']Pk-M.h^&:0FACm$maq-&sgw0t7/6(^xtk%LuH88Fj-ekm>GA#_>568x6(OFRl-IZp`&b,_P'$M<Jnq79VsJW/mWS*PUiq76;]/NM_>hLbxfc$mj`,O;&%W2m`Zh:/)Uetw:aJ%]K9h:TcF]u_-Sj9,VK3M.*'&0D[Ca]J9gp8,kAW]%(?A%R$f<->Zts'^kn=-^@c4%-pY6qI%J%1IGxfLU9CP8cbPlXv);C=b),<2mOvP8up,UVf3839acAWAW-W?#ao/^#%KYo8fRULNd2.>%m]UK:n%r$'sw]J;5pAoO_#2mO3n,'=H5(etHg*`+RLgv>=4U8guD$I%D:W>-r5V*%j*W:Kvej.Lp$<M-SGZ':+Q_k+uvOSLiEo(<aD/K<CCc`'Lx>'?;++O'>()jLR-^u68PHm8ZFWe+ej8h:9r6L*0//c&iH&R8pRbA#Kjm%upV1g:a_#Ur7FuA#(tRh#.Y5K+@?3<-8m0$PEn;J:rh6?I6uG<-`wMU'ircp0LaE_OtlMb&1#6T.#FDKu#1Lw%u%+GM+X'e?YLfjM[VO0MbuFp7;>Q&#WIo)0@F%q7c#4XAXN-U&VB<HFF*qL($/V,;(kXZejWO`<[5??ewY(*9=%wDc;,u<'9t3W-(H1th3+G]ucQ]kLs7df($/*JL]@*t7Bu_G3_7mp7<iaQjO@.kLg;x3B0lqp7Hf,^Ze7-##@/c58Mo(3;knp0%)A7?-W+eI'o8)b<nKnw'Ho8C=Y>pqB>0ie&jhZ[?iLR@@_AvA-iQC(=ksRZRVp7`.=+NpBC%rh&3]R:8XDmE5^V8O(x<<aG/1N$#FX$0V5Y6x'aErI3I$7x%E`v<-BY,)%-?Psf*l?%C3.mM(=/M0:JxG'?7WhH%o'a<-80g0NBxoO(GH<dM]n.+%q@jH?f.UsJ2Ggs&4<-e47&Kl+f//9@`b+?.TeN_&B8Ss?v;^Trk;f#YvJkl&w$]>-+k?'(<S:68tq*WoDfZu';mM?8X[ma8W%*`-=;D.(nc7/;)g:T1=^J$&BRV(-lTmNB6xqB[@0*o.erM*<SWF]u2=st-*(6v>^](H.aREZSi,#1:[IXaZFOm<-ui#qUq2$##Ri;u75OK#(RtaW-K-F`S+cF]uN`-KMQ%rP/Xri.LRcB##=YL3BgM/3MD?@f&1'BW-)Ju<L25gl8uhVm1hL$##*8###'A3/LkKW+(^rWX?5W_8g)a(m&K8P>#bmmWCMkk&#TR`C,5d>g)F;t,4:@_l8G/5h4vUd%&%950:VXD'QdWoY-F$BtUwmfe$YqL'8(PWX(P?^@Po3$##`MSs?DWBZ/S>+4%>fX,VWv/w'KD`LP5IbH;rTV>n3cEK8U#bX]l-/V+^lj3;vlMb&[5YQ8#pekX9JP3XUC72L,,?+Ni&co7ApnO*5NK,((W-i:$,kp'UDAO(G0Sq7MVjJsbIu)'Z,*[>br5fX^:FPAWr-m2KgL<LUN098kTF&#lvo58=/vjDo;.;)Ka*hLR#/k=rKbxuV`>Q_nN6'8uTG&#1T5g)uLv:873UpTLgH+#FgpH'_o1780Ph8KmxQJ8#H72L4@768@Tm&Qh4CB/5OvmA&,Q&QbUoi$a_%3M01H)4x7I^&KQVgtFnV+;[Pc>[m4k//,]1?#`VY[Jr*3&&slRfLiVZJ:]?=K3Sw=[$=uRB?3xk48@aeg<Z'<$#4H)6,>e0jT6'N#(q%.O=?2S]u*(m<-V8J'(1)G][68hW$5'q[GC&5j`TE?m'esFGNRM)j,ffZ?-qx8;->g4t*:CIP/[Qap7/9'#(1sao7w-.qNUdkJ)tCF&#B^;xGvn2r9FEPFFFcL@.iFNkTve$m%#QvQS8U@)2Z+3K:AKM5isZ88+dKQ)W6>J%CL<KE>`.d*(B`-n8D9oK<Up]c$X$(,)M8Zt7/[rdkqTgl-0cuGMv'?>-XV1q['-5k'cAZ69e;D_?$ZPP&s^+7])$*$#@QYi9,5P&#9r+$%CE=68>K8r0=dSC%%(@p7.m7jilQ02'0-VWAg<a/''3u.=4L$Y)6k/K:_[3=&jvL<L0C/2'v:^;-DIBW,B4E68:kZ;%?8(Q8BH=kO65BW?xSG&#@uU,DS*,?.+(o(#1vCS8#CHF>TlGW'b)Tq7VT9q^*^$$.:&N@@$&)WHtPm*5_rO0&e%K&#-30j(E4#'Zb.o/(Tpm$>K'f@[PvFl,hfINTNU6u'0pao7%XUp9]5.>%h`8_=VYbxuel.NTSsJfLacFu3B'lQSu/m6-Oqem8T+oE--$0a/k]uj9EwsG>%veR*hv^BFpQj:K'#SJ,sB-'#](j.Lg92rTw-*n%@/;39rrJF,l#qV%OrtBeC6/,;qB3ebNW[?,Hqj2L.1NP&GjUR=1D8QaS3Up&@*9wP?+lo7b?@%'k4`p0Z$22%K3+iCZj?XJN4Nm&+YF]u@-W$U%VEQ/,,>>#)D<h#`)h0:<Q6909ua+&VU%n2:cG3FJ-%@Bj-DgLr`Hw&HAKjKjseK</xKT*)B,N9X3]krc12t'pgTV(Lv-tL[xg_%=M_q7a^x?7Ubd>#%8cY#YZ?=,`Wdxu/ae&#w6)R89tI#6@s'(6Bf7a&?S=^ZI_kS&ai`&=tE72L_D,;^R)7[$s<Eh#c&)q.MXI%#v9ROa5FZO%sF7q7Nwb&#ptUJ:aqJe$Sl68%.D###EC><?-aF&#RNQv>o8lKN%5/$(vdfq7+ebA#u1p]ovUKW&Y%q]'>$1@-[xfn$7ZTp7mM,G,Ko7a&Gu%G[RMxJs[0MM%wci.LFDK)(<c`Q8N)jEIF*+?P2a8g%)$q]o2aH8C&<SibC/q,(e:v;-b#6[$NtDZ84Je2KNvB#$P5?tQ3nt(0d=j.LQf./Ll33+(;q3L-w=8dX$#WF&uIJ@-bfI>%:_i2B5CsR8&9Z&#=mPEnm0f`<&c)QL5uJ#%u%lJj+D-r;BoF&#4DoS97h5g)E#o:&S4weDF,9^Hoe`h*L+_a*NrLW-1pG_&2UdB86e%B/:=>)N4xeW.*wft-;$'58-ESqr<b?UI(_%@[P46>#U`'6AQ]m&6/`Z>#S?YY#Vc;r7U2&326d=w&H####?TZ`*4?&.MK?LP8Vxg>$[QXc%QJv92.(Db*B)gb*BM9dM*hJMAo*c&#b0v=Pjer]$gG&JXDf->'StvU7505l9$AFvgYRI^&<^b68?j#q9QX4SM'RO#&sL1IM.rJfLUAj221]d##DW=m83u5;'bYx,*Sl0hL(W;;$doB&O/TQ:(Z^xBdLjL<Lni;''X.`$#8+1GD:k$YUWsbn8ogh6rxZ2Z9]%nd+>V#*8U_72Lh+2Q8Cj0i:6hp&$C/:p(HK>T8Y[gHQ4`4)'$Ab(Nof%V'8hL&#<NEdtg(n'=S1A(Q1/I&4([%dM`,Iu'1:_hL>SfD07&6D<fp8dHM7/g+tlPN9J*rKaPct&?'uBCem^jn%9_K)<,C5K3s=5g&GmJb*[SYq7K;TRLGCsM-$$;S%:Y@r7AK0pprpL<Lrh,q7e/%KWK:50I^+m'vi`3?%Zp+<-d+$L-Sv:@.o19n$s0&39;kn;S%BSq*$3WoJSCLweV[aZ'MQIjO<7;X-X;&+dMLvu#^UsGEC9WEc[X(wI7#2.(F0jV*eZf<-Qv3J-c+J5AlrB#$p(H68LvEA'q3n0#m,[`*8Ft)FcYgEud]CWfm68,(aLA$@EFTgLXoBq/UPlp7:d[/;r_ix=:TF`S5H-b<LI&HY(K=h#)]Lk$K14lVfm:x$H<3^Ql<M`$OhapBnkup'D#L$Pb_`N*g]2e;X/Dtg,bsj&K#2[-:iYr'_wgH)NUIR8a1n#S?Yej'h8^58UbZd+^FKD*T@;6A7aQC[K8d-(v6GI$x:T<&'Gp5Uf>@M.*J:;$-rv29'M]8qMv-tLp,'886iaC=Hb*YJoKJ,(j%K=H`K.v9HggqBIiZu'QvBT.#=)0ukruV&.)3=(^1`o*Pj4<-<aN((^7('#Z0wK#5GX@7u][`*S^43933A4rl][`*O4CgLEl]v$1Q3AeF37dbXk,.)vj#x'd`;qgbQR%FW,2(?LO=s%Sc68%NP'##Aotl8x=BE#j1UD([3$M(]UI2LX3RpKN@;/#f'f/&_mt&F)XdF<9t4)Qa.*kTLwQ'(TTB9.xH'>#MJ+gLq9-##@HuZPN0]u:h7.T..G:;$/Usj(T7`Q8tT72LnYl<-qx8;-HV7Q-&Xdx%1a,hC=0u+HlsV>nuIQL-5<N?)NBS)QN*_I,?&)2'IM%L3I)X((e/dl2&8'<M:^#M*Q+[T.Xri.LYS3v%fF`68h;b-X[/En'CR.q7E)p'/kle2HM,u;^%OKC-N+Ll%F9CF<Nf'^#t2L,;27W:0O@6##U6W7:$rJfLWHj$#)woqBefIZ.PK<b*t7ed;p*_m;4ExK#h@&]>_>@kXQtMacfD.m-VAb8;IReM3$wf0''hra*so568'Ip&vRs849'MRYSp%:t:h5qSgwpEr$B>Q,;s(C#$)`svQuF$##-D,##,g68@2[T;.XSdN9Qe)rpt._K-#5wF)sP'##p#C0c%-Gb%hd+<-j'Ai*x&&HMkT]C'OSl##5RG[JXaHN;d'uA#x._U;.`PU@(Z3dt4r152@:v,'R.Sj'w#0<-;kPI)FfJ&#AYJ&#//)>-k=m=*XnK$>=)72L]0I%>.G690a:$##<,);?;72#?x9+d;^V'9;jY@;)br#q^YQpx:X#Te$Z^'=-=bGhLf:D6&bNwZ9-ZD#n^9HhLMr5G;']d&6'wYmTFmL<LD)F^%[tC'8;+9E#C$g%#5Y>q9wI>P(9mI[>kC-ekLC/R&CH+s'B;K-M6$EB%is00:+A4[7xks.LrNk0&E)wILYF@2L'0Nb$+pv<(2.768/FrY&h$^3i&@+G%JT'<-,v`3;_)I9M^AE]CN?Cl2AZg+%4iTpT3<n-&%H%b<FDj2M<hH=&Eh<2Len$b*aTX=-8QxN)k11IM1c^j%9s<L<NFSo)B?+<-(GxsF,^-Eh@$4dXhN$+#rxK8'je'D7k`e;)2pYwPA'_p9&@^18ml1^[@g4t*[JOa*[=Qp7(qJ_oOL^('7fB&Hq-:sf,sNj8xq^>$U4O]GKx'm9)b@p7YsvK3w^YR-CdQ*:Ir<($u&)#(&?L9Rg3H)4fiEp^iI9O8KnTj,]H?D*r7'M;PwZ9K0E^k&-cpI;.p/6_vwoFMV<->#%Xi.LxVnrU(4&8/P+:hLSKj$#U%]49t'I:rgMi'FL@a:0Y-uA[39',(vbma*hU%<-SRF`Tt:542R_VV$p@[p8DV[A,?1839FWdF<TddF<9Ah-6&9tWoDlh]&1SpGMq>Ti1O*H&#(AL8[_P%.M>v^-))qOT*F5Cq0`Ye%+$B6i:7@0IX<N+T+0MlMBPQ*Vj>SsD<U4JHY8kD2)2fU/M#$e.)T4,_=8hLim[&);?UkK'-x?'(:siIfL<$pFM`i<?%W(mGDHM%>iWP,##P`%/L<eXi:@Z9C.7o=@(pXdAO/NLQ8lPl+HPOQa8wD8=^GlPa8TKI1CjhsCTSLJM'/Wl>-S(qw%sf/@%#B6;/U7K]uZbi^Oc^2n<bhPmUkMw>%t<)'mEVE''n`WnJra$^TKvX5B>;_aSEK',(hwa0:i4G?.Bci.(X[?b*($,=-n<.Q%`(X=?+@Am*Js0&=3bh8K]mL<LoNs'6,'85`0?t/'_U59@]ddF<#LdF<eWdF<OuN/45rY<-L@&#+fm>69=Lb,OcZV/);TTm8VI;?%OtJ<(b4mq7M6:u?KRdF<gR@2L=FNU-<b[(9c/ML3m;Z[$oF3g)GAWqpARc=<ROu7cL5l;-[A]%/+fsd;l#SafT/f*W]0=O'$(Tb<[)*@e775R-:Yob%g*>l*:xP?Yb.5)%w_I?7uk5JC+FS(m#i'k.'a0i)9<7b'fs'59hq$*5Uhv##pi^8+hIEBF`nvo`;'l0.^S1<-wUK2/Coh58KKhLjM=SO*rfO`+qC`W-On.=AJ56>>i2@2LH6A:&5q`?9I3@@'04&p2/LVa*T-4<-i3;M9UvZd+N7>b*eIwg:CC)c<>nO&#<IGe;__.thjZl<%w(Wk2xmp4Q@I#I9,DF]u7-P=.-_:YJ]aS@V?6*C()dOp7:WL,b&3Rg/.cmM9&r^>$(>.Z-I&J(Q0Hd5Q%7Co-b`-c<N(6r@ip+AurK<m86QIth*#v;-OBqi+L7wDE-Ir8K['m+DDSLwK&/.?-V%U_%3:qKNu$_b*B-kp7NaD'QdWQPKYq[@>P)hI;*_F]u`Rb[.j8_Q/<&>uu+VsH$sM9TA%?)(vmJ80),P7E>)tjD%2L=-t#fK[%`v=Q8<FfNkgg^oIbah*#8/Qt$F&:K*-(N/'+1vMB,u()-a.VUU*#[e%gAAO(S>WlA2);Sa>gXm8YB`1d@K#n]76-a$U,mF<fX]idqd)<3,]J7JmW4`6]uks=4-72L(jEk+:bJ0M^q-8Dm_Z?0olP1C9Sa&H[d&c$ooQUj]Exd*3ZM@-WGW2%s',B-_M%>%Ul:#/'xoFM9QX-$.QN'>[%$Z$uF6pA6Ki2O5:8w*vP1<-1`[G,)-m#>0`P&#eb#.3i)rtB61(o'$?X3B</R90;eZ]%Ncq;-Tl]#F>2Qft^ae_5tKL9MUe9b*sLEQ95C&`=G?@Mj=wh*'3E>=-<)Gt*Iw)'QG:`@IwOf7&]1i'S01B+Ev/Nac#9S;=;YQpg_6U`*kVY39xK,[/6Aj7:'1Bm-_1EYfa1+o&o4hp7KN_Q(OlIo@S%;jVdn0'1<Vc52=u`3^o-n1'g4v58Hj&6_t7$##?M)c<$bgQ_'SY((-xkA#Y(,p'H9rIVY-b,'%bCPF7.J<Up^,(dU1VY*5#WkTU>h19w,WQhLI)3S#f$2(eb,jr*b;3Vw]*7NH%$c4Vs,eD9>XW8?N]o+(*pgC%/72LV-u<Hp,3@e^9UB1J+ak9-TN/mhKPg+AJYd$MlvAF_jCK*.O-^(63adMT->W%iewS8W6m2rtCpo'RS1R84=@paTKt)>=%&1[)*vp'u+x,VrwN;&]kuO9JDbg=pO$J*.jVe;u'm0dr9l,<*wMK*Oe=g8lV_KEBFkO'oU]^=[-792#ok,)i]lR8qQ2oA8wcRCZ^7w/Njh;?.stX?Q1>S1q4Bn$)K1<-rGdO'$Wr.Lc.CG)$/*JL4tNR/,SVO3,aUw'DJN:)Ss;wGn9A32ijw%FL+Z0Fn.U9;reSq)bmI32U==5ALuG&#Vf1398/pVo1*c-(aY168o<`JsSbk-,1N;$>0:OUas(3:8Z972LSfF8eb=c-;>SPw7.6hn3m`9^Xkn(r.qS[0;T%&Qc=+STRxX'q1BNk3&*eu2;&8q$&x>Q#Q7^Tf+6<(d%ZVmj2bDi%.3L2n+4W'$PiDDG)g,r%+?,$@?uou5tSe2aN_AQU*<h`e-GI7)?OK2A.d7_c)?wQ5AS@DL3r#7fSkgl6-++D:'A,uq7SvlB$pcpH'q3n0#_%dY#xCpr-l<F0NR@-##FEV6NTF6##$l84N1w?AO>'IAOURQ##V^Fv-XFbGM7Fl(N<3DhLGF%q.1rC$#:T__&Pi68%0xi_&[qFJ(77j_&JWoF.V735&T,[R*:xFR*K5>>#`bW-?4Ne_&6Ne_&6Ne_&n`kr-#GJcM6X;uM6X;uM(.a..^2TkL%oR(#;u.T%fAr%4tJ8&><1=GHZ_+m9/#H1F^R#SC#*N=BA9(D?v[UiFY>>^8p,KKF.W]L29uLkLlu/+4T<XoIB&hx=T1PcDaB&;HH+-AFr?(m9HZV)FKS8JCw;SD=6[^/DZUL`EUDf]GGlG&>w$)F./^n3+rlo+DB;5sIYGNk+i1t-69Jg--0pao7Sm#K)pdHW&;LuDNH@H>#/X-TI(;P>#,Gc>#0Su>#4`1?#8lC?#<xU?#@.i?#D:%@#HF7@#LRI@#P_[@#Tkn@#Xw*A#]-=A#a9OA#d<F&#*;G##.GY##2Sl##6`($#:l:$#>xL$#B.`$#F:r$#JF.%#NR@%#R_R%#Vke%#Zww%#_-4&#3^Rh%Sflr-k'MS.o?.5/sWel/wpEM0%3'/1)K^f1-d>G21&v(35>V`39V7A4=onx4A1OY5EI0;6Ibgr6M$HS7Q<)58C5w,;WoA*#[%T*#`1g*#d=#+#hI5+#lUG+#pbY+#tnl+#x$),#&1;,#*=M,#.I`,#2Ur,#6b.-#;w[H#iQtA#m^0B#qjBB#uvTB##-hB#'9$C#+E6C#/QHC#3^ZC#7jmC#;v)D#?,<D#C8ND#GDaD#KPsD#O]/E#g1A5#KA*1#gC17#MGd;#8(02#L-d3#rWM4#Hga1#,<w0#T.j<#O#'2#CYN1#qa^:#_4m3#o@/=#eG8=#t8J5#`+78#4uI-#m3B2#SB[8#Q0@8#i[*9#iOn8#1Nm;#^sN9#qh<9#:=x-#P;K2#$%X9#bC+.#Rg;<#mN=.#MTF.#RZO.#2?)4#Y#(/#[)1/#b;L/#dAU/#0Sv;#lY$0#n`-0#sf60#(F24#wrH0#%/e0#TmD<#%JSMFove:CTBEXI:<eh2g)B,3h2^G3i;#d3jD>)4kMYD4lVu`4m`:&5niUA5@(A5BA1]PBB:xlBCC=2CDLXMCEUtiCf&0g2'tN?PGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CPGT4CP-qekC`.9kEg^+F$kwViFJTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5KTB&5o,^<-28ZI'O?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xpO?;xp;7q-#lLYI:xvD=#
+ $     
+xnbUH<1( 
+|obXOF>82,'#
+wP=/#
+R;876.
+&6EUdt
+)7ESbp
+"3=N\j~
+$2?O_n~
+%3;NYk{
+ 3CQ`p
+%3AObq~
+"7?NWlv
+ $8O[lv
++:JYix
+!.<K\k{
+,9JYiy
+.9GXdx
+#.8M\j{
+-5?KYks
+(8GXgw
+$09LWiv
+6GQ^h~
+/>Oas
+->N^o
+1>O\kw
+$-=L[ly
+-<L[k{
++5FSgr
+#*:N]n}
+"2CScs
+)BIV_o
+%4?K\fw
+1ASdu
+4DXgu~
+/=LZjw
+#2=IVanw
+wsqnmcb_OD420-+ 
+|nhZNLFE9-"
+D>B<HuUZv
+dffDD$"`
+f@B$""
+{wwgEbDgxvvfGb
+yk 1"""
+dFDFBB"
+fD""B
+kkWfd
+vWewe
+$$BD#`
+dkxw$
+tL75}
+ 7Me}
+">Kav
+!8F[q
+"3Hau
+!5@Su
+"+=N]r
+!*=L]y
+%0@Thv
+	$	$	
+	$	$	?	2	
+	?	Z	Z	Z	Z	?	g	
+	Z	?	
+	2	?	
+	?	Z	t	t	t	
+?	g	2	
+	?	Z	$	O
+	Z	?	
+$	t	/
+	2	L	
+l`UROM=;98310-*)(&$"
+}rf[QG<4+#
+tCR;\HdY\
+cB$$"$""""SE$4"tfFDD
+fDD"AUDT$t
+hfdDD
+df"DDdD
+nI9>h
+{A7Dd
+G2*&#!
+|m`TG=3* 
+{ri`XPH@92,&!
+ZW][Rbmxv
+qsuwc;Wo?opP~|}|
+~V|x{w
+tS;+ 
+gSB5*!
+|bK7(
+RJO_m
+}J;Ea
+sUIL\s
+qfefkv}
+eSOUax
+xe\Y]fv
+vmhfjov
+_c[}]L{s{
+#,6AMZhw
+1CMR]c
+.BNW^h
+^hmpsv
+5EPX_f
+~|wmW)
+ZPKE?81("
+ndZTNGA:3-' 
+vng]VPKFA;5/(
+~wph_YSNHB<6/' 
+xrga[UNHB<6/)#
+|qke_XRLF@93-'!
+{uoib\VPJC=71+$
+yslf`ZTMGA;5.
+}vpjd^WQKE?8-
+2)4K6o8
+A-CPEoG
+Yo[B]
+l@n}o
+}/~r~
+~{~j~Y~H~6~$~
+}s}]}G}1}
+|s|Z|A|'|
+{h{K{.{
+zyzZz:z
+yuySy1y
+x\x7x
+w{wTw-w
+vev=v
+uku@u
+tet8t
+sTs%s
+rgr7r
+qsqAq
+pwpCp
+oso>o	o
+ngn1n
+lsl:l
+jfj*j
+iui8i
+d}d:d
+cqc-c
+`z`3`
+ZyZ-Z
+WvW(W
+RsR!R
+Q|Q)Q
+I}I%I
+~h~F~"~
+}Z}.}
+|p|=|	|
+{d{*{
+zuz6z
+yqy,y
+wvw(w
+ppp	p
+X	XlW
+K'KyJ
+?/?t>
+7A6~5
+333n2
+,4,k+
+)@(t'
+%A$s#
+t(tqs
+q.qcp
+m$l<kPj_iihngofleddXcGb2a
+[]Z+Y
+V~U=T
+k@iOgKe6c
+J(H]E
+0{-U*('
+"$&')*+,-.//123456779:;<=>??ABCDEFGG(
+!)059=@BEGIKLNPRUWY[\^`begiklnpruwy{|~
+'3<CIOSW[^adfikosvy|~
+1ANYckrx~
+!:Oap}
+#?Vj{
+7K[iu
+"3{Z$
+y$)6y
+B$mLDBl
+Qjb!SVaeT=`
+U<`fTUa"Sjb
+EAlMD$m
+*6y&)
+z[$1{
+gd\UQMHFNKIGNJEHFJLG<<<<<H
+\N\O\NZOt)s(r(
+=rF`JXKXWJYB[Cd;l2x(z%a+N2SNTQXKVJWGZI]J]Jm(r$u"u"
+6s?fBbEcJYG[I[NYVP\B]@f;g<h<u4{,
+a&M-=Z]<i*k)n-t&q&p&|
+;nGVKUTS[BXIWH\KbHi:k6s4r7p8
+b#M**y`Bl+o(u,{ x$w!
+?rJRTS\Rg>`H`CeIkHq7v4}4v4u7
+AI	 	
+qH,	;`
+9=aA\E
+8}WW`
+O/L&+ 
+	v			
+'4=DJOTX\_cfiloruwz|~
++4;AFJNQUWZ]_bdfikmoqstvxz{}
+)18>BFJMPSVX[]_acegiklnpqstvwyz{}~
+~|wmW)
+nVF;3-(%!
+						
+yD	h	h
+F_HxD
+h^IyD	h	h
+IyD	h	h
+  q<  `
+IyD	h	h
+JxDzD
+IyD	h
+ pU F
+H!FxD
+H!FxD
+MxD}D
+HxD	h
+	IyD	h
+hbHxD
+WIyD	h	h
+0FAF"F
+IyD	h	h
+yD	h	hR
+yD	h	hR
+LxD|D
+H"xyDxD
+HyDxD
+F/(@F
+?&@F!F2F@#
+hF!F?"
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+IhFyD
+}IhFyD
+zIhFyD
+xIhFyD
+uIhFyD
+rIhFyD
+oIhFyD
+QIRJyDzDh
+(hPIPJ
+yDzDh
+(hMINJ
+yDzDh
+(hKIKJ
+yDzDh
+(hHIIJ
+yDzDh
+(hFIFJ
+yDzDh
+(hCIDJ
+yDzDh
+(hAIAJ
+yDzDh
+(h>I?J
+yDzDh
+(h<I<J
+yDzDh
+(h9I:J
+yDzDh
+(h7I7J
+yDzDh
+(h4I5J
+yDzDh
+(h2I2J
+yDzDh
+(h/I0J
+yDzDh
+(h-I-L
+yD|D"Fh
+(h"F)I
+(h'I'JyD
+F3HxD
+IyD	h	h
+:zD{D
+:IyD	h	h
+/IyD	h	h
+	HxDZ
+KyD{D
+LED5`
+|v&`yD
+MxD1`|D
+`}DyD
+M|D1`
+M|D1`
+I~D,`
+cxD}D
+NAD)`
+U{DxD
+F~KED
+4`{D|L
+qyNxD
+`{D|DuH~D
+s#`xD
+crMrL
+FqK}DqN|D
+ ~DxD
+FlH)`
+qkMxD!`
+FfJ1`N
+P|DZMyD{DzD}D
+`}DRI|D
+PJ@DyD
+M|D}D h)p
+I `yD	h
+N~D0x 
+"xDyD
+IxDyD
+G%p(F]
+IxDyD
+F=IyD	h	h
+(x4N5J5I~DzDyD
+*IyD	h	h
+ 0`(N@
+0FIFO
+"H#I#KxD#MyD#N{D#J}D
+IyD	h	h
+JxDzD
+MxD}D
+h(h	h
+G.` F]
+IyD	h
+IyD	h
+LyD|D	h	h
+IyD	hy
+IyD	h
+'IyD	h	x!
+&IyD	h	h
+(IyD	x
+oF>IyD	h	h
+G(IyD	x
+)IyD	x
+IyD	h
+G	HxD
+FIyD	x
+$IyD	xa
+\IyD	h	h
+GCIyD	x
+EIyD	x
+,IyD	h
+G(HxD
+IyD	x
+H!FxD
+_I_JyDzD	h
+F FAF
+HFKIyD	h
+GHGIxD
+#yD(F
+!-J.KzD{D
+x-L-M
+&2@"pO
+I JyD K LzD
+IyD	h	h
+h1x(h	
+ OJ#FyDzD
+4pyDP
+FBHxD
+G/HxD
+-H.IxDyD
+F)F2F Fc
+yD	h	h
+H1F*FCFxD
+L|D"h
+56h+h
+333@UU
+*I0FyD
+IxDyD
+h{D(h
+IxDyD
+I"h{DyD
+I"h{DyD
+I"h{DyD
+I"h{DyD
+J#FyDzD
+DyDzD
+DyDzD
+DyDzD
+(h|I|J0DyD
+(hyIzJ
+tJ DyDzD
+(hrIrJ DyD
+mJ DyDzD
+(hkIkJ DyD
+DyDzD
+DyDzD
+^J DyDzD
+(h\I\J DyD<0zD
+(hYIZJ DyDx0zD
+(hWIWJ
+RJ DyDzD
+(hOIPJ
+DyDzD
+(hHIHJ DyDH0zD
+DyDzD
+(hAIBJ
+LzD{D|D
+0FIFBF
+IyD	h	h
+JxDzD
+h}IyD	h	h
+ kJ#FyDzD
+ ]J#FyDzD
+ OJ#FyDzD
+LIxD*hyD
+IyD	h	h
+.L.M|D}D&h-h6h-h
+'M}D-h-h
+@`G"L|D&h
+F#FrF
+F!F3F@F
+L|D&h
+IyD	h	h
+JzD(F
+3IyD	h	h
+H IxDyD
+h0F)FBF
+IyD	h
+FyHyIxDyD
+@iIiCkLk
+HxD,!
+"pcIyD
+GIyD	h	h
+(H(I)JxDyDzD
+%H&I&JxDyDzD
+L=5]TEb
+h@D40
+IyD	h
+(yD	h	hG
+(FAF2F
+H!FxD
+IyD	h	h
+JyDzD
+IyD	h	h
+pGpGpGpG
+h hhIiJ
+cJ(DyD`0zD
+ h`IaJ(DyDzD
+ h^I_J
+DyDzD
+UJ(DyDzD
+DyDzD
+DyDzD
+ hKIKJ
+ hGIHJ
+DyDzD
+ h@I@J
+DyDzD
+DyDzD
+ h4I5J(DyD
+DyDzD
+DyDzD
+ h)I*J
+h0HxDS
+pJxBp
+qJyBq
+rJzBr
+sJ{Bs
+tJ|Bt
+uJ}Bu
+vJ~Bv
+~D}DfH
+h h	h
+FiF F*F
+IyD	h	h
+I|DyD#F	h	h
+IyD	h	h
+yD	h	h
+h1hADA
+1h!HADxDA
+0`e0h@D
+	IyD	h	h
+(FJm1F
+(FJmAF
+F(h1F
+F(h4J1F4K
+@zD{D(F
+G)h1J1K
+@zD{D
+@1F+J
+(F*KzD{D
+G)hSF
+@1F&J
+@1F"J
+(F!KzD{D
+G)h[F
+G)hSF
+@zDAF
+G(h1F
+IxDyD
+h	h	h
+)h#Fjj
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IxDyD
+IyD	h	h
+IyD	h	h
+IyD	h	h
+*ih#F
+IyD	h	h
+IyD	h	h
+"yD0F
+Fji0F#F
+IyD	h	h
+IxDyD
+h	h	h
+*ih#F
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IyD	h	h
+*ih#F
+IyD	h	h
+F1FJFCF
+(h!F2F
+xDyD	h	h
+!xDBF`
+F*p2xd
+|D{Da
+I"hyD
+I}DyD(`
+!r`rzHxD
+()hzD
+pIyD	h	h
+BHBICJxDyDzD
+?H@I@JxDyDzD
+	1xDa`C
+8QzD!`!F
+Z!1H2J
+*AxDa`C
+zD!`!F
+FtJCFtHyDzDxD
+0FAF*F
+(I(JyDzD
+ IyD	h	h
+JyDzD
+pJxBp
+qJyBq
+rJzBr
+sJ{Bs
+tJ|Bt
+uJ}Bu
+vJ~Bv
+pJxBp
+qJyBq
+rJzBr
+sJ{Bs
+tJ|Bt
+uJ}Bu
+vJ~Bv
+F F)F2F
+IyD F
+` FAF*F
+ `U0F
+IyD	h	h
+!MFXF"F
+PFYFBF
+)F[F\
+)F2F[F\
+(FRF3F
+JyDzD	h
+JxDzD
+IyD	h
+bIyD	h	h
+^FQFr
+\exD~D
+h6h6h/
+yD	h	h
+#(hBX
+HUFxD
+$(F[FK
+(FAF[F
+&(F[F
+JyDzD
+IyD	h	h
+F4HxD
+IyD	h	h
+0FAF*F
+0FAF*F
+0FAF*F
+0FAF*F
+&IyD	h	h
+F+HxD
+IyD	h	h
+#yD	h	hE
+IyD	h	h
+#yD	h	h
+IyD	h	h
+#yD	h	hU
+BrIyD
+IyD	h	h
+#yD	h	hE
+		HxD
+IyD	h	h
+H!hxD
+H!hxD
+H!hxD
+H!hxD
+DyDzD
+DyDzD
+DyDzD
+F(F!F
+F F)F2F
+IyD F
+yD	h	h)
+yD	h	h
+!"FHF
+PFIF2F
+AF3FZ
+AF*F3FZ
+@FRF+F
+M}D(x
+(yD	h	h}
+F F=!*F
+@F!F*F
+9s&ssssssK]
+FyD F
+hI F	"yD
+ZIyDG
+SIyD5
+LIyD#
+FyD F
+FI F*FyD
+CI@FyD
+>IyD	h
+;I@FyD
+5I@FyD
+.I@FyD
+I@FyD
+I@FyD
+I@FyD
+I@FyD
+I@FyD
+I@FyD
+I@FyD
+H|DxD!`
+H!hxD
+I@FyD
+I@FyD
+ yDzD	h
+I@FyD
+I@FyD
+OIyD	h
+@IyD	h	h
+JyDzD
+IyD	h	h
+)P(hP
+h!F*F
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	x
+IyD	x
+IyD	x
+IyD	x
+IyD	x
+IyD	h	x
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	x
+IyD	x
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+IyD	h
+wIyD	h
+fIyD	h
+TIyD	h
+4IyD	h	h
+h(h `
+F'IxD
+)P(hP
+h(h `
+FxDAF
+IyD	h	h
+ (*F@F)F
+IyD	h	h
+ hQF*F
+IyD	h	h
+gHgIxDyD
+0FAF"F
+%5UyD
+FDHxD
+:M h}D
+l,` F
+p.I/J/KyD/LzD{D	h|D
+h&h	h
+IyD	h	h
+h@XpGzH
+h h@Y
+FGHxD
+&"L|D xN
+IxDyD
+IyD	h	h
+N~D2hB
+)F"F^
+yD	h	h
+hHiIxDyD
+?IyD	h
+FnF)F0F"F
+nF)F0F
+nF)F0F
+bIyD FO
+nF)F0F
+nF)F0F
+4IyD FO
+h(H	hxD
+DxD 2
+H	hxD
+	444444
+F$HxD
+1@XpG
+h@XpGZ9
+JyDzD	h
+(yD	h	h
+F0hyD
+`yD	h
+FHHxD
+@I0hyD
+IyD	h	h
+~L|D x
+}HxDe
+htHxD
+%prIyD
+xqNrL
+(~D|D@
+FnM}D.h0x4F38
+kH)hxD
+FeHxD
+dHeIxD
+@ x38
+G*HxD
+(L|D h 
+IyD	h	x
+yD	h	h
+fxD;a
+HxD)h
+IyD	h	h
+fxD;a
+HxD)h
+IyD	h	h
+KzD{D
+	IxDyD
+x F "
+e!F2F
+ FAF*F
+f"yDh
+F*FyD F
+IyD F
+x2FCF F
+|I%FyD
+2FCF F
+(FAF"F
+,DyD.
+IyD	h	h
+IyD F
+ @DCh0F
+IyD	h	h
+F(F!F
+HxDpG
+F8HxD
+IyD	h	h
+JyDzD
+IyD	h	h
+IyD	h	h
+,!*F F
+(F!F2F
+F0F:!"F
+(F1F"F
+0IyD	h	h
+IyD	h	h
+,I-JyD-KzD
+KyDzD{D
+fFtF"
+KyDzD{D
++IyD	h	h
+!jF3F
+!jF3F
+IyD	h	h
+fFtF"
+KyDzD{D
+LxDyD|D"F
+IxDyD
+IxDyD
+IxDyD
+IxDyD
+xDyD	h	hL
+XFQF"F
+AF%F F
+ F !BF
+IyD	h	h
+@F!F2F
+PQF@F	
+` FAF*F
+)x,FT
+ F1FJF
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IyD	h	h
+"IyD	h	h
+!"F+FO
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+!IyD	h	h
+!"F+FO
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+!IyD	h	h
+!JF3F
+!JF3F
+!JF3F
+IyD	h	h
+fFtF"
+KyDzD{D
+!IyD	h	h
+!"F+FO
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+yD	h	h
+F(FYF."
+(FYF2F
+IyD	h	h
+IyD	h	h
+F"F+F
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+FyD	h	h
+~IyD	h	h
+XF1F."
+XF1FBF
+-IyD	h	h
+0FYF"F
+IyD	h	h
+IyD	h	h
+&F)F2F
+kShVjO
+FqFxD5F
+IyD	h	h
+IyD	h	h
+L|D0x
+	!\@F
+F'H(K
+F0FAF
+@HF@!
+@ 	)\HF
+IyD	h	h
+lNA*~D
+PHF@!
+`0	!\HF
+IyD	h	h
+!*F#F
+IyD	h	h
+Pn,Fd
+IxDyD	h	h
+IyD	h	h
+HmFxD
+IyD	h	h
+FnIxD
+F	h	h
+xmN~D
+0xqh_
+VF0FAF
+ PTpG
+F*FHF
+!C\0+
+IyD	h	h
+!IyD	h	h
+F"F+F
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+IyD	h	h
+HxD)F
+5xD)F
+AF*F0F
+0F!F*F
+6J7KzD{D
+*I*JyDzD
+IyD	h	h
+7L7H|DxD
+F FQF
+F FIF
+@FQFJF
+IyD	xH@
+#Y@P@
+#IyD	xH@
+ IyD	xH@
+IxDyD
+	hQ@H@@
+IxDyD	h	h
+IFXF|D
+0F)F"F
+0FAF"F
+ FIFZF
+`0|D x
+$"0F&
+`0|D x
+0FAF"F
+0FAF"F
+0F!F*F
+;!*F@F
+HFAF2F
+F F:!2F
+(F!F2F
+yD	h	h
+IyD F
+IyD F
+IyD	h	h
+IyD	h	h
+``!hJ
+GnFAF0F#
+G0FAF)
+IyD	h	h
+FiHxD
+&hi,h
+IyD	h	h
+PN#F)Fa
+!*FPF
+(FQF"F
+F*F@F
+ IyD	h	h
+IyD	h	h
+L|D h0
+IxDyD
+L|D h0
+IxDyD
+L|D h
+IxDyD
+ 0q0`PF@
+"FyD@F
+N!F@F~D
+@F/!"F
+YFP"KF
+IyD	h	h
+LF FyD
+)H)IxD)JyD
+hzD	h
+h ` F
+F]!,F
+PFAF2F
+ `U0x
+	P#-2
+F(]?(O
+	#!@FJF
+ FAF2F
+XFAF2F
+ `U0x
+F)HxD
+IyD	h	h
+FxDyD
+0	h	h
+IyD	h	h
+ pGpG
+G"FCF9H
+IyD	h	h
+FJHxD
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+FxD!F
+?IyD	h	h
+IIyD	h	h
+F1F F
+F0FIF
+pb`(F
+(qjjFO
+IyD	h	h
+,x[,D
+0FAF*F
+IyD	h	h
+r]I]Q@1
+HF!F2F+F
+3IyD	h	h
+IyD	h	h
+KyDzD{D
+h@FIFSF
+F0F)h
+ FAFO
+F(F!h
+F F)FO
+F0F)h
+IbhyD
+J@hzD
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+RFHFUE8
+.M.N<i}D~D
+imF)F
+IyD	h	h
+F+HxD
+#yD	h	h
+F0F)h
+DPF*F
+l(F)D
+@FQF2F
+@FIFO
+@FQF2F
+PF*F,F
+F(F1h
+ FIFBF
+yD	h	hG
+1F*F@
+IyD	h	h
+yD	h	hG
+IyD	h	h
+1F*F@
+IyD	h	h
+GpGpGpG
+`pGpG
+F F1h
+IyD	h	h
+0F{!@
+`0F{!@
+)xjh_
+0F!F*F
+(FAFJF
+inF1F
+IyD	h	h
+IyD	h	h
+FziyD
+.	h	h
+FXF1F
+I `yD
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+HxDpG
+!"FSF
+!"FSF
+F F	h
+IyD	h	h
+(FQF2F
+@FQF #
+|IyD	x
+.IyD	h	h
+'H(IxD(JyD
+I `yD
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+xYF@F
+hPF)FBF
+GIyD	h	h
+3IyD0F
+`nF)F0F
+IyD	h	h
+F}H}I
+$xD!"yD
+HF2F	
+'IyD	h	h
+LF)nT
+F2HxD
+F*F3F
+IyD	h	h
+h@FJF
+IyD	h	h
+IlF F*FyD
+IyD F
+HxDpG
+0	h	h
+k@F!F
+IyD	h	h
+uZ}DA
+(FJF#F
+(F!FJF
+hJF(F
+(F!FJFCF
+!FJFSF
+yD	h	h
+1IHFyD
+iIFBF
+AF@E8
+2 FIF
+HxDpG
+``!hJ
+pG!9])
+/0/////00//0//00000000000000000000000000000000000000000000000///000000000000000000000000000/0/
+IyD	h	h
+xi\,]
+x,]i\
+IyD	h	h
+F9ixDO
+IyD	h	h
+HFYFBFSF
+x3xa\
+IyD	h	h
+IyD	h	h
+F(HxD
+F hAh F
+ hAh F
+	h	hG
+IyD	h	h
+UF*xHF
+F_HxD
+SFrF6I
+x(xyD
+IyD	h	h
+`g"yDa
+IBQE+
+$yD	h	h
+0FAF*F
+IyD	h	h
+H2x#xxD
+~D6heF6h
+F)F`F
+G"F@F1F+F
+F"FcF
+IyD	h	h
+ pGHx
+ pGHx
+IbhyD
+J@hzD
+HxDpG
+	IyD	h	h
+!hHJzD
+ByDzD
+[FuF.x"x
+!IyD	h	h
+hF!F*F
+IyD	h	h
+(F#!"F
+IyDmF
+``!hJ
+F|HyDxD
+\FeFSH)x3xxDA\
+IyD	h	h
+@FIFRF
+XFIF"F
+IyD	h	h
+"@F#FS
+HFAF2F
+`0FAFJF
+IyD	h	h
+0FIF"F
+IyD	h	h
+IyD	h	h
+@ FQF2F
+P(FAF2F
+IyD	h	h
+@ FIF2F
+` FIF2F
+IyD	h	h
+FHF1FZF
+x3xi\
+GIyD	h	h
+BF5FyD
+ F)FZF
+h0F*F
+DJzD	
+F'H(IF
+F(F"F
+IyD	h	h
+pa F]
+ FQF2F
+ FYF2F
+"IyD	h	h
+P(FIF2F
+IyD	h	h
+FHFAF
+IyD	h	h
+IyD	h	h
+JyDzD
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+FxDBFyD
+PFYF2F
+XF=!BF
+$IyD	h	h
+G0LL0LL0000A0000LLLLLLLLLL00LLL00LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL0LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL0
+IyDPF
+IyD	h	h
+h)F2F]
+HxDpG
+IyD	h	h
+5E`EE-
+3-h-h
+IyD	h	h
+HxDpG
+(FAFJF
+ (p h
+ FAF2F
+%IyD	h	h
+RFHFUE8
+FFHF!F2F
+ FIF2F
+IbhyD
+J@hzD
+HxDpG
+FrHZFxD
+IyD	h	h
+pz08	(
+z08	(
+z08	(
+	yDHF
+ha`1hsh
+zd&pC
+(`@FIF
+0hAi0F
+iYFBF#F
+IyD	h	h
+0hAi0F
+iYFJF#F
+IyD	h	h
+FAHBI
+FBJxDBK
+5a 0K
+d F)F
+G1lIE
+HxDpG
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+IyD	h	h
+HxDpG
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+IyD	h	h
+hXF"F
+IbhyD
+J@hzD
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+*pG\P
+HxDpG
+F/HxD
+IbhyD
+J@hzD
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+FIExD
+NF1x:)
+ FIFRF
+0x:(!
+}IyD	h	h
+ FIFRF
+"pE2p
+!S\0;
+FaL|D
+x1xe]a\
++IyD	h	h
+2FyD F
+hzD	h
+h ` F
+L|D$h$h
+HxDpG
+HxDpG
+$IyD@F
+xu]q\
+(FAF2F#F
+i0FIFO
+@F1F*F#F
+\~Du]q\
+xu]q\
+"yD	h	hG
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+	h	h`
+~Q(F@
+1F@F"F
+F FQF
+IyD	h	h
+	yDHF
+	yDHF
+$	yDHF
+0	yDHF
+<	yDHF
+H	yDHF
+T	yDHF
+`	yDHF
+l	yDHF
+x	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+	yDHF
+yyDHF
+yyDHF
+yyDHF
+yyDHF
+FJHKJxDzD
+@F!F*F+F
+IyD	h	h
+FQExD
+TF!x:)
+(FQFZF
+ x:(!
+IyD	h	h
+(FQFZF
+&yD	h	h
+HQFZFxD
+IyD	h	h
+F h!`
+!e`"hB
+	h1`!hQ
+IbhyD
+J@hzD
+HxDpG
+F/HxD
+!1pxD
+IyD	h	h
+FIZFCFyD
+F FQFeF
+FQFeFvF
+#1FBF
+IbhyD
+J@hzD
+HxDpG
+HxDpG
+IyD	h	h
+HxDpG
+	HF=!*F
+ FIF*F
+ F1FZF
+ 	0FIF
+ FAF2F
+ `1h`h
+*IyD	h	h
+FS\ +
+FFHF!F2F
+ FIF2F
+RFHFUE8
+	pi4h
+@(h)`
+ih@hJ
+HxDpG
+0	h	h
+k@F!F
+IyD	h	h
+ DBhB
+HF1F"F
+4	h+P
+gLAF(F|D
+MAxDu
+: (SF
+G{IyDP
+	.x\.
+	.x\.
+	.x\.
+@F!FZF
+` FYF*F
+yD	h	h
+!qUxD
+JxDzD
+F/H0I
+! ha`P
+K%FxD{D
+0h `P
+F(F!F
+F(F!F
+F(F!F
+F@F)F"F
+IyD	h	h
+IyD	h	h
+F*HxD
+	lFHF
+B0F)F
+B0F)F
+0F)FBF
+ FIFZF
+!JF0F
+ FIFZF
+.f(ek
+yD	h	hG
+1F*F@
+IyD	h	h
+yD	h	hG
+IyD	h	h
+1F*F@
+IyD	h	h
+xH*F,FxIB
+ToxDD
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IyD	h	h
+IyD	h	h
+)P(hP
+F*IxD
+)P(hP
+&IyD	h	h
+!BF+F
+!BF+F
+!BF+F
+IyD	h	h
+fFtF"
+KyDzD{D
+%IyD	h	h
+BF+FO
+!BF+F
+!BF+F
+!BF+F
+IyD	h	h
+fFtF"
+KyDzD{D
+#IyD	h	h
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+"IyD	h	h
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+'IyD	h	h
+!"F+FI
+!"F+F
+!"F+F
+!"F+F
+IyD	h	h
+fFtF"
+KyDzD{D
+(hAj(F
+0hAj0F
+(hAj(F
+F!FPF
+G!FPF
+&IyD	h	h
+h F)F
+$IyD	h	h
+IF"F[F
+yD	h	h
+<Ig"J
+)FxDL
+i1FBF#F
+HF!FZF+F
+F0F!F
+`QFHFZF3F
+5F(F!F
+ByD	h	h
+IyD	h	h
+F!x(x
+F'HxD
+jF(F!F
+Frh0F
+F=HxD
+IyD	h	h
+F=HxD
+IyD	h	h
+0FQF*F#F
+F h%(
+0FQF*F#F
+F h%(
+IyD	h	h
+HxDpG
+F/HxD
+IbhyD
+J@hzD
+h	hH0
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+IbhyD
+J@hzD
+h	hH0
+HxDpG
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+FpG=t
+HxDpG
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+0FRFCF
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+(hBF&q
+i(F1F
+IyD	h	h
+I# yD
+F<H,FxD
+HxDpG
+i0F)F
+0(` F]
+F$IxD
+0	h	h	
+k F)F
+HxDpG
+iHF1F
+00`(F
+iIyD	h	h
+ FAF*F
+F)h(FQ
+F1h0FQ
+0FAF*F
+yD	h	h
+vBaE@
+/IyD	h	h
+F$H%FxD
+ `` `
+`(FIFBF3F
+IyD	h	h
+F&HxD
+IyD	h	h
+F`h)F
+F$H%FxD
+ `` `
+`(FIFBF3F
+IyD	h	h
+ByD	h	h
+IyD	h	h
+F h!`
+!e`"hB
+	h1`!hQ
+4yD	h	h
+CFRFAFR
+AFRFCF
+xQ@aC
+1FZFKF
+	IyD	h	h
+F/HxD
+IyD	h	h
+@(h)`
+ih@hJ
+yD	h	h
+ F)F2F
+ F)F2F
+ FIF2F
+0F)F"F
+PF/!ZF
+(FQF"F
+hi`/!
+IyD	h	h
+IyD	h	h
+IEsyD*
+XF)F"F
+XF)F"F
+Gxi2F
+?IyD	h	h
+IyD	h	h
+F'HxD
+IyD	h	h
+#IyD	h	h
+eIyDPF
+5IyDPF
+!IyD	h	h
+FFHxD
+G0FnF1F
+IyD	h	h
+IyD	h	h
+#IyD	h	h
+i F1F
+00`(F]
+$6	hVEB
+1h(F@
+EAFHFQ
+E!F@FQ
+$5	hUEB
+)h F@
+IyD	h	h
+IyD	h	h
+FAFxD
+IyD	h	h
+IbhyD
+J@hzD
+HxDpG
+F0F!F
+@ @e(
+P|HxD
+FHF1FBF
+(I(`yD
+&H&IxD&JyD
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+h0F)F
+IyD	h	h
+@FYF2F
+IyD	h	h
+	pi5h
+HF!F3F
+IyD	h	h
+4	h	h
+[F2FYFR
+YF2F[F
+xQ@aC
+HFQFdF
+(i1FdF
+	IyD	h	h
+F h!`
+!e`"hB
+	h1`!hQ
+(a!a:
+h(F!F
+G i(a+
+h F)F
+G(i a-a
+hiF(F
+&.a i
+hhF!F
+IyD	h	h
+ pU F
+0FQF*F
+ pU F
+)IyD	h	h
+BF+Fi
+!BF+F
+!BF+F
+!BF+F
+IyD	h	h
+fFtF"
+KyDzD{D
+'IyD	h	h
+!BF3F
+!BF3F
+!BF3F
+IyD	h	h
+fFtF"
+KyDzD{D
+IyD	h	h
+F.HxD
+H	IxDyD
+I hyD
+M}D(h
+IyD	h	h.
+((!RF
+"IyD	h	h
+(5UEM
+\F F1F
+J[FyDzD
+XF"Fk
+H	IxDyD
+I hyD
+	d!HF
+uBF+F0F
+BF+F F
+ FAF*F
+yD	h	h
+'JzDl
+IyD	h	h
+FDHxD
+FCHxD
+P~D0x
+pq`,M}D(x
+pi`'I@F'JyDzD
+%I@F%JyDzD
+#JhFAFzD
+`hFzD
++IyD	h	h
+!jF3F
+!jF3F
+IyD	h	h
+fFtF"
+KyDzD{D
+yD	h	h
+{!HFBF
+}!@F*F
+(FAF"F
+ (UzD
+@JzD 
+5xHF	
+LE#F2Fc
+IF@F	
+"! F2F
++IyD	h	h
+F0F!F*F
+IF@F	
+"! F2F
++IyD	h	h
+F0F!F*F
+LxDyD|D"F
+IxDyD
+IxDyD
+IxDyD
+I}DyD(F
+I(F"FyD
+IxDyD
+I(F"FyD
+0FAF"F
+@F(!RF
+@F(!RF
+@F(!RF
+8	@F(!JF
+SITLyD|D
+QIQMyD}D
+#IyD	h	h
+IyD	h	h
+0IyD	h	h
+IyD	h	h
+fFtF"
+KyDzD{D
+LxDyD|D"F
+IxDyD
+IxDyD
+IxDyD
+IxDyD
+I(F"FyD
+M}D(x
+(yD	h	hG
+I FyD
+N~D0F
+HyDxD
+HxD	!
+dHxD	!
+HxD	!
+HyDxD
+}HxD	!
+xDyDR	
+'HxD	!
+xDyDR	
+HxD	!
+xDyDR	
+CHxD	!
+xDyDR	
+HxD	!
+xDyDR	
+`HxD	!
+)I*HyD
+HxD	!
+HyDxD
+|HxD	!
+4I5HyDxD
+HxD	!
+HxD	!
+HxD	!
+HyDxD
+bHxD	!
+IyD	h	h
+I|DyD#F	h	h
+IyD	h	h
+IyD	h	h
+IxDyD
+I FyD
+L|D F
+K\FyD
+"{D	h
+HxD	!
+0(`UHxD	!
+"{D	h
+"{D	x
+"{D	x
+"{D	x
+"{D	h
+IyD	h	h
+` FIF2F
+`0FAF
+@F!F2F
+@F1F"F
+00a0i
+PF1FJF
+00a0i
+F2F(F
+)FBF F
+)FBF F
+IyD	h	h
+0(a(i
+PF)FBF
+0(a(i
++hhh1D
+PF)FBFTF
+0(a(i
+0(a(i
+HF)FZF
+0(a(i
++hhh1D
+1h0FAE
+ )FBFE
+F1F(F
+ Fdj)F2F
+ Fdj)F2F
+F)h(F
+hJFAF
+&JFAF
+h(F1Fn
+h@F1Fp
+hHFQF
+h@F1F}
+h@F1F
+hHFQF
+F1F(F
+hh`H`
+h1FBF
+	IyD	h	h
+	IyD	h	h
+	IyD	h	h
+F0F)FBF
+	IyD	h	h
+jh0FQ
+jh0FQ
+jh0FQ
+jh0FQ
+jh0FQ
+jh0FQ
+jh0FQ
+hih0D
+bh F)FS
+p%h,F
+F1F(F
+!0F+F
+IyD	h	h
+IF*F@F
+Ax0)D
+H	d!:
+BEHxD/
+JzDR\
+JzDR\
+N	(~D
+IyD	\
+\E]@\&q
+`0F)F"F]
+0F)F"FS
+0F)F"FS
+IyD	h	h
+	IyD	h	h
+	IyD	h	h
+yD	h	h
+IyD	h	h
+	` F]
+H!jxD
+h j	h
+#yD	h	hH
+(FQF"F
+IyD	h	h
+F9HxD
+F.HxD
+IyD	h
+`0F	h
+IyD	h	h
+ hAi F
+!tHxD
+G*h	 
+ qi"h
+G)H+FZ
+IyD	h	h
+F j1h
+?33s?33s?H
+HF*F3F
+AIyD	h	h
+J1FxDO
+yD	h	h
+F(F!F3FQ
+F(F!F2F
+F(F!F2F
+<IyD	h	h
+@FYF"F
+0FYF"F
+FPFKF
+&PF"F
+0%PF0
+FPF1F"F
+PF1F"FO
+0zD F
++IyD	h	h
+I "cFyD	h	h
+IyD	h	h
+(FYF"F
+&.UyD
+(FYF"F
+&.UyD
+FPF[F
+~QFF(
+%PF2F
+0$PF0
+FPF)F2F
+PF)F2FO
+	*PF9
+,IyD	h	h
+#IyD	h	h
+2k@FJ
+F@FIFSFP
+(FYF"F
+&.UyD	
+)IyD	h	h
+F h!`
+!e`"hB
+	h1`!hQ
+H	IxDyD
+"xDyD
+IyD	x
+L|D!h
+	JzDR
+(yD	h	h%
+pH""pMxD&p}D)FC
+(mHxD
+FlHxD
+fxD!h
+!!`!hVH
+!!`!hOH
+!!`!hGH
+!!`!h@H
+#xDyD`
+F"x#xD
+H!xxD
+H!xxD
+HyDxD	h
+H!xxD
+H!xxD
+H!xxD
+hrH)hxD
+oL|DP
+hhH)hxD"
+MxD}D
+I FyD}
+IxDyD
+IxDyD
+rL|Dh
+("x#xD
+("x#xD
+"xDd#
+M~D}D
+pHxDI
+!@"xDJ
+[HxDW
+NIyDQ
+&IyD	h	h
+IyD	x
+IxDyD	h	h
+1 ! #
+IyD	h	h
+0p`0x
+yD	h	h
+KyDzD
+0FYFJF
+(FYF2F
+=333@
+L|D&h6x
+"J`xD
+"J`xD
+yD	h	h
+0h(5(
+FjHxD
+	xDyD
+FTHTI
+  b(F
+`0F!F
+IyD	h	h
+{H|IxDyD
+tJxDyD
+IyD	h	h
+*|D}D&h
+L-h6x|D
+L|D&h
+M}D.x
+zDwL}D
+D0bhh``[
+*|D%h
+?M}D)x1
+hCw!h*
+0F4IyD	h
+FJFSF1F@F
+HyDxD
+JFSF1F@F
+)awxD
+!YwxD
++F h'
+5IXwyD	h	h)
+#F0HxD
+IyD	h	h1
+"!FbwxD
+0F)FJF
+rF.FV
+rF.FV
+=0F)F
+-IyD	h	h
+@F!FJF
+sF&FV
+^EBF3
+^EBF3
+AJBKyDBMzD{D	h}D
+F`hAF2F
+		NF0x
+HIyD	h	h
+$dHF)F
+$fHF)F
+F%HxD
+hyD	h
+IyD	h	h
+F&HxD
+hyD	h
+IyD	h	h
+pG,K{D
+F'M|D
+yD	h	h
+F  }D
+ F1F*F
+XFQF"F
+PFYF#F
+	PFZF
+ FYF*F
+ FYF*F
+ F1F*F
+XFQF"F
+PFYF#F
+	PFZF
+ FYF*F
+	PFZF
+HxDpG
+FDHxD
+IyD	h	h
+(F%`&
+I"F hyD&
+ h)Fe`&
+)F*F#
+!+FzD
+ixDzD
+L|D&h
+F!F2F@F
+@F!F2F
+L|D&hu
+L|D&h
+F;HxD
+hyD	h
+IyD	h	h
+yD	h	h
+F`gyD
+l F1F
+IxDyD
+D(DPD
+&F#Fa
+&F#Fa
+Fia(F
+2IyD	h	h
+F<HxD
+9IyD	h	h
+hyD	h
+(F%`$
+\I"F hyD$
+ h)Fe`$
+(yD	h	hM
+IyD	h	h
+IyD	h	h
+IyD	h	h
+FnHxD
+!!uxD
+j?HxD
+IyD	h	h
+@!@"{D
+PF1F"F
+IFCF2F
+$IyD	h	h
+Ghh)FH
+x@F1F*F
+FCHDIO
+2xDr`yD
+@J@IzD
+x0p8 
+FCHxD
+'J(KzD{D
+IyD	h	h
+AF*F#F
+AF*F#F
+HFAF*F$
+AF*F#F
+kIyD	h	x
+hJjAF
+2IyD	h	x
+/IyD	h	x
+.IyD	h	h)
+hJjAF
+IyD	h	h
+ pGpGpGpGpG
+upGAupG
+ I!JyD!KzD!L	h{D
+JyD	h
+:xDyD
+:xDyD
+hIyD	h	x
+)gIyD
+yDCKzDCL	h{D|D
+FJ&JB
+yDxDzD
+Q d!D
+F)HxD
+)h'HxD
+G!jAE
+h`h	h
+I@hyD	h
+h`h	h
+h`h	h
+! D!p
+hhh	h
+GMHxD
+hhh	h
+?HxD"F
+<HxD"F
+!QFBFKF
+!QFBF3F
+G$HxD
+hhh	h
+F!HxD
+& FAF@
+JF`a0F
+Ghh)F 
+ h%FH
+IyD	h	h
+IyD	h	h
+M}D,xD
+IxDyD
+IxDyD
+2B`AppG
+%L%H|DxD
+IzDyD
+]M}D(x
+"ZI|DyD h
+0 `UHxD
+pB`NHO
+MIxDyD
+F2IxD
+FyD	h	hG
+HxD!F*F3F
+HxD!F
+IyD	h	h
+9I	*)+
+IyD	h
+`)F"F
+hAapG
+$IyD	xy
+$IyD	xy
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+HyDxD
+aLbN|D~D
+1F*FD
+l`FHxD
+h7HxD
+IyD	h	h
+x$IyD	h	h
+"HxD)FJF
+ HxD)F
+IyD	h	h
+i)FBF
+F|D x*IyD	h	h
+HxD)F
+IyD	h	h
+IyD	x
+H1xxD
+HxD"F
+FIFBF#F
+`A`Ba
+FxD!F
+FAHxD!F
+IyD	h	h
+hHF1F
+hHF1F
+hHF1F
+hHF1F
+G h%`
+	IyD	h	h
+F h!`
+IyD	h
+%[H\LyDxD|D
+XH"FXIxDyD
+VH"FVIxDyD
+UH"FUIxDyD
+SH"FSIxDyD
+RH"FRIxDyD
+ |D `O
+LHMIMJxDyDzD
+p|D `O
+EHEIFJxDyDzD
+;H1FBFu`xD
+t`(F1FBF]
+JxDzD
+L|D x 
+h"h* 
+G@HxDK
+G2IyD
+G/HxD
+h.HxD
+G,HxD
+G*HxD
+HyDxD
+	L|D x`
+HyDxD
+IxDyD
+IIIJyDzD
+BHCNxD~D
+F5HxD
+4H!hxD
+,H-JxDzD
+)IyD	h	h
+IyD	h	h
+GIGJyDzD
+?H@NxD~D
+F.HxD
+-H!hxD
+&H&JxDzD
+"IyD	h	h
+IyD	h	h
+L|D!x
+d!d(8
+3M3H}DxD
+fMfH}DxD
+_IxD"
+G$HlF$IxD
+L|D%F FU
+ %`(`
+L|D%F FU
+JxDyD+`zD%`
+F.i,F
+UIyD	h	h
+(IL}D|DN
+  pB 
+yD	h	hA
+JxDyDzD
+zsF@i
+F%i&F
+Fh+F!i
+"{IxDyD
+yD	h	h
+iMfh}D
+ h%FP
+6Mfh}D
+ h%FP
+Mfh}D
+ h%FP
+F+F!i
+IxDyD
+Mfh}D
+ h%FP
+ZMfh}D
+ h%FP
+IyD	h	h
+ FYF2F
+UPFIF
+IyD	h	h
+FHF&h
+ FIF*F
+IyD	h	h
+FXF%h
+ FYF2F
+IyD	h	h
+FHF&h
+ FIF*F
+IyD	h	h
+FHF&h
+ FIF*F
+IyD	h	h
+IbhyD	h
+J@hzD
+IbhyD	h
+J@hzD
+IbhyD	h
+J@hzD
+IbhyD
+J@hzD
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+IbhyD
+J@hzD
+HxDpG
+ppGy+	
+ppGn+	
+ppGc+	
+ppGX+	
+xpG5+	
+xpG*+	
+HxDpG
+F}D(x
+~DyD	h	h
+HxD!F
+ HF!F
+(FYF2F
+9IyD	h
+F&HxD
+xBhMh_
+"L|D!x
+M}D(xh
+IxDyD
+'M}Dx
+&N~D0xX
+h(h	h
+ 0p!HxD
+h(h	h
+L|D h
+`yDzD
+Hn`xD
+pyD	x
+LxD|D
+h h+h
+h h	h
+!!`xD
+LxD|D
+h h+h
+_ hyD+h(
+IxDyD
+h	IyD
+NxD~D
+h0h#h
+$mFxD
+42h F)F
+5L|D!x
+3IyD	x
+/H/MxD}D
+G!IyD
+#IyD	h
+xpG~D	
+F(FAF2F
+IyD	h	h
+H	I	LxDyD|D"F
+IxDyD
+L|D x
+IxDyD
+`%a F
+~V|D&a F
+IxDyD
+yD	h	h
+yD	h	h
+@KFzD
+sXF!F
+yD	h	h
+*"L|D h3
+IyD	h	h
+"cFyD	h	h
+IyD	h	h
+	IyD	h	h
+KzD{D
+IyD	h	h
+%hHF!F
+IyD	h	h
+`HCP@*F
+F(F1F
+F }%h
+]E)F	
+(FYF^F
+F h!`
+aACQ@
+(h `,`A
+IyD	h	h
+F h!`
+!e`"hB
+	h1`!hQ
+FEHxD
+aACQ@
+Q1HCO
+PF1FdF
+JxDyDzD
+F!KxD
+D_ d F@
+IyD	h	h
+FTHxD
+ pp0F
+iIFZF
+IyD	h	h
+IyD	h	h
+iIFBF
+(h.F@
+ `a!F
+@FQF"F+F
+ h&F@
+ ha)F
+PF1FJF
+0h5F@
+ `a!F
+IyD	h	h
+JL0zD
+IyD	h	h
+hHF1F
+IyD	h	h
+F>HxD
+7IyD	h	h
+FCIxDyD	h	h
+=IyD	h	h
+JzD)F
+"	HyDxD
+IyD	h	h
+FCHxD
+<IyD	h	h
+FHIxDyD	h	h
+BIyD	h	h
+JzD)F
+"	HyDxD
+IyD	h	h
+h0h%h
+HyDxD
+IyD	h	h
+F@HxD
+9IyD	h	h
+FEIxDyD	h	h
+?IyD	h	h
+JzD)F
+"	HyDxD
+`pG@hpG
+PMFxD
+9N~D0x
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+M|DyD}D F*F
+	I F*FyD
+I F*FyD
+PMFxD
+/L|D x
+F~D0x
+(+HxD
+F6HxD
+!HxD1F
+)hh`A
+F6HxD
+!HxD1F
+)hh`A
+L	I	M|DyD}D F*F
+I F*FyD
+IyD	h	h
+`IhQ`
+LyD|D
+"	HyDxD
+F1F*F F
+@F*F]
+@*F@F
+@F*FAh
+@F*FAh
+^\2CZT
+IyD	h	h
+!``!`
+F HxD
+	IyD	h	h
+hIE%`J
+YF@FJF
+xY@Qp
+qAyY@Qq
+rAzSzY@Qr
+sA{S{Y@Qs
+s@FYF
+IyD	h	h
+L|D x
+!|D F
+L|D x
+!|D F
+H@&xD
+VmF@ 
+IyD	h	h
+IyD	h	h
+hZ@H@
+hZ@H@
+fhHF%`
+5F hi
+FUHxD
+HIFxD
+ pGAh
+lPFYF
+lPFYF
+IyD	h	h
+h0F)F"F
+h0F)F"F
+yD	h	h
+yD	h	h
+H{DxD
+IyD	h	h
+H{DxD
+F#H{DxD
+(FIFBF
+IyD	h	h
+#nF0F
+I0FyD
+IyD	h	h
+#nF0F)F
+I0FyD
+IyD	h	h
+F)FxD
+#(F!F
+IyD	h	h
+eyD	h	h
+#(F!F
+IyD	h	h
+tq@ZpGB
+Q@ZpG
+<Seq@
+ Q F]
+F[HxD
+0 ` F
+"KFxD
+CFzD~
+=0F	-
+ `q yH
+F4HxD
+IyD	h	h
+	IyD	h	h
+IyD	h	h
+rPF)F
+*PF1F	
+` FAF
+(F1F	
+IyD	h	h
+F"F3F@F!
+I FyD~
+(CFJF0F
+0FJFCFIE
+%1aJF1sAF
+IyD	h	h
+hJi!F
+  q`y
+=0F	-
+QF"F0c}
+'pc0v	 
+IyD	h	h
+=0F	-
+,yD	h	h
+IyD	h	h
+F{HxD
+FYHnF
+pAF*F
+IyD	h	h
+0F)FBF
+	IyD	h	h
+HzixD
+`	h(`
+ LF0`
+LF0``
+( 0w@FIF
+``@FIF "
+ 0w@FIF
+h0w@FIF
+e`@FIF "
+qh@F*F
+ ``@FIF "
+@0`LF
+F8H{DxD
+1IyD	h	h
+FNH{DxD
+IyD	h	h
+H{DxD
+IyD	h	h
+tS.hXF1h|
+*L|D F
+EFLF&hXF1h|
+F'HxD
+IyD	h	h
+IyD	h	h
+F8H{DxD
+F+H{DxD
+F'H{DxD
+F,HxD
+(FIFBF
+IyD	h	h
+IyD	h	h
+0F)FBF
+F'HxD
+IXFyD
+IyD	h	h
+HyDxD
+IyD	h	h
+H!FxD
+!|D F{
+H!FxD
+IyD	h	h
+iq FO
+F!FRh
+IyD	h	h
+F%H{DxD
+F?H{DxD
+(D!yy
+IyD	h	h
+-IyD	h	h
+IyD	h	h
+(FYFRF
+IyD	h	h
+I8iyD	h	hG
+QFBF#F
+0j C0b
+IyD	h	h
+IyD	h	h
+F9HxD
+	IyD	h	h
+hHFRh
+0FAFz
+FAH{DxD
+FyD	h	h
+ (vyD
+djah`
+2RF#F
+IyD	h	h
+&F Fb
+IyD	h	h
+"FKFP
+F& +F
+kai`.
+yD	h	h
+!"F)vAFha
++ai`(
+H$!*F
+!xD)v
+")F*v
+0F"F+F
+I@FyD
+EI(F,{yD
+!xD)hO
+!OH "1v
+F#H)F&"
+(# F"
+F h)F
+")vxD
+IyD	h	h
+AFBF&
+1F(F*F
+(FZF#FEF
+ F!FJF
+	IyD	h	h
+ IyD	h	h
+!  !r
+)` $&
+	IyD	h	h
+FyD	h	h	
+IyD	h	h
+OIyD	h	h
+0C``"
+0C a#
+%DE`#
+3DCa%
+@F!F*F
+(F1F "w
+IyD	h	h
+0FYF3F
+H	(F#FQFJF
+XF1FRF[F
+@F*F1F#F
+2FPFYFSFVF
+BF)FKF
+XF1F*F[F
+KF1F*F
+PFYF2FSF
+ FKF1F
+XFAF2F[F
+(F"FKF
+IyD	h	h
+*mF.F)FF
+*F0F@
+IyD	h	h
+FyD	h	h
+@FIFRF
+HFQFJF
+PFIFRF
+IyD	h	h
+h*F[F
+YF F#F
+x	SFXF!FJF
+@F"FCF
+ZFSF!F
+AF"FXF[F
+HFSF!F
+@FYF"FCF
+!FJFSF
+XFAF"F[F
+SF!FBF
+XF)F"F[F
+HFSF"F
+IyD	h	h
+pFaFeF
+$XF!F
+SIyD	h	h
+IyD	h	h
+FxD)F
+IyD	h	h
+	!FHF
+`HF!FF
+IyD	h	h
+1Ca`"
+1C!a#
+Cfj!b
+P@~D6h6h
+/IyD	h	h
+))hIEH
+IyD	h	h
+IyD	h	h
+YF+F`
+XF2F[FAF
+HFYF"FKF
+ FAFSF
+XFIF"F[F
+ FBFSF
+HFYF"FKF
+XFIF"F[F
+ FAFSF
+HFYF"FKF
+ FBFSF
+XFIF"F[F
+IyD	h	h
+	)FHF
+`HF)FF
+IyD	h	h
+HFQF3FJ
+@F!F*FKF
+0FQFBF3F
+@FYF"FKF
+PF1FBFSF
+@F)FZFKF
+0FQFBF3F
+@F!F*FKF
+PF1FBFSF
+@FYF"FKF
+0FQFBF3F
+@F)FZFKF
+PF1FBFSF
+IyD	h	h
+(F!Fs
+ F)F*F
+XFYFf
+IF2F@
+ F1F2F
+!F*F@
+%` $&
+*HFIF@
+IyD	h	h
+XF)FZF
+XF1FZF
+(F1F*F
+IyD	h	h
+IyD	h	h
+		h	h
+IyD	h	h
+L|D F
+JxDzD
+zqHCs
+0`XCF
+:J3FS
+%f@ t
+80``k
+ FAF2FCF
+3PSh+C
+IyD	h	h
+0F!Fr
+IyD	h	h
+$yD	h	h
+#HF!F
+IyD	h	h
+IyD	h	h
+@ vFq
+BFpcq
+1IyDQ
+RF(F1F
+IyD	h	h
+^F0Fr
+IyD	h	h
+FxD;i|i
+HFYFBFSF
+|i0h=i
+XF2Fq
+FHFYF"FSF
+&IyD	h	h
+.F+FS
+IyD	h	h
+	IyD	h	h
+FMHxD
+!5`h	
+IyD	h	h
+3hIE@
+F6HxD
+F0F"i
+%`0`x
+BD3FS
+BD3FS
+IyD	h	h
+.IyD	h	h
+FAD`F
+`F!F*F
+`F!F*F
+ h.FJ
+FBFKF
+!F*FCh\
+FBFKF
+!F*FCh\
+PFJFCF
+H1H2!;Q
+DDH1BFa
+LDKFf
+!>itF
+E8iDFvF
+F FAFn
+)PDha
+IyD	h	h
+0FQFn
+Z. @cF
+a@*@qD
+a2@aD
+cD%DO
+l(D\@
+l@fD!DO
+t@aD"DO
+L@bD#DO
+T@cD%DO
+\@eD&DO
+l@fD!DO
+t@aD"DO
+L@bD#DO
+T@cD%DO
+\@eD&DO
+l@fD!DO
+t@aD"DO
+L@bD#D
+e@cD.DO
+]@fD)D
+X@(DL
+K@`D3DK
+n@cD2DO
+^@bD1DO
+t@#DJ
+AF2Fm
+(FRF!F
+F.HxD
+%M}D F)F
+IyD	h	h
+h F1F*F
+h F1F*F
+FP!xD
+IyD	h	h
+IjFyD	h	h
+JxDyDzDm
+L|D h
+	M}D(h
+F1HxD
+*IyD0F
+IyD	h	h
+FyD	h	h
+HFYFCF
+IyD	h	h
+1FBF+F
+M}D,h
+JyDxDzD
+{IyD	h	h
+%0MyZ
+zX@H`
+#0X@V
+)@X@cFh@`@
+ pG>$
+%Ph@O
+%Ph@%
+HxDQ@a@
+&`p@&
+IyDX@Q
+K{DP@O
+" P@2
+" P@"
+$@D@O
+#0Z@+
+#0Z@3
+" NFY
+(~D6h6h	
+F!# F
+x`pPx
+y`qPy
+z`rPz
+{`sP{
+IyD	h	h
+(F!FBF
+!FBF	
+IyD	h	h
+0	(F!FJF
+F(FJF
+(FAFJF
+JyDzDl
+ yDzDl
+I FyDl
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+IzDyD
+~J~IzDyD
+|J|IzDyD
+zJzIzDyD
+xJxIzDyD
+vJvIzDyD
+tJtIzDyD
+rJrIzDyD
+pJpIzDyD
+nJnIzDyD
+lJlIzDyD
+jJjIzDyD
+hJhIzDyD
+fJfIzDyD
+dJdIzDyD
+bJbIzDyD
+`J`IzDyD
+^J^IzDyD
+\J\IzDyD
+ZJZIzDyD
+XJXIzDyD
+VJVIzDyD
+TJTIzDyD
+RJRIzDyD
+PJPIzDyD
+F3JyD
+IyD	h	h
+F	h	hG
+DHxDl
+3HxDl
+F2HxDl
+1I"hyD
+UF@F1F*FO
+0F!F*Fk
+ FAF*Fk
+IyD	h	h
+( "bIF
+NaF~D
+(0#bIF
+`#x4F
+<HxDk
+@HxDk
+9HxDk
+$L|D)
+#L|D&
+)L|D#
+.HxDk
+/HxDk
+ hBFIFP
+IyD	h	h
+.yD	h	h:
+``F1FD
+*!b!g
+IyD	h	h
+F,0,!
+IyD	h	h
+F!FxD
+HIyD	h	h
+0hAFBj0F
+6L|D h
+G0h&`
+%0h5v
+!1vAFBj0F
+hJFKiAF
+ p%&F
+}MM}D(hMI
+(yD	h	h
+q{D FO
+FyD	h
+IyD	h	h
+P`<0`!
+P`<0`!
+P`<0`!
+`<0`!
+P`<0`!
+P <0`!K
+P@<0`!J
+Fh	.7
+J<0`!
+J<0`!
+J<0`!
+J<0`!
+~R	#a
+J<0`!
+<0`!C
+IyD	h	h
+P`<0`!
+P`<0`!
+IyD	h	h
+IyD	h	h
+L|D h 
+CN~D0hx
+FxD}D)F
+#FIF*F
+F"HxD
+IyD	h	h
+h c F
+G8i!h
+IyD	h	h
+h c F
+G8i!h
+IyD	h	h
+P yD`
+h c F
+G8i!h
+IyD	h	h
+)F0Fv
+PFIF*Ff
+YFBFs
+IyD	h	h
+ ` FB
+h c F
+G8i!h
+IyD	h	h
+IyD	h	h
+hBFKi)F
+0F)FBF]
+F,0,!
+IyD	h	h
+XF#FD
+XF"FCFD
+ hAFBj F
+ hAk F
+yD	h	h
+(F	!f
+0F)F"Ff
+FPF	!f
+XFAF2Ff
+HF2Ff
+TIyD	h	h
+yD	h	h
+q[FYE8
+)FRFKFI
+ FIFZFe
+0F"Fe
+HF"Fe
+0FIF"Fe
+FRH,!
+IyD	h	h
+`IyD	h	h
+#0F)F
+#0F)F
+#0F)F
+"SNSK
+J*`P%
+f*`D%F
+` $*`
+0 ` F
+0 ` F
+IyD	h	h
+{K0FO
+F)FXF"Fd
+IyD	h	h
+yD	h	h
+xK0FO
+F!F(FBFd
+IyD	h	h
+@FYF*Fc
+IyD	h	h
+F*F!F0F
+ffffff
+G{ &0
+(FQF"Fc
+ FYF*Fc
+IyD	h	h
+( *bIF
+HxD `
+2x0D5
+( *bKF
+yD	h	h
+%HxD!
+yD	h	h
+(F1FJFCF
+HxD `
+yD	h	h
+(F1FJFCF
+HxD `X
+(F1FJFCF
+h~D6h6h
+?HxD `W
+yD	h	h
+(F1FJFCF
+HxD `
+HxD `
+HxD `
+(FBF	
+HxD `l
+( *bIF
+(0+bIFJF
+(0+bIFJF
+(0+bIFJF
+AF&FPF`
+ibj)F
+ 	xI)@
+ibj)F
++ I)@
+ibj)F
++0F)t
+ibj)F
++P8)H
+ibj)F
+ibj)F
+( "bCF
+( "bCF
+@FI*?
+(PXF%bYF
+(P%bYF
+1x FBF
+ FAFJF
+0HxDa
+*HxDa
+$HxDa
+"HxDa
+!*FCF
+6zDFb
+&yD{D
+e(F,`
+,yD{D
+a(aID
+ibj)F
+	x5FT
+ijj1F
+irj)F
+ijj1F
+irj)F
+ijj1F
+Pa?.}D
+ QC*h
+ibj)F
+ibj)F
+lM}Dt
+kM}Dq
+kM}Dn
+jM}Dk
+jM}Dh
+.F hD
+/H0JyDxD
+yD	h	h
+Bp`D*h
+!kCM%	
+<@D#h
+5Jp!h
+\@D%h
+6M}D|
+/M}Dy
+7M}Dv
+.M}Dh
+-M}De
+	M}D*
+ibj)F
+ibj)F
+F*FSF
+aHxD`
+	}D0F)F
+F@F1F
+F\F)F
+PF!FZF
+fHxD_
+]HxD_
+VHxD_
+AF"F@E
+ibj)F
+ibj)F
+ibj)F
+ibj)F
+ibj)F
+.x(D	
+=******99*******
+*******
+@F2F]
+@FZF]
+iHxD^
+hIyD"
+PF!F*F
+YHxD^
+yD	h	h
+0FJF]
+ ZCXCYC
+]D\D^FcFrFb
+yD	h	h
+)x(Dd
+.x(D/
+\HxD^
+[IyDs
+ZHxD^
+YIyDl
+YHxD^
+XIyDe
+WHxD^
+VIyD^
+THxD^
+RHxD^
+PHxD^
+NHxD^
+LHxD^
+EHxD^
+AHxD^
+?HxD^
+=HxD^
+;HxD^
+9HxD^
+7HxD^
+4HxD^
+0HxD^
++HxD^
+iJCXC
+QF(F\
+MHxD]
+FKHxD]
+JI"hyD
+ HxD]
+F"F3F(F
+F"FSFHF
+DFeFvF
+EFdFvF
+DFeFvF
+ibj)F
+.x(D 
+ibj)F
+%HxD\
+F#HxD\
+"I"hyD
+qHxDA\
+bDBDZD
+fFaDL
+!!@TFA
+ADaD[B
+ADaD[B
+ADaD[B
+ibj)F
+.x(D 
+ibj)F
+ibj1F
+	xM)$
+ibj1F
++ M)`
+@h` F
+@ ` F
+@`` F
+( *b F
++A!*@
+( *b#F
+( *b F
+FPFAFY
+HFAFY
+ F1FY
+ F1F0
+3(FQF
+tHtN	
+ibj1F
+ 	xI)%
+ibj1F
++ I)@
+ibj1F
++0F)@
+ibj1F
++`8)n
+ibj1F
+ibj1F
+gHxDZ
+FeHxD
+XHxDZ
+ibj1F
+ibj1F
+ibj1F
++ *hO
+DSxCp
+iQFrj
+'HxDY
+`(FAF]
+2bDAD
+IyD	h	h
+irj)F
+irj)F
+ibjAF
+IyD	]
+ibj1F
+ijj1F
+ijj1F
+THxDY
+SIyDK
+[HxDY
+ZIyDD
+iAFrj
+i1Fjj
+ijjIF
+ 	HFP
+iHxDX
+gHxDX
+THxDX
+"/K{D
+pBppG
+irj)F
+irj)F
+2F+F FIF
+2F+F FIF
+3F FIF
+>LzD|DR
+#HxDW
+HEAF?
+ibj1F
+5x0D	
+ibj1F
+ibj)F
+x!p(i(
+1x0DY
+ x#()
+!p(i8
+ijj!F
+~P``]
+?HxDW
+MyD}DD
+zQ5K6L
+~U|D@
+h2M}Dx
+ QFHE
+`AF*F
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+JyDzD
+!BF3F
+I JyD
+IyD	h	h
+JMKH}DxD)h
+p#=J)hzD
+B5IyD
+/I0HyD
+(F1FU
+IyD	h	h
+F~DzD
+	IyD	h	h
+F'HxD
+F|DzD
+	IyD	h	h
+E}D.hA
+IyD	h	h
+33s?H
+Rx#*	
+HQFJF#FxD
+ P(\H
+PF!F2F
+~D6h6h
+IyD	h	h
+	IyD	h	h
+M}D+h
+c~D6h6h
+IyD	h	h
+GQF2F
+D}DaF	
+`o=M>N>I}D~DyD
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+/M/N0I}D~DyD
+D}DaF	
+0bDP`
+`QbSs
+oF"JA
+`AbAs
+(yD	h
+IyD	h	h
+FqFbF
+FIF F
+3ZD[D
+oF.IA
+@4sEh
+HxDpGR
+F~D0h
+JxDzD
+@qHDR
+,RJDI
+@HD!F
+JxDzD
+<BHDB
+p#%I&JyDzD
+LzD{D|DE
+h@XpG
+F~D5h
+`LbKs
+`JbJs
+}D.h4
+4|sFt
+JxDzD
+F0FyDR
+X"!FQ
+"JbJs
+`AbAs
+#+@s@
+H~DxD1h
+J1hzD
+H~DxD1h
+J1hzD
+aDxDV`
+yD	h	h
+0"yD3
+IyD	h	h[
+#F,x#+
+HFeFi
+qFfFr
+ FBFN
+:j@3p
+w:*it
+m!n F
+,"fFBC FK
+#B`1h_
+`AbAs
+0   8
+<HxDK
+hFhN@
+FyDxD
+(FyDK
+IjF(FyDK
+	IyD	h	h
+JLKH|DxD!h
+p#=J!hzD
+*~PFAF
+IPFyD
+p#5I5JyDzD
+H~DxD1h
+J1hzD
+[FeFl
+HyDxD
+p#fIgJyDzD
+/I0HyDxD
+IyD	h	h
+IyD	h	h
+IyD	h	h
+ 3M@E
+p#,I-JyDzD
+i)D3D
+0N1H~DxD1h
+p#$J1hzD
+HyDxD
+JyDzD
+G hAF
+yD	h	hE
+`MbKs
+IyD	h	h
+IyD	h	h
+IyD	h	h
+x"|DA
+V h8I
+B*K*N
+IyD	h	h
+B*K*L
+h!h%F
+J)hzD
+*|D%hvN~D6h6h
+$R.D*D
+	IyD	h	h
+xDzDA
+	IyD	h	h
+7IyD	h	h
+yD	h	h
+ Q}D(hB\
+	I	JyDzD	h
+	&JIE
+p3~DzD
+J1hzD
+|D%h(X
+h@XpG
+h@XpG
+9:pGB
+0&FyD
+J|DzD!h
+J!hzD
+h3HxD
+IyD	h	h
+	IyD	h	h
+	0=JzD
+qFfFr
+IyD	h	h
+1pF|D
+p#BJ1hzD
+F7JXE7K
+IyD	h	h
+oFJIA
+PRyD	h
+J!hzD
+("RDO
+#}D,h
+AF"FO
+|D h@Y
+!,6DY
+|D h@Y
+IyD	h	h
+yD	h	h
+BUKVL{D
+GYF2F
+IyD	h	h
+p#eN`
+eJ~DzD1h
+GAF"F
+hjhB@
+H1hxD
+FHGIxD
+p#7J)hzD
+/I/HyDxD
+p#"J)hzD
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+j I!K!NyD{D~D
+h2h5F
+G3F.FAF j
+h2h5F
+G3F.FAF`iP
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+NyD{D~D
+h2h5F
+G3F.FAF
+IyD	h
+JyDzD	h
+NyD{D~D
+h2h5F
+G3F.FAF
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+IyD	h
+JyDzD	h
+(8HxD
+F8HxD
+F7HxD
+F~D0h
+HyDxD
+|D%hA
+x yD	h
+z?33s?
+Q8>33
+?fff?333?
+?333?
+JIF2F
+ea j(
+ee n 
+IyD	h	h
+@IyD	h	h
+IyD	h	h
+j)QB`
+(<CDA
+IyD	h	h
+J]FaF
+IyD	h	h
+	IyD	h	h
+mKFBF
+ !n+F
+IyD	h	h
+m(F)n#F
+ !n+F
+m F!n+F
+@D2F+FQF@Ec
+IyD	h	h
+"FSF8
+IyD	h	h
+~D6h6h
+F+FeD1F"F@F
+F`FCFD
+IyD	h	h
+~VzDA
+ hEKEI
+qF"FX
+IyD	h	h
+fmt%AF
+HxDpG
+FyDxD
+!Ft"(FA
+" 0!F@
+J F(!zD
+IyD	h	h
+FCF .2
+aDdF^
+Yxr)3
+YxT))
+`(F)F 
+XaQC@
+`FvF?
+16xSD
+DIF F=
+`Mi%D
+$)]A\)U
+#IyD	h	h
+6HD2@
+!IyD	h	h
+@FIF*F
+IyD	h	h
+K@F!F
+F"FXF
+K@F!F
+K@F!F
+K@F!F
+HxDpG
+HxDpG
+HxDpG
+HxDpG
+HF)F"F
+IyD	h	h
+@F1F"F
+IyD	h	h
+@FIF*F3F
+IyD	h	h
+h}D-h-h
+@Z(F!F
+(F!F2F
+(F!F2F
+IyD	h	h
+FEHxD
+]F3hY]
+$ZF]F
+IyD	h	h
+IyD	h	h
+IyD	h	h
+abjbE
+a!jaE
+aCjcE
+XF!F:
+"h2`A
+*FNFb
+2FLFb
+IyD	h	h
+NFPF)F2F
+IyD	h	h
+hyD	h	h
+AbF F
+IyD	h	h
+AcF F
+#F\Fh
+FtHxD
+F F)F
+F F)F
+IyD	h	h
+h)JzD
+IyD	h	h
+hpJzD
+HF!F4
+FHF!F
+H*#F8
+h[JzD
+0F)F4
+IyD	h	h
+L|D&h
+Dd~D6h6h
+IyD	h	h
+FIHJJ
+hGIGKyD{D
+IyD	h	h
+IyD	h	h
+IyD	h	h
+mIyD	h	hlJzD
+gIyD	h	h
+IyD	h	h
+@B(@$
+pB(@BF]
+0h4FH
+`JF `
+hia)F
+`!hPhv
+JyDzD
+JyDzD
+JyDzD9
+JyDzD
+(h,FH
+hqa1F
+_I`JyDzD'
+XFBF8
+PIPJyDzD
+LIyD	h	h
+LFKFT
+(h,F@
+`JF `
+hqa1F
+`!hPhv
+JyDxDzD
+2F#FU
+IxDyD9
+"@	yD
+"\F@	yD
+&I&JyDzD
+J KyDzD{D
+IyD	h	h
+ he`8
+IyD	h	h
+IyD	h	h
+hk`c F
+#	h	h
+IyD	h	h
+hk)F`c
+IyD	h	h
+HxDpG
+F~D0h
+EHxD9
+F*HxD9
+(J)H{D)LzD6hxD(M
+'I|D}D
+ FyDzD{D
+J{DyD
+	0FQF*F9
+HyDzDxD
+@cFxD
+H@cFxD
+!+Fxi
+@FYF9
+JCFyD
+F*HvFxD
+@F1F9
+JCFyDzD7
+JCFyDzD7
+4cFxD
+	 FQF9
+HyDzDxD
+8cFxD
+6cFxD
+!CFxi
+HFYF9
+JKFyD
+F*HvFxD
+@F1F9
+JCFyDzD7
+JCFyDzD7
+J#FyDzD7
+J#FyD
+J#FyD
+J#FyD
+HxDpGt
+"yD	h
+!F(D7
+<L<H|DxD
+7HxD8
+F\!@F6
+2HAFxD8
+F,IxDyD7
+F|D@F
+IyD	h	h
+MxDyD
+IyD	h	h
+IyD	hIB
+IyD	h
+oF	K{D
+hAHJBIDxD
+#@F1F8
+ FIF6
+ FQF*F6
+FHF1F*F
+@`FpG
+F(F1FBF
+4F@F)F"F
+)(D `
+1F*F6
+0F)FZF
+LEJF	
+F H MxD}D
+I FyD6
+I FyD6
+I FyD6
+I FyD6
+F<HxD
+;IyD	h	h
+-N~D0h
++M}DU
+)HxD7
+ FAFJF
+IxDyDP
+ F1F*F]
+(@VHxD
+&(F1F7
+PF1F7
+HF1F7
+&(F1F7
+PF1F7
+HF1F7
+IyD	h	h
+$J%IzDyD
+N~D0`X
+"u`yD7
+"uayD7
+ub F7
+IyDJh
+IyDJi
+HxDAj
+?N~D1Y(x/(
+7IyD	h	h
+IyD	h	h
+JyDzD6
+IyD	h	h
+F0HxD
+F)HxD
+*IyD	h	h
+#(F1F6
+KyDzD{D
+0F)F"F7
+0F)F"F7
+#@FIF6
+0F)F"F7
+0F)F"F7
+0F)F"F7
+#@FIF6
+0F)F"F7
+0F)F"F7
+#@FIF6
+0F)F"F7
+#xDyD5
+IyD	h	h
+0F)FKF6
+IyD	h	h
+JyDzD
+F0F!F5
+XFQF4
+hHC*h
+FyD	h	h
+Mph}D)Y6
+ s~AF
+h}D(h
+N~D0h
+L|D hA
+ +FdF5
+0yDzD5
+FXJyD
+CFzD5
+Y!DKh,I
+0FyD6
+&I0FyD6
+IyD	h	h
+.HxD6
+IyD	h	h
+>#FzD
+F#HxD5
+I FyD6
+J+hyDzD5
+J#hyDzD5
+NFDFP
+F\H\IxDyD	h	hG
+SM}D(h
+NHxD6
+FHxD6
+DHxD6
+<HxD6
+:IyD	h	h
+F3HxD
+0IyD	h	h
+FyD	h)J*K	XzD{D)N)`
+h3h	X
+!IhhyD5
+(h	h@
+IxDyD	h	h\
+({DyD
+JyDzD4
+ F)F2FCF5
+bI@FyD5
+TI@FyD5
+F#JyD
+JyDzD4
+JyDzD4
+IyD	h
+JyDzD4
+ 	JyDzD4
+FGHGIxDyD	h	hG
+9IyD	h	Y
+6HxD6
+/HxD6
+,HxD6
+%HxD6
+!IyD	h	h
+F~D0F5
+F F}D
+F F}D
+pK"h{D
+|DyD `
+FIyD	h	h
+ (JyDzD4
+yDzD4
+JyDzD4
+%Jh#FxD"aC
+%Jh#FxD"aC
+XFKF5
+#@F1F5
+I{DyD
+Dh`F5
+0FAF5
+ pG 1
+JyDzD
+IyD	h	h
+#xDyD3
+@F!FZF
+h@F!F
+h(F!F
+ik F5
+>K{DW
+	HFQF
+h(F!F
+ik F5
+IyD	h	h
+IyD	h	h
+JKFyD
+TM}Dm
+/M+$}D'
+1M+$}D#
+4M+$}D
+'M}D	
+J+FyD
+JyDzD
+JyDzD
+IyD	h	h
+4IxD4KyD
+'I FyD4
+$N~D({
+*h F1F4
+I FyD4
+I FyD4
+N~D*h F1F4
+I FyD4
+` yD]
+FUHVI
+yD	h	h
+PHxD%F
+0HxD3
+IyD	h	h
+#F"FS
+'I&FyD
+I&FyD
+hyDzD2
+OL|D8
+42F&`
+=L|D&`
+4&`2F
+#L|D%`
+J+FyDzD2
+xDyD	h	h
+IyD	h	h
+I@FjoyD3
+$~Dho1F
+I@FyD3
+IxDyD
+!hHFBF
+hyDzD2
+yD	h	h
+hyDzD2
+`!i"h
+IyD	h	h
+I FyD3
+M}D0y
+2h F)F3
+I FyD]
+F_H|DxD
+# FQF
+DHAFxD3
+ ?JyDzD2
+8I9HyDxD
+2L2H|DxDA
+"xE`@F
+ryD	h
+ )F(` h3
+qyDjh
+q	HxD
+ #FyD1
+LBh|D
+:B`"h
+JyDzD1
+F	HxD
+-L.I|DyD F3
+(M}D(`
+F!J"KyD"MzD"H{D"N}DxD~D
+IyD	h
+BTpGO
+FaIxDyD	h	h
+,F F1
+FCHxD2
+BL5FBH|DxD
+=HxD3
+#HFzD3
+#0F!F2
+(HxD2
+'IyD*
+#HFzD3
+!HxD2
+L(x|Dh
+/!(F2
+,F!FO
+IyD	h	h
+-L.H|DxD
+	IyD	h	h
+F7IxDyD	h	h
+IyD	x1
+I	R	Q
+]h FO
+0a"F2
+F(F"F 
+0azD2
+F"F(F
+F"F(F
+0azD2
+)FJF2
+0azD2
+0azD2
+0azD2
+0azD2
+ IyD	h	h
+IyD	h	h
+` FZFKF
+ ZFSF
+` F1FZF
+ F1FZFKF
+ ZFSF
+2F(F2
+  F)F2
+	PFBF+F
+IyD	h	h
+KzDxD
+2F(F1
+  F)F2
+&PF!FBF+F
+IyD	h	h
+KzDxD
+# F1F1
+hPF)F1
+KzDxD
+	J	HyD	KzDxD
+FUIyD	h	hK
+#0FAF1
+JyDzD0
+J#FyDzD0
+FPF+F
+"3F5F
+BFEFDF
+`[F^F1
+ZF^F1
+,IhFX
+JyD0`zD
+#HF1F1
+h(F!F/
+XHXLYJxDYI|DYKzDyD
+F{DXF
+XFyD1
+ XF)F1
+ XF)F1
+>IXFyD1
+ XF)F1
+5IXFyD1
+j3kyD1
+)IXFyD1
+0j%I@
+XFyD1
+$}D0j)F
+IXFyD1
+0iHD@
+IXFyD
+#xDyD/
+QF F1
+vB0DQF0
+ FQF0
+HF!F2FCF
+J+FyD
+$P*D%
+hxD	i*D
+|@HD@
+	*hJE 
+3JE2F
+0FYFJF#F
+4$:B*
+J#FyD
+JKFyD
+0FAF/
+``AF0D@
+AF(F/
+AF(F/
+DAF0D@
+J+FyD
+J+FyDzD.
+J#iyDzD.
+JyDzD.
+(yD	h	h
+M}D(h
+1h@h/
+mHxD/
+IyD	h	h
+FTHxD
+(yD	h	h
+<HxD/
+9H}DxD
+IyD	h	h
+=HxD/
+4FxDD
+L?Bh2e
+5HxDP
+2HxD/
+IyD	h	h
+F~DxD
+*HxDP
+Fhi	!*FCF
+I FyD/
+IyD	h	h
+ 	J+iyDzD.
+F"HyDxD
+I FyD/
+I! yD
+I FyD/
+IyD	h	h
+ Fei-
+  `@F
+ FIF-
+@F1FJF
+`h	h	
+37:::0
+h6X&c
+h6X&d
+  d c
+ v@F]
+h `hhIh
+h `0F]
+XFIFRF-
+(F1F]
+IyD	h	h
+F@HxD
+ F1FCF
+@IyD	h	h
+AF0F"F
+ pG 1
+F@HxD
+X@\0.
+JyDzD
+IyD	h	h
+F@F1FJFO
+IIyD	h	h
+)H]FxD
+X@\0-
+F:IxD
+IyD	h	h
+IyD	h	h
+(H)IxDyD-
+}D F)FZFCF-
+2h FO
+HF!F.
+FYHxD
+>I0FyD.
+JyDzD
+IyD	h	h
+1M}D(x
+/HxD-
+&IyD F
+$IyD-
+N~D0`
+I0`yD
+*N~D0x
+(HxD-
+0p!HxD-
+`hIh.
+`hIh.
+ FYF*F
+H~DxD
+wHxD-
+ZHxD-
+WHWIxDyD
+ hYF-
+!F(D,
+;L;H|DxD
+6HxD-
+F\!@F+
+1HAFxD-
++H+IxDyD,
+F~D@F
+IyD	h	h
+M}D,h
+	HxD-
+yD	h	h
+	)F2FHF.
+ F1F*F.
+HP.Fk
+|,"FG
+pLLFG
+# FYFRF-
+# FYF
+ #FJEeF
+0 @FB
+0HSuD
+l,4FW
+0HS]D
+( HD	
+)IF1b
+T	PDA
+hZFxi
+9iXD	h
+jyD	h	h
+H	 F,
+`laCL
+XFAF,
+20FAF,
+XFAF,
+20FAF,
+XFAF,
+ F1F+
+yD	h	h
+h FAF
+ bR%RB
+Q0hePA
+1X0DG
+a`a a
+``` `
+qR0ZG
+ F1F+
+t,ADG
+4j2kG
+0D1D*FKF*
+*FKF*
+(F!FRFKF*
+-H-I/KxDyD,J
+i{DzD
+!)Pd O
+z_PHO
+HxD$!
+1(F!FRF*
+1(F!FRF*
+1(F!FRF*
+1Vo1D
+%FKCel
+!@Qm1D
+1Vl1D
+FxIyD	h	hG
+(<ID3
+F0Fib&
+F F1F&
+)F@F&
+F F1F&
+fb3KP
+F(FYF
+#I@DA
+(FYF(
+"yD	h(
+"yD	h
+`QHF(
+hHF1F
+iFXF)
+`	HF(
+HFyD	h(
+"yD	h	XHF(
+<&@.D
+3vxnp
+JyDzD	h
+#|IxDyD
+XF!F(
+#vIxDyD
+XFQF(
+#pIxDyD
+#hIxDyD
+#aIxDyD
+XF)F(
+#[IxDyD
+FSHSIxDyD
+FLHLI
+#xDyD
+XF1F(
+#FIxDyD
+XF)F(
+#AIxDyD
+#:IxDyD
+#3IxDyD
+XFIF(
+#-IxDyD
+#'IxDyD
+IxDyD
+"xDyD
+h	h@]
+"xDyD
+h	h@]
+"xDyD
+IxDyD
+h	h@]
+IxDyD
+"xDyD
+"mIxDyD
+h	h@]
+"dIxDyD
+"xDyD
+h	h@]
+"xDyD
+"EIxDyD
+h	h@]
+"=IxDyD
+"xDyD
+"&IxDyD
+h	h@]
+UYC*D
+ F)F]
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+1(FBF
+(FQF'
+PFYF'
+h(FQF'
+(FQFBF
+(FBFKF!F'
+(FAFJF'
+$)XF'
+$	YFB
+(F!FO
+&yD	hQ
+qAAC(p
+PFIF'
+P0D`E
+FLFeFT
+FtFfF
+k<xDW
+F,KC7
+`lQCJ
+` aea
+|LHFW
+0FIF%
+iD@qiJ
+F00HE
+\yD(F%
+\!FBF+F%
+LF1F^
+$ADX1
+ADBDCDX1X2X3
+$,yD	h	h
+ri(F!F!
+<Q"FP
+.PF2F 
+LF!F*
+)F0F!
+ F2F#
+@F)FV
+`h!i 
+gdqd~dd
+ D!DX0X1!
+yD	h	h
+`xDpG
+HxDpG
+(FSF`E
+]@5lC
+unknown error
+pGlibopus unknown-fixed
+ qFJF#F2
+DDDPE
+FT!xD
+?H9jxD
+H9ixD
+JxjyDzD1
+BAQDD
+D9jfF
+TJTKzD{D2
+&F5D]@
+FbDaF
+$~D5h
+(,HFW
+\PC:k
+	PjC=k
+	)F.F
+@lv\VCUC:k
+)F.FG
+@,R\PC
+0!EEO
+F`F"FW
+PD0`"FW
+  !""#$$%%
+#@j:j
+]nF|jO
+,-h#F
+b"c:m
+ H@0g
++@tf\
+F hpc`h0c
+lHcqn
+ *FKF
+!sFMF2
+ *F#F
+!FDFE
+,zi#F
+XF!Fv
+XFAFRF
+!CF%FVF
+BBQC)
+~D6h6hG
+FVF\F
+PHFrF
+uIyD	h
+CyifF
+~D6h6hG
+FVF[F
+UQPEP
+41F F
+  KBZ@
+PF)F"F3F
+F(F1F"F
+$,yD	h	h
+$,yD	h	h
+ )F"F1
+FtEpF
+ FuFY
+FxDDEAF
+"FDEP
+D{D"F
+"`IhD
+*yD	h	h
+HPF)F
+.	h	h
+FbFNF4
+4lSFO
+0F)FCF
+~6h6hG
+T,EFW
+$PXF*F
+45tChC
+1F"F0
+2FsF	
+) 0FW
+haEHD
+(<XFYFRF
+,6h6hG
+yD	h	h@
+,<bDA
+ @JDF
+hC3D&
+x4bCD
+20[BA
+20[BA
+! F"F
+yD	h	h
+0F)FJFCF
+KxDnF]E
+s F)F
+PcLFO
+lPHCH
+OBIFA
+OBIFA
+%AAE*
+2 ECHF
+0MhIk
+Dri 9
+Dqi 8
+ahaqi
+$,yD	h	h
+!`FU^
+5]R1D
+yD	h	h
+zsjPA
+iX!aA
+iXaaA
+!iX!bA
+!iXabA
+qiX!cA
+D!iXacO
+8 *PA
+$,yD	h	h
+0ah*X
+0!X@F
+x0!PD
+|0!PO
+BaX"P
+a D!DO
+@<!FG
+hXF)F
+h,0XH
+p @DG
+(@@DG
+p0@DG
+,@@DG
+TlPF0
+XF[FO
+k h	h
+ h1\y
+20VJEA
+ pG@B
+|afPO
+.F F1F
+l`%PA
+t`%PO
+` X	h
+P!bPF
+IxDyD
+fcZCI
+qQ!PA
+4%!D#PA
+P&XNE
+zq%X0
+#"XPFA
+FPF)FZF
+	0FYF*FCF
+$,yD	h	h
+h F2F
+		~IyD
+h|IyD	h
+FCH)F
+LfzD~D
+F{D~D
+F{D~D
+F{D~D
+F{D~D
+F{D~D
+Fky|D
+F(z$h
+zq XHCO
+X  XBB
+\< FO
+ i` p(
+mBUEE
+[BsEK
+p"aX!D
+@ D0b
+P X1g
+(FYF"F
+(FYFBFKF
+@(FYFBFKF
+(FYF"F
+p!@X(
+#(FYF
+ PDpfA
+PD0aA
+QLQK|D{D&h
+JK}D{D-h
+0`mh4
+*FfBo
+2FIBo
+FXFAF
+QF(F[F
+F(FYFRFCF
+\(#*F
+@FAF("#F
+XFA"#F
+=P{j F!F("
+|jYF#F
+XFYF("#F
+P49jW
+9jpbO
+"9jKFD
+,yD	h	h
+xDRBG
+hsIyD	h
+QBeLG
+0\^FW
+JyDzD	hG
+xD4FzD
+X<aBRB;
+RFMFG
+4IyD	h
+FpIzD
+xD3gO
+"@pgA
+oM HC
+ iC2n
+ aC2n
+$AqE(
+"@``8
+yD	h	h
+yD	h	hG
+(F1FR
+xl\FpPW
+HFRFAF
+HFBF+F1F
+qRF3F
+(FAF "
+"#F@F
+A c`k
+A d`l
+A e`m
+h@FQF
+H@ZFSF
+ZFSF%i
+ZFSFei
+iZFSF
+aZF jSF
+ bZF`jSF
+bZF kSF
+ cZF`kSF
+cZF lSF
+ dZF`lSF
+dZF mSF
+ eZF`mSF
+eZF nSF
+H@ZFSF
+1ZFSFh
+ F1F*FSF
+PFIFBF
+56hUE@
+KyDzD
+h{D	h
+J{DyD
+6d4XE
+J{DyD
+0FRFAF
+ AF p0FRF
+ p0FAFRF
+`+F	h
+ IF F
+"Fqi3iHF
+akh@B
+H1jxD
+FxDJC!F
+ F1F*F
+KFHCyi
+aFUFrF2
+`"@F)F
+. XC&
+2F.h1
+RB@B%
+(F)FRF
+(F)FRF[F
+# 1D^
+"0REV
+! QES
+` F1F
+P2X F
+!RBqX
+4 0XqV
+1F@FG
+(FAF"F3F
+$,	h	h
+"dFtE
+4,XF+F
++F@BI
+F)\(D
+yD	h	hG
+@\bDG
+H,@FW
+h6h-hQ
+F"h6h
+"@	hG
+cQRBH
+\&D-h
+lqP8G
+$	h	hG
+-h.DMF6
+lvP:G
+|<)DW
+-yDnF	h	hG
+ AFXF
+rdLBW
+LF0fW
+F@F!F
+ KF0fW
+@F!FrF
+ F)FG
+h&PF)F
+,(FQFKF
+ql@FW
+@FJF[F
+qmHFA
+iKF`i
+*FA@@F
+KF )O
+	K2b4
+FKD]D
+<`FZFG
+AkCuo
+\hC5j
+"qD?1
+0l)FBF
+o(FBF
+aDbDcD
+ aFLFrF4
+)FJFCF
+<\BFW
+B6x0D
+5FDYF
+0	YCG
+ #rF;
+H,BCW
+DF&F1
+t,pFW
+xlvEV
+ vE4F`
+j#F:j1
+P<eC3
+LLYFRF1
+@, FYF
+!*FSF2
+ExiyD	h
+#ZEyD
+yD	h	h
+!A`pG
+ x1xH@
+Q p0F
+yD	h	h
+`h@D``
+c:ZE*F
+yD	h	h
+&!F*F
+yD	h	h
+yD	h	h
+	!F*F@F
+XFAFJF
+0FE\D
+0FE\D
+<DEy1
+}?C:~<
+GyE{@V
+127.0.0.1
+samp_player
+IGn/Q
+T`00P
+L&&jl66Z~??A
+Oh44\Q
+sb11S*
+RF##e
+&N''i
+X,,t4
+>^//q
+,@  `
+x<<D%
+uB!!c 
+D""fT**~;
+;d22Vt::N
+Cn77Y
+J%%o\..r8
+|>>Bq
+gg}V++
+jL&&Zl66A~??
+Sb11?*
+eF##^
+tX,,.4
+RRMv;;a
+{R))>
+MMUf33
+PPDx<<
+cB!!0 
+~~Gz==
+fD""~T**
+Vd22Nt::
+xxoJ%%r\..$8
+ppB|>>
+aa_j55
+UUxP((z
+g+}V+
+&jL&6Zl6?A~?
+R;Mv;
+9Kr9J
+M3Uf3
+P<Dx<
+~=Gz=d
+"fD"*~T*
+2Vd2:Nt:
+$lH$\
+7Yn7m
+x%oJ%.r\.
+p>B|>
+a5_j5W
+U(xP(
+=&&jL66Zl??A~
+})){R
+g99KrJJ
+!88Hp
+==Gzdd
+""fD**~T
+22Vd::Nt
+$$lH\\
+77Ynmm
+%%oJ..r\
+55_jWW
+)--wZ
+P~AeS
+Q3`bS
+&x	nY
+>8$4,
+pHl\t
+Xt!)I
+Q3EbS
++XpHh
+pNlZr
+'6-9d
+[T:$6.
+ iZwK
+Df;4[
+1*?#0
+,8$4_
+tHl\B
+Xti)I
+[.:$6g
+Df~4[
+j_FbT~
+h4,8$@_
+2\tHlWB
+PQAeS~
+HhXpE
+=-9'6
+awKiZ
+~4[C)v
+j~FbT
+1?#1*
+8$4,6-9'$6.:*?#1pHhX~AeSlZrNbS
+EHl\tFeQ
+T~FbZwKi
+,8$4'6-9:$6.1*?#XpHhS~AeNlZrEbS
+FeQbT~FiZwK
+V},z7
+4,8$9'6-.:$6#1*?hXpHeS~ArNlZ
+EbS\tHlQ
+FeFbT~KiZw
+$4,8-9'66.:$?#1*HhXpAeS~ZrNlS
+Ebl\tHeQ
+F~FbTwKiZ
+?XXXX PNG chunk not known
+Android (13691557, +pgo, +bolt, +lto, +mlgo, based on r522817d) clang version 18.0.4 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Android (13691557, based on r522817d) clang version 18.0.4 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+Linker: LLD 18.0.4
+aeabi
+C2.09
+.init_array
+.fini_array
+.ARM.exidx
+.text
+.comment
+.note.android.ident
+.got.plt
+.rel.plt
+.ARM.attributes
+.dynstr
+.eh_frame_hdr
+.gnu.version_r
+.data.rel.ro
+.rel.dyn
+.gnu.version
+.dynsym
+.gnu.hash
+.relro_padding
+.eh_frame
+.note.gnu.build-id
+.dynamic
+.ARM.extab
+.shstrtab
+.rodata
+.data

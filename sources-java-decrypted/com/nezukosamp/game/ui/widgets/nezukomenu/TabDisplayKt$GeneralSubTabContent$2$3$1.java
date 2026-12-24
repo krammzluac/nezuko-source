@@ -1,0 +1,30 @@
+package com.nezukosamp.game.ui.widgets.nezukomenu;
+
+import i7.c;
+import j7.i;
+import y6.l;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class TabDisplayKt$GeneralSubTabContent$2$3$1 extends i implements c {
+    final /* synthetic */ c $onSave;
+    final /* synthetic */ NezukoSettingsState $state;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public TabDisplayKt$GeneralSubTabContent$2$3$1(c cVar, NezukoSettingsState nezukoSettingsState) {
+        super(1);
+        this.$onSave = cVar;
+        this.$state = nezukoSettingsState;
+    }
+
+    @Override // i7.c
+    public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        invoke(((Boolean) obj).booleanValue());
+        return l.f10897a;
+    }
+
+    public final void invoke(boolean z) {
+        c cVar = this.$onSave;
+        NezukoSettingsState nezukoSettingsState = this.$state;
+        cVar.invoke(nezukoSettingsState.copy((4094 & 1) != 0 ? nezukoSettingsState.aspectRatio : 0, (4094 & 2) != 0 ? nezukoSettingsState.chatVisible : false, (4094 & 4) != 0 ? nezukoSettingsState.deathWindowVisible : false, (4094 & 8) != 0 ? nezukoSettingsState.playerTagsVisible : z, (4094 & 16) != 0 ? nezukoSettingsState.fastJigglePC : false, (4094 & 32) != 0 ? nezukoSettingsState.buttonPanelVisible : false, (4094 & 64) != 0 ? nezukoSettingsState.chatPosX : 0.0f, (4094 & 128) != 0 ? nezukoSettingsState.chatPosY : 0.0f, (4094 & 256) != 0 ? nezukoSettingsState.voicePosX : 0.0f, (4094 & 512) != 0 ? nezukoSettingsState.voicePosY : 0.0f, (4094 & 1024) != 0 ? nezukoSettingsState.voiceScale : 0.0f, (4094 & 2048) != 0 ? nezukoSettingsState.voiceMode : 0));
+    }
+}

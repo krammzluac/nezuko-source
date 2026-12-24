@@ -1,0 +1,84 @@
+There are 23 section headers, starting at offset 0x1f6340:
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .hash             HASH            000000f4 0000f4 005088 04   A  2   0  4
+  [ 2] .dynsym           DYNSYM          0000517c 00517c 00c1b0 10   A  3   3  4
+  [ 3] .dynstr           STRTAB          0001132c 01132c 019546 00   A  0   0  1
+  [ 4] .rel.dyn          REL             0002a874 02a874 009890 08   A  2   0  4
+  [ 5] .rel.plt          REL             00034104 034104 000298 08   A  2   6  4
+  [ 6] .plt              PROGBITS        0003439c 03439c 0003f8 04  AX  0   0  4
+  [ 7] .text             PROGBITS        00034798 034798 162d90 00  AX  0   0  8
+  [ 8] .rodata           PROGBITS        00197528 197528 04fbac 00   A  0   0  4
+  [ 9] .ARM.extab        PROGBITS        001e70d4 1e70d4 00471c 00   A  0   0  4
+  [10] .ARM.exidx        ARM_EXIDX       001eb7f0 1eb7f0 0027d0 00  AL  7   0  4
+  [11] .eh_frame         PROGBITS        001edfc0 1edfc0 000004 00   A  0   0  4
+  [12] .init_array       INIT_ARRAY      001f00e0 1f00e0 00007c 00  WA  0   0  4
+  [13] .fini_array       FINI_ARRAY      001f015c 1f015c 000004 00  WA  0   0  4
+  [14] .jcr              PROGBITS        001f0160 1f0160 000004 00  WA  0   0  4
+  [15] .data.rel.ro      PROGBITS        001f0168 1f0168 005594 00  WA  0   0  8
+  [16] .dynamic          DYNAMIC         001f56fc 1f56fc 0000f8 08  WA  3   0  4
+  [17] .got              PROGBITS        001f57f4 1f57f4 00080c 04  WA  0   0  4
+  [18] .data             PROGBITS        001f6000 1f6000 000228 00  WA  0   0  4
+  [19] .bss              NOBITS          001f6228 1f6228 0207e4 00  WA  0   0  8
+  [20] .comment          PROGBITS        00000000 1f6228 000025 01  MS  0   0  1
+  [21] .ARM.attributes   ARM_ATTRIBUTES  00000000 1f624d 000033 00      0   0  1
+  [22] .shstrtab         STRTAB          00000000 1f6280 0000bd 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Elf file type is DYN (Shared object file)
+Entry point 0x34798
+There are 6 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  EXIDX          0x1eb7f0 0x001eb7f0 0x001eb7f0 0x027d0 0x027d0 R   0x4
+  LOAD           0x000000 0x00000000 0x00000000 0x1edfc4 0x1edfc4 R E 0x8000
+  LOAD           0x1f00e0 0x001f00e0 0x001f00e0 0x06148 0x2692c RW  0x8000
+  DYNAMIC        0x1f56fc 0x001f56fc 0x001f56fc 0x000f8 0x000f8 RW  0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  GNU_RELRO      0x1f00e0 0x001f00e0 0x001f00e0 0x05f20 0x05f20 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.exidx 
+   01     .hash .dynsym .dynstr .rel.dyn .rel.plt .plt .text .rodata .ARM.extab .ARM.exidx .eh_frame 
+   02     .init_array .fini_array .jcr .data.rel.ro .dynamic .got .data .bss 
+   03     .dynamic 
+   04     
+   05     .init_array .fini_array .jcr .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x1f56fc contains 27 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x00000001 (NEEDED)                     Shared library: [libz.so]
+ 0x0000000e (SONAME)                     Library soname: [libSCAnd.so]
+ 0x00000010 (SYMBOLIC)                   0x0
+ 0x00000019 (INIT_ARRAY)                 0x1f00e0
+ 0x0000001b (INIT_ARRAYSZ)               124 (bytes)
+ 0x0000001a (FINI_ARRAY)                 0x1f015c
+ 0x0000001c (FINI_ARRAYSZ)               4 (bytes)
+ 0x00000004 (HASH)                       0xf4
+ 0x00000005 (STRTAB)                     0x1132c
+ 0x00000006 (SYMTAB)                     0x517c
+ 0x0000000a (STRSZ)                      103750 (bytes)
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000003 (PLTGOT)                     0x1f57f4
+ 0x00000002 (PLTRELSZ)                   664 (bytes)
+ 0x00000014 (PLTREL)                     REL
+ 0x00000017 (JMPREL)                     0x34104
+ 0x00000011 (REL)                        0x2a874
+ 0x00000012 (RELSZ)                      39056 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x00000018 (BIND_NOW)                   
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x6ffffffa (RELCOUNT)                   4870
+ 0x00000000 (NULL)                       0x0

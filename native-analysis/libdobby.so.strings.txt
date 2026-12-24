@@ -1,0 +1,189 @@
+Android
+13750724
+__cxa_finalize
+__cxa_atexit
+abort
+_ZdlPv
+__stack_chk_fail
+__stack_chk_guard
+_Znwj
+DobbyCodePatch
+__strlen_chk
+__vsnprintf_chk
+common_closure_bridge_handler
+DobbyInstrument
+DobbyHook
+DobbyGetVersion
+DobbyDestroy
+fopen
+fclose
+fgets
+sscanf
+memcmp
+strlen
+strncpy
+strstr
+sysconf
+munmap
+mprotect
+dobby_enable_near_branch_trampoline
+dobby_disable_near_branch_trampoline
+strcmp
+close
+DobbySymbolResolver
+dlsym
+memcpy
+memmove
+memset
+libdl.so
+libc.so
+liblog.so
+libc++_shared.so
+libm.so
+libdobby.so
+/proc/self/maps
+Dobby-20261120
+%x-%x %4c %x %hhx:%hhx %ld %n
+.dynstr
+%02x 
+near_branch_trampoline
+.strtab
+`pGP`
+I a`hyD
+F i=h
+IyD	h	h
+"]FGF
+]FGFO
++F>F1
+"^FDF
+^FDFO
+AapG@ipG-
+7FQWE
+IyD	h	h
+"yD	h	h
+IyD	h	h
+0(`(F@
+IyD	h	h
+IyD	h	h
+.DGDq
+h0FJh)F
+F(F1F
+	L|D h
+! `AaB
+"]FGF
+]FGFO
++F>F1
+"^FDF
+^FDFO
+zA0iO
+a0F'a
+@H"FxD
+	IyD	h	h
+YH)F"F=FxD
+H)FxD
+IyD	h	h
+IyD	h	h
+IyD	h	h
+@	pG-
+jhkFyD	
+3FyDB
+IyD	h	h
+"]FGF
+]FGFO
++F>F1
+"^FDF
+^FDFO
+wF`F`
+vB0C@
+E[XF~h
+0D|h%
+wF`F`
+JyDzD
+IyD	h	h
+FIHxD
+IyD	h	h
+h2F;F
+F(F1F
+G@hpG
+F3HmFxD
+$.JyD
+	IyD	h	h
+F$HxD
+IyD	h	h
+N~D5h
+h F5`
+IyD	h	h
+8I9JyD
+	IyD	h	h
+F@hyD	h
+Gii F
+`i0`(F
+JxDzD
+IyD	h	h
+"]FGF
+]FGFO
++F>F1
+"^FDF
+^FDFO
+JyDxDzD
+HxDpG
+L|D h
+IyD	h	h
+"]FGF
+]FGFO
++F>F1
+"^FDF
+^FDFO
+LMgN~D0hgIyD	h	h
+``HaIxDyD
+FLHxD
+GF F9F@
+IyD	h	h
+7F8F)F@
+NF0F9F@
+B0F)F
+B F)F
+8F!F@
+JyDxDzD
+ FIFRF
+ FIFRF
+1xD!`!F
+`9iID
+yh"FPF
+)ZF@F
+I(FyD
+FoHxD
+8F1F@
+-IyD	h	h
+F0F!F
+%FVF(F1F@
+%F(F9F@
+%F(F9F@
+ F1F@
+Android (13691557, +pgo, +bolt, +lto, +mlgo, based on r522817d) clang version 18.0.4 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Android (13691557, based on r522817d) clang version 18.0.4 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Linker: LLD 18.0.4
+aeabi
+C2.09
+.init_array
+.fini_array
+.ARM.exidx
+.text
+.comment
+.note.android.ident
+.got.plt
+.rel.plt
+.ARM.attributes
+.dynstr
+.gnu.version_r
+.data.rel.ro
+.rel.dyn
+.gnu.version
+.dynsym
+.gnu.hash
+.relro_padding
+.note.gnu.build-id
+.dynamic
+.ARM.extab
+.shstrtab
+.rodata

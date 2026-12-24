@@ -1,0 +1,1482 @@
+
+Symbol table '.dynsym' contains 1479 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND __register_atfork@LIBC (2)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND fseek@LIBC (2)
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftell@LIBC (2)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND qsort@LIBC (2)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND vfprintf@LIBC (2)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (2)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strlen_chk@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND __vsnprintf_chk@LIBC (2)
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND fread@LIBC (2)
+    16: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncpy@LIBC (2)
+    23: 00000000     0 OBJECT  GLOBAL DEFAULT  UND stdout@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND __memset_chk@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND acosf@LIBC (3)
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND __memcpy_chk@LIBC (2)
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND atan2f@LIBC (3)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND atof@LIBC (2)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND __vsprintf_chk@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strchr_chk@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+    34: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgetc@LIBC (2)
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND ungetc@LIBC (2)
+    36: 00000000     0 FUNC    GLOBAL DEFAULT  UND feof@LIBC (2)
+    37: 00000000     0 FUNC    GLOBAL DEFAULT  UND ferror@LIBC (2)
+    38: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtol@LIBC (2)
+    39: 00000000     0 FUNC    GLOBAL DEFAULT  UND ldexpf@LIBC (3)
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+    42: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettid@LIBC (2)
+    43: 00000000     0 FUNC    GLOBAL DEFAULT  UND fork@LIBC (2)
+    44: 00000000     0 FUNC    GLOBAL DEFAULT  UND ptrace@LIBC (2)
+    45: 00000000     0 FUNC    GLOBAL DEFAULT  UND waitpid@LIBC (2)
+    46: 00000000     0 FUNC    GLOBAL DEFAULT  UND raise@LIBC (2)
+    47: 00000000     0 FUNC    GLOBAL DEFAULT  UND opendir@LIBC (2)
+    48: 00000000     0 FUNC    GLOBAL DEFAULT  UND readdir@LIBC (2)
+    49: 00000000     0 FUNC    GLOBAL DEFAULT  UND atoi@LIBC (2)
+    50: 00000000     0 FUNC    GLOBAL DEFAULT  UND closedir@LIBC (2)
+    51: 00000000     0 FUNC    GLOBAL DEFAULT  UND mprotect@LIBC (2)
+    52: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+    53: 00000000     0 FUNC    GLOBAL DEFAULT  UND cacheflush@LIBC (2)
+    54: 00000000     0 FUNC    GLOBAL DEFAULT  UND kill@LIBC (2)
+    55: 00000000     0 FUNC    GLOBAL DEFAULT  UND wait@LIBC (2)
+    56: 00000000     0 FUNC    GLOBAL DEFAULT  UND sysconf@LIBC (2)
+    57: 00000000     0 FUNC    GLOBAL DEFAULT  UND fseeko@LIBC (2)
+    58: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftello@LIBC (2)
+    59: 00000000     0 FUNC    GLOBAL DEFAULT  UND dladdr@LIBC (4)
+    60: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_gettop
+    61: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushnil
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_rawgeti
+    63: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_type
+    64: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_xmove
+    65: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_checkstack
+    66: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_error
+    67: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushlstring
+    68: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_tolstring
+    69: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_error
+    70: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pcall
+    71: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_call
+    72: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_getfield
+    73: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_settop
+    74: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_touserdata
+    75: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_remove
+    76: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_typename
+    77: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushfstring
+    78: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_getmetatable
+    79: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_rawget
+    80: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_unref
+    81: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_ref
+    82: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushnumber
+    83: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_createtable
+    84: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_setfield
+    85: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushcclosure
+    86: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushvalue
+    87: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushstring
+    88: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_rawequal
+    89: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushboolean
+    90: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_settable
+    91: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_newuserdata
+    92: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_newmetatable
+    93: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_setmetatable
+    94: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_tonumber
+    95: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_toboolean
+    96: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigemptyset@LIBC (2)
+    97: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+    98: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigsetjmp@LIBC (2)
+    99: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strncpy_chk2@LIBC (2)
+   100: 00000000     0 FUNC    GLOBAL DEFAULT  UND siglongjmp@LIBC (2)
+   101: 00000000     0 FUNC    GLOBAL DEFAULT  UND signal@LIBC (2)
+   102: 00000000     0 FUNC    GLOBAL DEFAULT  UND clock_gettime@LIBC (2)
+   103: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_next
+   104: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_rawset
+   105: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_topointer
+   106: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_equal
+   107: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_insert
+   108: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushlightuserdata
+   109: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_isnumber
+   110: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_getinfo
+   111: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_getupvalue
+   112: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_setupvalue
+   113: 00000000     0 FUNC    GLOBAL DEFAULT  UND sched_yield@LIBC (2)
+   114: 00000000     0 FUNC    GLOBAL DEFAULT  UND time@LIBC (2)
+   115: 00000000     0 FUNC    GLOBAL DEFAULT  UND getenv@LIBC (2)
+   116: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_dump
+   117: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_loadbuffer
+   118: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_iscfunction
+   119: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_tocfunction
+   120: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checkany
+   121: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_self@LIBC (2)
+   122: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_newstate
+   123: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_atpanic
+   124: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushthread
+   125: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaJIT_setmode
+   126: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_getstack
+   127: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_concat
+   128: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_replace
+   129: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_close
+   130: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_openlibs
+   131: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_sethook
+   132: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_create@LIBC (2)
+   133: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+   134: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_gettable
+   135: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_isstring
+   136: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_argerror
+   137: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_optnumber
+   138: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checklstring
+   139: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_optlstring
+   140: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_buffinit
+   141: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_addlstring
+   142: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_pushresult
+   143: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_prepbuffer
+   144: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checkstack
+   145: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_rawseti
+   146: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checkoption
+   147: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpeername@LIBC (2)
+   148: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+   149: 00000000     0 FUNC    GLOBAL DEFAULT  UND getnameinfo@LIBC (2)
+   150: 00000000     0 FUNC    GLOBAL DEFAULT  UND gai_strerror@LIBC (2)
+   151: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_pushinteger
+   152: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockname@LIBC (2)
+   153: 00000000     0 FUNC    GLOBAL DEFAULT  UND setsockopt@LIBC (2)
+   154: 00000000     0 FUNC    GLOBAL DEFAULT  UND getaddrinfo@LIBC (2)
+   155: 00000000     0 FUNC    GLOBAL DEFAULT  UND freeaddrinfo@LIBC (2)
+   156: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_ntoa@LIBC (2)
+   157: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_aton@LIBC (2)
+   158: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostname@LIBC (2)
+   159: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checkinteger
+   160: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checknumber
+   161: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_addstring
+   162: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockopt@LIBC (2)
+   163: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_pton@LIBC (2)
+   164: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checktype
+   165: 00000000     0 FUNC    GLOBAL DEFAULT  UND __FD_SET_chk@LIBC (2)
+   166: 00000000     0 FUNC    GLOBAL DEFAULT  UND __FD_CLR_chk@LIBC (2)
+   167: 00000000     0 FUNC    GLOBAL DEFAULT  UND __FD_ISSET_chk@LIBC (2)
+   168: 00000000     0 FUNC    GLOBAL DEFAULT  UND __open_2@LIBC (2)
+   169: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettimeofday@LIBC (2)
+   170: 00000000     0 FUNC    GLOBAL DEFAULT  UND nanosleep@LIBC (2)
+   171: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strcpy_chk@LIBC (2)
+   172: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+   173: 00000000     0 FUNC    GLOBAL DEFAULT  UND select@LIBC (2)
+   174: 00000000     0 FUNC    GLOBAL DEFAULT  UND socket@LIBC (2)
+   175: 00000000     0 FUNC    GLOBAL DEFAULT  UND bind@LIBC (2)
+   176: 00000000     0 FUNC    GLOBAL DEFAULT  UND listen@LIBC (2)
+   177: 00000000     0 FUNC    GLOBAL DEFAULT  UND shutdown@LIBC (2)
+   178: 00000000     0 FUNC    GLOBAL DEFAULT  UND connect@LIBC (2)
+   179: 00000000     0 FUNC    GLOBAL DEFAULT  UND accept@LIBC (2)
+   180: 00000000     0 FUNC    GLOBAL DEFAULT  UND fcntl@LIBC (2)
+   181: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostbyaddr@LIBC (2)
+   182: 00000000     0 FUNC    GLOBAL DEFAULT  UND __get_h_errno@LIBC (2)
+   183: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostbyname@LIBC (2)
+   184: 00000000     0 FUNC    GLOBAL DEFAULT  UND hstrerror@LIBC (2)
+   185: 00000000     0 FUNC    GLOBAL DEFAULT  UND strerror@LIBC (2)
+   186: 00000000     0 FUNC    GLOBAL DEFAULT  UND poll@LIBC (2)
+   187: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendto@LIBC (2)
+   188: 00000000     0 FUNC    GLOBAL DEFAULT  UND recvfrom@LIBC (2)
+   189: 00000000     0 FUNC    GLOBAL DEFAULT  UND write@LIBC (2)
+   190: 00000000     0 FUNC    GLOBAL DEFAULT  UND __read_chk@LIBC (2)
+   191: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_register
+   192: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_setfuncs
+   193: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_checkudata
+   194: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_objlen
+   195: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_optinteger
+   196: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_isuserdata
+   197: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_ntop@LIBC (2)
+   198: 00000000     0 FUNC    GLOBAL DEFAULT  UND unlink@LIBC (2)
+   199: 00000000     0 FUNC    GLOBAL DEFAULT  UND stat@LIBC (2)
+   200: 00000000     0 FUNC    GLOBAL DEFAULT  UND chdir@LIBC (2)
+   201: 00000000     0 FUNC    GLOBAL DEFAULT  UND getcwd@LIBC (2)
+   202: 00000000     0 FUNC    GLOBAL DEFAULT  UND symlink@LIBC (2)
+   203: 00000000     0 FUNC    GLOBAL DEFAULT  UND link@LIBC (2)
+   204: 00000000     0 FUNC    GLOBAL DEFAULT  UND fileno@LIBC (2)
+   205: 00000000     0 FUNC    GLOBAL DEFAULT  UND mkdir@LIBC (2)
+   206: 00000000     0 FUNC    GLOBAL DEFAULT  UND rmdir@LIBC (2)
+   207: 00000000     0 FUNC    GLOBAL DEFAULT  UND lstat@LIBC (2)
+   208: 00000000     0 FUNC    GLOBAL DEFAULT  UND __readlink_chk@LIBC (2)
+   209: 00000000     0 FUNC    GLOBAL DEFAULT  UND utime@LIBC (2)
+   210: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcpy@LIBC (2)
+   211: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtod@LIBC (2)
+   212: 00000000     0 FUNC    GLOBAL DEFAULT  UND luaL_callmeta
+   213: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_resume
+   214: 00000000     0 FUNC    GLOBAL DEFAULT  UND freopen@LIBC (2)
+   215: 00000000     0 FUNC    GLOBAL DEFAULT  UND __gnu_strerror_r@LIBC (2)
+   216: 00000000     0 FUNC    GLOBAL DEFAULT  UND getc@LIBC (2)
+   217: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_load
+   218: 00000000     0 FUNC    GLOBAL DEFAULT  UND strchr@LIBC (2)
+   219: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_newthread
+   220: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_tothread
+   221: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_yield
+   222: 00000000     0 OBJECT  GLOBAL DEFAULT  UND stdin@LIBC (2)
+   223: 00000000     0 FUNC    GLOBAL DEFAULT  UND lua_status
+   224: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (4)
+   225: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (4)
+   226: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (4)
+   227: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+   228: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+   229: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+   230: 00000000     0 FUNC    GLOBAL DEFAULT  UND printf@LIBC (2)
+   231: 00000000     0 FUNC    GLOBAL DEFAULT  UND localtime_r@LIBC (2)
+   232: 00000000     0 FUNC    GLOBAL DEFAULT  UND gmtime_r@LIBC (2)
+   233: 00000000     0 FUNC    GLOBAL DEFAULT  UND remove@LIBC (2)
+   234: 00000000     0 FUNC    GLOBAL DEFAULT  UND rename@LIBC (2)
+   235: 00000000     0 FUNC    GLOBAL DEFAULT  UND fstat@LIBC (2)
+   236: 00000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (2)
+   237: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpid@LIBC (2)
+   238: 00000000     0 FUNC    GLOBAL DEFAULT  UND isatty@LIBC (2)
+   239: 00000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (2)
+   240: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+   241: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceilf@LIBC (3)
+   242: 00000000     0 FUNC    GLOBAL DEFAULT  UND strrchr@LIBC (2)
+   243: 00000000     0 FUNC    GLOBAL DEFAULT  UND strdup@LIBC (2)
+   244: 00000000     0 FUNC    GLOBAL DEFAULT  UND asprintf@LIBC (2)
+   245: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlcpy@LIBC (2)
+   246: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlcat@LIBC (2)
+   247: 00000000     0 FUNC    GLOBAL DEFAULT  UND arc4random_buf@LIBC (2)
+   248: 00000000     0 FUNC    GLOBAL DEFAULT  UND strsep@LIBC (2)
+   249: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_equal@LIBC (2)
+   250: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_once@LIBC (2)
+   251: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ctype_@LIBC (2)
+   252: 00000000     0 FUNC    GLOBAL DEFAULT  UND arc4random_uniform@LIBC (2)
+   253: 00000000     0 FUNC    GLOBAL DEFAULT  UND vasprintf@LIBC (2)
+   254: 00000000     0 FUNC    GLOBAL DEFAULT  UND getuid@LIBC (2)
+   255: 00000000     0 FUNC    GLOBAL DEFAULT  UND getprogname@LIBC (2)
+   256: 00000000     0 FUNC    GLOBAL DEFAULT  UND _exit@LIBC (2)
+   257: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigfillset@LIBC (2)
+   258: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigdelset@LIBC (2)
+   259: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigprocmask@LIBC (2)
+   260: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoul@LIBC (2)
+   261: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncasecmp@LIBC (2)
+   262: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgets@LIBC (2)
+   263: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strlcpy_chk@LIBC (2)
+   264: 00000000     0 FUNC    GLOBAL DEFAULT  UND __assert2@LIBC (2)
+   265: 00000000     0 FUNC    GLOBAL DEFAULT  UND strndup@LIBC (2)
+   266: 00000000     0 FUNC    GLOBAL DEFAULT  UND exit@LIBC (2)
+   267: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strlcat_chk@LIBC (2)
+   268: 00000000     0 FUNC    GLOBAL DEFAULT  UND __memmove_chk@LIBC (2)
+   269: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcasecmp@LIBC (2)
+   270: 00000000     0 FUNC    GLOBAL DEFAULT  UND strspn@LIBC (2)
+   271: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+   272: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+   273: 00000000     0 FUNC    GLOBAL DEFAULT  UND timegm@LIBC (2)
+   274: 00000000     0 FUNC    GLOBAL DEFAULT  UND ioctl@LIBC (2)
+   275: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputs@LIBC (2)
+   276: 00000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (2)
+   277: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpagesize@LIBC (2)
+   278: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoll@LIBC (2)
+   279: 00000000     0 FUNC    GLOBAL DEFAULT  UND vsyslog@LIBC (2)
+   280: 00000000     0 FUNC    GLOBAL DEFAULT  UND fmodf@LIBC (3)
+   281: 00000000     0 FUNC    GLOBAL DEFAULT  UND sincosf@LIBC (3)
+   282: 00000000     0 FUNC    GLOBAL DEFAULT  UND cosf@LIBC (3)
+   283: 00000000     0 FUNC    GLOBAL DEFAULT  UND pow@LIBC (3)
+   284: 00000000     0 FUNC    GLOBAL DEFAULT  UND roundf@LIBC (3)
+   285: 00000000     0 FUNC    GLOBAL DEFAULT  UND llround@LIBC (3)
+   286: 00000000     0 FUNC    GLOBAL DEFAULT  UND floorf@LIBC (3)
+   287: 00000000     0 FUNC    GLOBAL DEFAULT  UND powf@LIBC (3)
+   288: 00000000     0 FUNC    GLOBAL DEFAULT  UND sinf@LIBC (3)
+   289: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_signal@LIBC (2)
+   290: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_broadcast@LIBC (2)
+   291: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_wait@LIBC (2)
+   292: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_timedwait@LIBC (2)
+   293: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (2)
+   294: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_destroy@LIBC (2)
+   295: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_init@LIBC (2)
+   296: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_settype@LIBC (2)
+   297: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_init@LIBC (2)
+   298: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutexattr_destroy@LIBC (2)
+   299: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_destroy@LIBC (2)
+   300: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcslen@LIBC (2)
+   301: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtof@LIBC (2)
+   302: 00000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (2)
+   303: 00000000     0 FUNC    GLOBAL DEFAULT  UND strerror_r@LIBC (2)
+   304: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_join@LIBC (2)
+   305: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_detach@LIBC (2)
+   306: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+   307: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+   308: 00000000     0 FUNC    GLOBAL DEFAULT  UND read@LIBC (2)
+   309: 00000000     0 FUNC    GLOBAL DEFAULT  UND newlocale@LIBC (2)
+   310: 00000000     0 FUNC    GLOBAL DEFAULT  UND uselocale@LIBC (2)
+   311: 00000000     0 FUNC    GLOBAL DEFAULT  UND vsscanf@LIBC (2)
+   312: 00000000     0 FUNC    GLOBAL DEFAULT  UND vsnprintf@LIBC (2)
+   313: 00000000     0 FUNC    GLOBAL DEFAULT  UND isxdigit_l@LIBC (2)
+   314: 00000000     0 FUNC    GLOBAL DEFAULT  UND isdigit_l@LIBC (2)
+   315: 00000000     0 FUNC    GLOBAL DEFAULT  UND strftime_l@LIBC (2)
+   316: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbsrtowcs@LIBC (2)
+   317: 00000000     0 FUNC    GLOBAL DEFAULT  UND freelocale@LIBC (2)
+   318: 00000000     0 FUNC    GLOBAL DEFAULT  UND iswlower_l@LIBC (2)
+   319: 00000000     0 FUNC    GLOBAL DEFAULT  UND islower_l@LIBC (2)
+   320: 00000000     0 FUNC    GLOBAL DEFAULT  UND isupper_l@LIBC (2)
+   321: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcsnrtombs@LIBC (2)
+   322: 00000000     0 FUNC    GLOBAL DEFAULT  UND wcrtomb@LIBC (2)
+   323: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbsnrtowcs@LIBC (2)
+   324: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbrtowc@LIBC (2)
+   325: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbtowc@LIBC (2)
+   326: 00000000     0 FUNC    GLOBAL DEFAULT  UND __ctype_get_mb_cur_max@LIBC (2)
+   327: 00000000     0 FUNC    GLOBAL DEFAULT  UND mbrlen@LIBC (2)
+   328: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoll_l@LIBC (2)
+   329: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoull_l@LIBC (2)
+   330: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtold_l@LIBC (2)
+   331: 00000000     0 FUNC    GLOBAL DEFAULT  UND realpath@LIBC (2)
+   332: 00000000     0 FUNC    GLOBAL DEFAULT  UND fchmod@LIBC (2)
+   333: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftruncate@LIBC (2)
+   334: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendfile@LIBC (2)
+   335: 00000000     0 FUNC    GLOBAL DEFAULT  UND readlink@LIBC (2)
+   336: 00000000     0 FUNC    GLOBAL DEFAULT  UND pathconf@LIBC (2)
+   337: 00000000     0 FUNC    GLOBAL DEFAULT  UND openat@LIBC (2)
+   338: 00000000     0 FUNC    GLOBAL DEFAULT  UND fdopendir@LIBC (2)
+   339: 00000000     0 FUNC    GLOBAL DEFAULT  UND unlinkat@LIBC (2)
+   340: 00000000     0 FUNC    GLOBAL DEFAULT  UND android_set_abort_message@LIBC (2)
+   341: 00000000     0 FUNC    GLOBAL DEFAULT  UND openlog@LIBC (2)
+   342: 00000000     0 FUNC    GLOBAL DEFAULT  UND syslog@LIBC (2)
+   343: 00000000     0 FUNC    GLOBAL DEFAULT  UND closelog@LIBC (2)
+   344: 00000000     0 FUNC    GLOBAL DEFAULT  UND posix_memalign@LIBC (2)
+   345: 00000000     0 FUNC    WEAK   DEFAULT  UND __cxa_thread_atexit_impl@LIBC (2)
+   346: 00000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+   347: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+   348: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (2)
+   349: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+   350: 00000000     0 FUNC    GLOBAL DEFAULT  UND dl_unwind_find_exidx@LIBC (4)
+   351: 0027c779     8 FUNC    GLOBAL DEFAULT   13 igPushTextWrapPos
+   352: 0027e1b5     4 FUNC    GLOBAL DEFAULT   13 igColorEdit4
+   353: 00280e3d   160 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_ImGuiTextFilter
+   354: 00284ef9    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesThai
+   355: 00288465     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_front_const
+   356: 0028864d    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_back_const
+   357: 002888dd    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel__grow_capacity
+   358: 00289465   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_resize
+   359: 0028d551    44 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_erase
+   360: 0027fd59    60 FUNC    GLOBAL DEFAULT   13 igBeginChildFrame
+   361: 002855dd   110 FUNC    GLOBAL DEFAULT   13 ImFont_AddRemapChar
+   362: 0028aed9   268 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_push_back
+   363: 0027d801    44 FUNC    GLOBAL DEFAULT   13 igDragFloatRange2
+   364: 00281f6d   140 FUNC    GLOBAL DEFAULT   13 ImColor_ImColorU32
+   365: 00284bbf    14 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFontFromMemoryCompressedBase85TTF
+   366: 002883c3    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_end_const
+   367: 0028d94d    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_eraseTPtr
+   368: 00287d75     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_capacity
+   369: 00289a2d   224 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_resizeT
+   370: 0027c6a1     8 FUNC    GLOBAL DEFAULT   13 igPushItemWidth
+   371: 0027cc31    28 FUNC    GLOBAL DEFAULT   13 igGetCursorScreenPos
+   372: 002852bd    38 FUNC    GLOBAL DEFAULT   13 ImFont_CalcTextSizeA
+   373: 00287ee9    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_clear
+   374: 0028c0a9   332 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_push_front
+   375: 0027cc9d   100 FUNC    GLOBAL DEFAULT   13 igAlignTextToFramePadding
+   376: 00285191   112 FUNC    GLOBAL DEFAULT   13 ImFont_ImFont
+   377: 00288421     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_front
+   378: 00288469     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_front_const
+   379: 0028b7d1   208 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_push_back
+   380: 0027ca55     4 FUNC    GLOBAL DEFAULT   13 igEndGroup
+   381: 0028f285    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_create
+   382: 0027be81   244 FUNC    GLOBAL DEFAULT   13 igSetWindowFocusStr
+   383: 0027c0dd    32 FUNC    GLOBAL DEFAULT   13 igSetScrollX
+   384: 0027e601     4 FUNC    GLOBAL DEFAULT   13 igTreePop
+   385: 00284e8d    96 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesChineseSimplifiedCommon
+   386: 00287bf3    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_empty
+   387: 00287e1d    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_clear
+   388: 00287ea5    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_clear
+   389: 00288381    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_end_const
+   390: 00288479     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_front_const
+   391: 0028849d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_front_const
+   392: 00289fd9   292 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_resizeT
+   393: 0028db05    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_erase_unsorted
+   394: 0027c0fd    32 FUNC    GLOBAL DEFAULT   13 igSetScrollY
+   395: 0027ca59    68 FUNC    GLOBAL DEFAULT   13 igGetCursorPos
+   396: 00285709    68 FUNC    GLOBAL DEFAULT   13 igGetContentRegionMax_nonUDT2
+   397: 00286015   228 FUNC    GLOBAL DEFAULT   13 ImColor_HSV_nonUDT2
+   398: 00288451     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_front
+   399: 0028a58d   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_reserve
+   400: 00285791    68 FUNC    GLOBAL DEFAULT   13 igGetContentRegionAvail_nonUDT2
+   401: 0028d399    44 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_erase
+   402: 002841bd    52 FUNC    GLOBAL DEFAULT   13 ImFontConfig_destroy
+   403: 00287c6b    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_empty
+   404: 002887ed    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_swap
+   405: 00289c85   248 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_resizeT
+   406: 0027c2a1    84 FUNC    GLOBAL DEFAULT   13 igPopStyleColor
+   407: 00281049     4 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_Build
+   408: 00283d8b    10 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimWriteIdx
+   409: 00286619    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_ImVector_ImDrawChannel
+   410: 0027b7dd    20 FUNC    GLOBAL DEFAULT   13 igGetWindowWidth
+   411: 00283c4b   138 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimRectUV
+   412: 002883ff    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_end_const
+   413: 00288b45   172 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_resize
+   414: 0028d2f9    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_erase
+   415: 0028d36d    44 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_erase
+   416: 004316b4    40 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+   417: 0027c08d    20 FUNC    GLOBAL DEFAULT   13 igGetScrollX
+   418: 0027d169    80 FUNC    GLOBAL DEFAULT   13 igTextColored
+   419: 0027ec99   152 FUNC    GLOBAL DEFAULT   13 igValueFloat
+   420: 0027c0a1    20 FUNC    GLOBAL DEFAULT   13 igGetScrollY
+   421: 00287cbb     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_size
+   422: 0027f8ad    64 FUNC    GLOBAL DEFAULT   13 igIsItemDeactivated
+   423: 00287d89     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_capacity
+   424: 00288471     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_front_const
+   425: 002888a9    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange__grow_capacity
+   426: 0027c9b1    80 FUNC    GLOBAL DEFAULT   13 igIndent
+   427: 0027d5cd    68 FUNC    GLOBAL DEFAULT   13 igProgressBar
+   428: 0027dc15    80 FUNC    GLOBAL DEFAULT   13 igSliderInt2
+   429: 00280155    76 FUNC    GLOBAL DEFAULT   13 igIsMouseDragging
+   430: 00286659   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_destroy
+   431: 00287d11     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_size_in_bytes
+   432: 00288825    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_swap
+   433: 0027b501     4 FUNC    GLOBAL DEFAULT   13 igEnd
+   434: 0027dc65    80 FUNC    GLOBAL DEFAULT   13 igSliderInt3
+   435: 0027f541     4 FUNC    GLOBAL DEFAULT   13 igSetDragDropPayload
+   436: 0027f801   100 FUNC    GLOBAL DEFAULT   13 igIsItemVisible
+   437: 00287c9b     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_size
+   438: 00287ca3     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_size
+   439: 0027d04d     6 FUNC    GLOBAL DEFAULT   13 igTextUnformatted
+   440: 0027dcb5    80 FUNC    GLOBAL DEFAULT   13 igSliderInt4
+   441: 0027ed8d     4 FUNC    GLOBAL DEFAULT   13 igMenuItemBool
+   442: 00280dbf     6 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_IsPreview
+   443: 00287ca7     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_size
+   444: 00288291     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_begin_const
+   445: 0027ebb9    92 FUNC    GLOBAL DEFAULT   13 igPlotHistogramFloatPtr
+   446: 00281165   112 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_destroy
+   447: 00289271   172 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_resize
+   448: 002836b7    38 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathStroke
+   449: 00286f51   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_ImVector_ImDrawVertVector
+   450: 0028745d   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_ImVector_ImU32Vector
+   451: 0028852b    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_back
+   452: 00288729    28 FUNC    GLOBAL DEFAULT   13 ImVector_char_swap
+   453: 00286b29   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_destroy
+   454: 00287dd9    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_clear
+   455: 0028dc2b    88 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_erase_unsorted
+   456: 0028f013     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_index_from_ptr
+   457: 0027b4e5    12 FUNC    GLOBAL DEFAULT   13 igGetVersion
+   458: 0027eb29    92 FUNC    GLOBAL DEFAULT   13 igPlotLines
+   459: 00287d55     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_capacity
+   460: 0027b7f1    20 FUNC    GLOBAL DEFAULT   13 igGetWindowHeight
+   461: 00287ce3    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_size_in_bytes
+   462: 002884bd    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_back
+   463: 002884dd    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_back
+   464: 00431824    40 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+   465: 0027d9ab    36 FUNC    GLOBAL DEFAULT   13 igDragScalar
+   466: 00284c41   144 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_ClearFonts
+   467: 002860f9    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMin_nonUDT
+   468: 00286869   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_destroy
+   469: 00288109    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_clear
+   470: 002884e9    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_back
+   471: 0028ef9d    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_index_from_ptr
+   472: 0027d881    88 FUNC    GLOBAL DEFAULT   13 igDragInt2
+   473: 0027f685     4 FUNC    GLOBAL DEFAULT   13 igAcceptDragDropPayload
+   474: 0028828d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_begin_const
+   475: 00288681    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_swap
+   476: 00289bc5   192 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_resizeT
+   477: 0027d8d9    88 FUNC    GLOBAL DEFAULT   13 igDragInt3
+   478: 0028d2cf    42 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_erase
+   479: 002f71e5    36 FUNC    GLOBAL DEFAULT   13 monethook_hook_enable
+   480: 0027d931    88 FUNC    GLOBAL DEFAULT   13 igDragInt4
+   481: 0027e3e5     4 FUNC    GLOBAL DEFAULT   13 igTreeNodeVStr
+   482: 00283bcd     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimReserve
+   483: 00286cf9    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_ImVector_ImVec2
+   484: 00287cbf     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_size
+   485: 0027f6b9    84 FUNC    GLOBAL DEFAULT   13 igPushClipRect
+   486: 00283dc5     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_UpdateClipRect
+   487: 0028a9e1   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_reserve
+   488: 0027ffdd   124 FUNC    GLOBAL DEFAULT   13 igGetKeyPressedAmount
+   489: 00288329    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_end
+   490: 00288429     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_front
+   491: 0028892b    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect__grow_capacity
+   492: 0028d517    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_erase
+   493: 0028d9bd    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_eraseTPtr
+   494: 00432294    40 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE0_NS_13basic_istreamIcS2_EE
+   495: 00288313    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_end
+   496: 00287c07    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_empty
+   497: 0027fb55    20 FUNC    GLOBAL DEFAULT   13 igGetBackgroundDrawList
+   498: 00282c61    88 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddTriangle
+   499: 00283d63    40 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimWriteVtx
+   500: 0027f0f9    32 FUNC    GLOBAL DEFAULT   13 igEndPopup
+   501: 00281061    60 FUNC    GLOBAL DEFAULT   13 ImGuiTextRange_ImGuiTextRange
+   502: 002812f9     4 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_append
+   503: 00288537    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_back
+   504: 0028b955   196 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_push_back
+   505: 0028f003     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_index_from_ptr
+   506: 0027f11d   192 FUNC    GLOBAL DEFAULT   13 igIsPopupOpen
+   507: 00287531   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_ImVector_ImFontAtlasCustomRectVector
+   508: 00287d0d     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_size_in_bytes
+   509: 00288285     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_begin_const
+   510: 0028ba59     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_pop_back
+   511: 0027c7fd     8 FUNC    GLOBAL DEFAULT   13 igPushButtonRepeat
+   512: 0027f3b9     4 FUNC    GLOBAL DEFAULT   13 igBeginTabBar
+   513: 0028ddc3    50 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_erase_unsorted
+   514: 0043185c    40 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE0_NS_13basic_ostreamIcS2_EE
+   515: 0027bac1    20 FUNC    GLOBAL DEFAULT   13 igSetWindowFocus
+   516: 0027cf1d   136 FUNC    GLOBAL DEFAULT   13 igGetIDStr
+   517: 0028efe9     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_index_from_ptr
+   518: 0027f1dd   148 FUNC    GLOBAL DEFAULT   13 igCloseCurrentPopup
+   519: 0027f755    40 FUNC    GLOBAL DEFAULT   13 igSetKeyboardFocusHere
+   520: 00284e81    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesChineseFull
+   521: 0028d70f    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_eraseTPtr
+   522: 0027cbfd    52 FUNC    GLOBAL DEFAULT   13 igGetCursorStartPos
+   523: 00288445     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_front
+   524: 0027b2bd    64 FUNC    GLOBAL DEFAULT   13 ImVec4_ImVec4
+   525: 0027b4f5     4 FUNC    GLOBAL DEFAULT   13 igStyleColorsClassic
+   526: 0027bad5    68 FUNC    GLOBAL DEFAULT   13 igSetWindowFontScale
+   527: 0027dd39    88 FUNC    GLOBAL DEFAULT   13 igVSliderFloat
+   528: 0027ddf1    80 FUNC    GLOBAL DEFAULT   13 igVSliderScalar
+   529: 002867b9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_destroy
+   530: 00288289     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_begin_const
+   531: 0028846d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_front_const
+   532: 0028ef15    34 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_contains
+   533: 00280dc5     6 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_IsDelivery
+   534: 00287c4d    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_empty
+   535: 00288413    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_end_const
+   536: 0028841d     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_front
+   537: 0028b0a9   196 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_push_back
+   538: 0027b3b1    84 FUNC    GLOBAL DEFAULT   13 igDebugCheckVersionAndDataLayout
+   539: 0027b405    16 FUNC    GLOBAL DEFAULT   13 igGetIO
+   540: 0027cd95   356 FUNC    GLOBAL DEFAULT   13 igPushIDRange
+   541: 002804f5   116 FUNC    GLOBAL DEFAULT   13 igSaveIniSettingsToDisk
+   542: 00287be9    10 FUNC    GLOBAL DEFAULT   13 ImVector_float_empty
+   543: 00287d5d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_capacity
+   544: 0028e605   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_insert
+   545: 0027d331     4 FUNC    GLOBAL DEFAULT   13 igBulletTextV
+   546: 00280319   184 FUNC    GLOBAL DEFAULT   13 igGetMouseDragDelta
+   547: 002849bd   308 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFontFromFileTTF
+   548: 002889c7    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx__grow_capacity
+   549: 0028da27    50 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_erase_unsorted
+   550: 0027b399    12 FUNC    GLOBAL DEFAULT   13 igGetCurrentContext
+   551: 0028301d   168 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddImageQuad
+   552: 00288279     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_begin_const
+   553: 0027f3c1     4 FUNC    GLOBAL DEFAULT   13 igBeginTabItem
+   554: 0027fee5    20 FUNC    GLOBAL DEFAULT   13 igGetKeyIndex
+   555: 00280ce9    92 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_ImGuiPayload
+   556: 00287d79     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_capacity
+   557: 00287e61    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_clear
+   558: 0027ca51     4 FUNC    GLOBAL DEFAULT   13 igBeginGroup
+   559: 0028d747    74 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_eraseTPtr
+   560: 0041c55d    12 FUNC    GLOBAL DEFAULT   13 __GetModInfo
+   561: 00281de9     4 FUNC    GLOBAL DEFAULT   13 ImGuiListClipper_Step
+   562: 002859cd    28 FUNC    GLOBAL DEFAULT   13 igGetCursorScreenPos_nonUDT
+   563: 002847e1    52 FUNC    GLOBAL DEFAULT   13 ImFontAtlasCustomRect_destroy
+   564: 00288399    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_end_const
+   565: 0028dbcd    44 FUNC    GLOBAL DEFAULT   13 ImVector_char_erase_unsorted
+   566: 0027e4e5    68 FUNC    GLOBAL DEFAULT   13 igTreeNodeExPtr
+   567: 002858a5    28 FUNC    GLOBAL DEFAULT   13 igGetFontTexUvWhitePixel_nonUDT
+   568: 0028d84b    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_eraseTPtr
+   569: 0028e111   336 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_insert
+   570: 00288251     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_begin
+   571: 0028b16d   208 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_push_back
+   572: 0028d333    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_erase
+   573: 0027f3c5    64 FUNC    GLOBAL DEFAULT   13 igEndTabItem
+   574: 00281341    52 FUNC    GLOBAL DEFAULT   13 ImGuiStoragePair_destroy
+   575: 0028885b    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar__grow_capacity
+   576: 0028931d   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_resize
+   577: 0027e71d    68 FUNC    GLOBAL DEFAULT   13 igSelectable
+   578: 0027f9ed    52 FUNC    GLOBAL DEFAULT   13 igGetItemRectSize
+   579: 00287d8d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_capacity
+   580: 00288641    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_back_const
+   581: 0027c001    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMin
+   582: 0027d619    32 FUNC    GLOBAL DEFAULT   13 igEndCombo
+   583: 0028b489   180 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_push_back
+   584: 0028ba61     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_pop_back
+   585: 0027ea6d   188 FUNC    GLOBAL DEFAULT   13 igListBoxFooter
+   586: 0027fd95     4 FUNC    GLOBAL DEFAULT   13 igEndChildFrame
+   587: 00282639    88 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddRectFilledMultiColor
+   588: 00284405    28 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_AddChar
+   589: 00284e11    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesDefault
+   590: 002877bd   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_ImVector_ImFontPtrVector
+   591: 0028803d    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_clear
+   592: 0027f275     4 FUNC    GLOBAL DEFAULT   13 igNextColumn
+   593: 00282189   228 FUNC    GLOBAL DEFAULT   13 ImColor_HSV
+   594: 00285095   252 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetMouseCursorTexData
+   595: 002871dd   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_ImVector_ImGuiStoragePairVector
+   596: 00287d61     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_capacity
+   597: 00287d95    68 FUNC    GLOBAL DEFAULT   13 ImVector_float_clear
+   598: 0027b4f1     4 FUNC    GLOBAL DEFAULT   13 igStyleColorsDark
+   599: 0027f689    20 FUNC    GLOBAL DEFAULT   13 igEndDragDropTarget
+   600: 0027fd99    88 FUNC    GLOBAL DEFAULT   13 igColorConvertU32ToFloat4
+   601: 00282531    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMin
+   602: 002883a3    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_end_const
+   603: 002823d7     4 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_Merge
+   604: 00284e29    88 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesJapanese
+   605: 0028a46d   144 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_reserve
+   606: 0028d985    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_eraseTPtr
+   607: 0043168c    40 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE0_NS_13basic_istreamIcS2_EE
+   608: 0028834b    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_end
+   609: 00288d41   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_resize
+   610: 0028d489    42 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_erase
+   611: 00432c28     8 OBJECT  WEAK   DEFAULT   15 _ZTINSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   612: 00285a05    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMin_nonUDT
+   613: 0028822d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_begin
+   614: 002883d1    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_end_const
+   615: 0028dd2f    92 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_erase_unsorted
+   616: 0027c7c5    56 FUNC    GLOBAL DEFAULT   13 igPopAllowKeyboardFocus
+   617: 0027d82d    84 FUNC    GLOBAL DEFAULT   13 igDragInt
+   618: 0028d2a5    42 FUNC    GLOBAL DEFAULT   13 ImVector_float_erase
+   619: 0028ed25   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_insert
+   620: 00280d45    52 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_destroy
+   621: 00286a79   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_destroy
+   622: 002885c9    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_back_const
+   623: 0028b8a1   180 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_push_back
+   624: 0027b8d1    48 FUNC    GLOBAL DEFAULT   13 igSetNextWindowContentSize
+   625: 0027f545   188 FUNC    GLOBAL DEFAULT   13 igEndDragDropSource
+   626: 00285671    28 FUNC    GLOBAL DEFAULT   13 igGetWindowPos_nonUDT2
+   627: 00287d91     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_capacity
+   628: 00288221     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_begin
+   629: 00288229     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_begin
+   630: 0028d5d3    56 FUNC    GLOBAL DEFAULT   13 ImVector_float_eraseTPtr
+   631: 002856a9    28 FUNC    GLOBAL DEFAULT   13 igGetWindowSize_nonUDT2
+   632: 0028583d    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMax_nonUDT
+   633: 0028847d     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_front_const
+   634: 00288499     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_front_const
+   635: 0028877d    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_swap
+   636: 0027cef9     4 FUNC    GLOBAL DEFAULT   13 igPushIDPtr
+   637: 00284889    64 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_destroy
+   638: 00287c9f     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_size
+   639: 0028ba89     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_pop_back
+   640: 0027b391     4 FUNC    GLOBAL DEFAULT   13 igCreateContext
+   641: 0027e215    88 FUNC    GLOBAL DEFAULT   13 igColorButton
+   642: 0028074d    52 FUNC    GLOBAL DEFAULT   13 ImGuiStyle_destroy
+   643: 0028869d    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_swap
+   644: 002886d5    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_swap
+   645: 00289509   196 FUNC    GLOBAL DEFAULT   13 ImVector_float_resizeT
+   646: 0028a72d   136 FUNC    GLOBAL DEFAULT   13 ImVector_char_reserve
+   647: 0028ac91   180 FUNC    GLOBAL DEFAULT   13 ImVector_float_push_back
+   648: 0043184c    16 OBJECT  WEAK   DEFAULT   15 _ZTTNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+   649: 0027f119     4 FUNC    GLOBAL DEFAULT   13 igOpenPopupOnItemClick
+   650: 0027f77d     4 FUNC    GLOBAL DEFAULT   13 igIsItemHovered
+   651: 00280411    20 FUNC    GLOBAL DEFAULT   13 igCaptureKeyboardFromApp
+   652: 0028568d    28 FUNC    GLOBAL DEFAULT   13 igGetWindowSize_nonUDT
+   653: 002886f1    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_swap
+   654: 00288993    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd__grow_capacity
+   655: 0027b5e9    24 FUNC    GLOBAL DEFAULT   13 igIsWindowAppearing
+   656: 0027d251     4 FUNC    GLOBAL DEFAULT   13 igTextDisabledV
+   657: 00288409    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_end_const
+   658: 00288449     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_front
+   659: 002835a1   256 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathLineToMergeDuplicate
+   660: 0027d209    72 FUNC    GLOBAL DEFAULT   13 igTextDisabled
+   661: 00281375    76 FUNC    GLOBAL DEFAULT   13 ImGuiStoragePair_ImGuiStoragePairFloat
+   662: 002813c1    64 FUNC    GLOBAL DEFAULT   13 ImGuiStoragePair_ImGuiStoragePairPtr
+   663: 00281db5    52 FUNC    GLOBAL DEFAULT   13 ImGuiListClipper_destroy
+   664: 00287c57    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_empty
+   665: 002884cd    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_back
+   666: 00288e91   160 FUNC    GLOBAL DEFAULT   13 ImVector_char_resize
+   667: 00431884    64 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEEE
+   668: 0027c259    72 FUNC    GLOBAL DEFAULT   13 igPushStyleColor
+   669: 0028bead   508 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_push_front
+   670: 0028ca15   364 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_push_front
+   671: 0027ee9d   196 FUNC    GLOBAL DEFAULT   13 igBeginPopup
+   672: 0027f975    24 FUNC    GLOBAL DEFAULT   13 igIsAnyItemActive
+   673: 00281695   320 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_SetFloat
+   674: 00286829    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_ImVector_ImFontAtlasCustomRect
+   675: 00289961   204 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_resizeT
+   676: 0028ba21     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_pop_back
+   677: 00432258    60 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE0_NS_14basic_iostreamIcS2_EE
+   678: 0027b88d    68 FUNC    GLOBAL DEFAULT   13 igSetNextWindowSizeConstraints
+   679: 0027bc75   308 FUNC    GLOBAL DEFAULT   13 igSetWindowSizeStr
+   680: 0027dbc9    76 FUNC    GLOBAL DEFAULT   13 igSliderInt
+   681: 0027e6e9    52 FUNC    GLOBAL DEFAULT   13 igSetNextItemOpen
+   682: 0027f405     4 FUNC    GLOBAL DEFAULT   13 igSetTabItemClosed
+   683: 00281ded     8 FUNC    GLOBAL DEFAULT   13 ImGuiListClipper_Begin
+   684: 0028835f    10 FUNC    GLOBAL DEFAULT   13 ImVector_float_end_const
+   685: 0027f3bd     4 FUNC    GLOBAL DEFAULT   13 igEndTabBar
+   686: 0027fb91    28 FUNC    GLOBAL DEFAULT   13 igGetStyleColorName
+   687: 002820a9   224 FUNC    GLOBAL DEFAULT   13 ImColor_SetHSV
+   688: 00287ccf     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_size
+   689: 0028f19d   232 FUNC    GLOBAL DEFAULT   13 igColorConvertHSVtoRGB
+   690: 0028825d     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_begin_const
+   691: 00287d65     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_capacity
+   692: 0028821d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_begin
+   693: 00288459     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_front
+   694: 00288799    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_swap
+   695: 0028d903    74 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_eraseTPtr
+   696: 0027b5c5    32 FUNC    GLOBAL DEFAULT   13 igBeginChildID
+   697: 0027c9a5    12 FUNC    GLOBAL DEFAULT   13 igDummy
+   698: 00280b99   116 FUNC    GLOBAL DEFAULT   13 ImGuiIO_destroy
+   699: 00285809    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMin_nonUDT2
+   700: 00281ff9    96 FUNC    GLOBAL DEFAULT   13 ImColor_ImColorFloat
+   701: 00284825   100 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_ImFontAtlas
+   702: 00287c7f    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_empty
+   703: 0028e261   232 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_insert
+   704: 00285027   110 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_CalcCustomRectUV
+   705: 0028824d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_begin
+   706: 0027b6a9   224 FUNC    GLOBAL DEFAULT   13 igIsWindowHovered
+   707: 0027c035    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMax
+   708: 0027f9b5    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMin
+   709: 00281125    64 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_ImGuiTextBuffer
+   710: 00283885   688 FUNC    GLOBAL DEFAULT   13 ImDrawList_CloneOutput
+   711: 00283b3f     8 FUNC    GLOBAL DEFAULT   13 ImDrawList_ChannelsMerge
+   712: 00285489   116 FUNC    GLOBAL DEFAULT   13 ImFont_RenderText
+   713: 00285965    52 FUNC    GLOBAL DEFAULT   13 igGetCursorStartPos_nonUDT
+   714: 00286239   112 FUNC    GLOBAL DEFAULT   13 ImVector_float_destroy
+   715: 00287cdd     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_size_in_bytes
+   716: 0028856d    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_back
+   717: 0028b6c5   268 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_push_back
+   718: 0028c4b5   316 FUNC    GLOBAL DEFAULT   13 ImVector_char_push_front
+   719: 0028dcb5    72 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_erase_unsorted
+   720: 002852a9    20 FUNC    GLOBAL DEFAULT   13 ImFont_GetDebugName
+   721: 002857d5    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMin_nonUDT
+   722: 0027d3cd    56 FUNC    GLOBAL DEFAULT   13 igInvisibleButton
+   723: 00280b59    64 FUNC    GLOBAL DEFAULT   13 ImGuiIO_ImGuiIO
+   724: 00280f51   136 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_Draw
+   725: 0028ac09   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_reserve
+   726: 0027cfa5    32 FUNC    GLOBAL DEFAULT   13 igGetIDRange
+   727: 0027d9f5    80 FUNC    GLOBAL DEFAULT   13 igSliderFloat
+   728: 002805f1   348 FUNC    GLOBAL DEFAULT   13 ImGuiStyle_ImGuiStyle
+   729: 00282543    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMax
+   730: 00284e1d    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesKorean
+   731: 00288081    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_clear
+   732: 002825dd    92 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddRectFilled
+   733: 00288de5   172 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_resize
+   734: 0028ee01   232 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_insert
+   735: 002865a9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_destroy
+   736: 0027df3d   116 FUNC    GLOBAL DEFAULT   13 igInputFloat
+   737: 0027f279    32 FUNC    GLOBAL DEFAULT   13 igGetColumnIndex
+   738: 00287109   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_ImVector_ImGuiTextRangeVector
+   739: 00288333    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_end
+   740: 002883f1    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_end_const
+   741: 00288481     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_front_const
+   742: 00289e3d   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_resizeT
+   743: 002855cd    16 FUNC    GLOBAL DEFAULT   13 ImFont_AddGlyph
+   744: 0028895f    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig__grow_capacity
+   745: 00280fd9   112 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_PassFilter
+   746: 00284cd1     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_Clear
+   747: 00287cc7     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_size
+   748: 002882f3     8 FUNC    GLOBAL DEFAULT   13 ImVector_char_end
+   749: 0028d4b3    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_erase
+   750: 0027b429     4 FUNC    GLOBAL DEFAULT   13 igNewFrame
+   751: 00283731    80 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathArcToFast
+   752: 0028ba49     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_pop_back
+   753: 0028120b    12 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_empty
+   754: 00288271     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_begin_const
+   755: 0027d615     4 FUNC    GLOBAL DEFAULT   13 igBeginCombo
+   756: 002862a9    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_ImVector_ImWchar
+   757: 00288191    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_clear
+   758: 0028ba31     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_pop_back
+   759: 002834d5     6 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathClear
+   760: 0027ed85     4 FUNC    GLOBAL DEFAULT   13 igBeginMenu
+   761: 0027f299    92 FUNC    GLOBAL DEFAULT   13 igGetColumnWidth
+   762: 00284cd9   264 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetTexDataAsAlpha8
+   763: 00288461     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_front_const
+   764: 00288551    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_back
+   765: 0028ba69     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_pop_back
+   766: 0028d60b    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_eraseTPtr
+   767: 0028dc83    50 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_erase_unsorted
+   768: 002858dd    68 FUNC    GLOBAL DEFAULT   13 igGetCursorPos_nonUDT
+   769: 0027c255     4 FUNC    GLOBAL DEFAULT   13 igPushStyleColorU32
+   770: 0027ef65     4 FUNC    GLOBAL DEFAULT   13 igBeginPopupContextWindow
+   771: 00285cd1    84 FUNC    GLOBAL DEFAULT   13 igColorConvertU32ToFloat4_nonUDT2
+   772: 002876e1   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_ImVector_ImFontConfigVector
+   773: 0028d57d    42 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_erase
+   774: 0027b619   144 FUNC    GLOBAL DEFAULT   13 igIsWindowFocused
+   775: 0027d405    56 FUNC    GLOBAL DEFAULT   13 igArrowButton
+   776: 0027e9e1   140 FUNC    GLOBAL DEFAULT   13 igListBoxHeaderInt
+   777: 0028dfe9   296 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_insert
+   778: 0028f2d1    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_UnInit
+   779: 00280141    20 FUNC    GLOBAL DEFAULT   13 igIsMouseReleased
+   780: 00280569     4 FUNC    GLOBAL DEFAULT   13 igSaveIniSettingsToMemory
+   781: 00285d25    20 FUNC    GLOBAL DEFAULT   13 igGetMousePos_nonUDT
+   782: 0028ad45   180 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_push_back
+   783: 0027f781    44 FUNC    GLOBAL DEFAULT   13 igIsItemActive
+   784: 002803fd    20 FUNC    GLOBAL DEFAULT   13 igSetMouseCursor
+   785: 00286709   112 FUNC    GLOBAL DEFAULT   13 ImVector_char_destroy
+   786: 00288225     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_begin
+   787: 0028859d    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_back_const
+   788: 002869c9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_destroy
+   789: 002872b1   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_ImVector_ImDrawChannelVector
+   790: 00286a39    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_ImVector_ImFontPtr
+   791: 002882ab    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_end
+   792: 0028da59    80 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_erase_unsorted
+   793: 0027d335    60 FUNC    GLOBAL DEFAULT   13 igButton
+   794: 00284eed    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesCyrillic
+   795: 00288945    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID__grow_capacity
+   796: 002895cd   192 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_resizeT
+   797: 0028ab81   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_reserve
+   798: 0027e531   104 FUNC    GLOBAL DEFAULT   13 igTreePushStr
+   799: 0027f349    72 FUNC    GLOBAL DEFAULT   13 igGetColumnOffset
+   800: 0027fef9    32 FUNC    GLOBAL DEFAULT   13 igIsKeyDown
+   801: 0028ef59     8 FUNC    GLOBAL DEFAULT   13 ImVector_float_index_from_ptr
+   802: 0027de91    92 FUNC    GLOBAL DEFAULT   13 igInputTextMultiline
+   803: 0027f951    36 FUNC    GLOBAL DEFAULT   13 igIsAnyItemHovered
+   804: 00280d9d    34 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_IsDataType
+   805: 00281219    68 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_clear
+   806: 002823db   132 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_SetCurrentChannel
+   807: 00285add   208 FUNC    GLOBAL DEFAULT   13 igCalcTextSize_nonUDT
+   808: 00285db5   196 FUNC    GLOBAL DEFAULT   13 igGetMouseDragDelta_nonUDT
+   809: 0028eae1   336 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_insert
+   810: 0027ba11   132 FUNC    GLOBAL DEFAULT   13 igSetWindowSizeVec2
+   811: 00281d61    84 FUNC    GLOBAL DEFAULT   13 ImGuiListClipper_ImGuiListClipper
+   812: 00288369    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_end_const
+   813: 002885fb    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_back_const
+   814: 00289d7d   192 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_resizeT
+   815: 0028a0fd   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_resizeT
+   816: 0028ba39     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_pop_back
+   817: 0028ef95     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_index_from_ptr
+   818: 0027c705   116 FUNC    GLOBAL DEFAULT   13 igCalcItemWidth
+   819: 0027f409    88 FUNC    GLOBAL DEFAULT   13 igLogToTTY
+   820: 00285a21    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMin_nonUDT2
+   821: 0027f9d1    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMax
+   822: 002814fd   316 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_SetBool
+   823: 002882d1    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_end
+   824: 00432108    12 OBJECT  WEAK   DEFAULT   15 _ZTINSt6__ndk117bad_function_callE
+   825: 0027d6f9    88 FUNC    GLOBAL DEFAULT   13 igDragFloat2
+   826: 00288241     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_begin
+   827: 0027b92d    24 FUNC    GLOBAL DEFAULT   13 igSetNextWindowFocus
+   828: 0027d751    88 FUNC    GLOBAL DEFAULT   13 igDragFloat3
+   829: 00288875    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert__grow_capacity
+   830: 0027c869   172 FUNC    GLOBAL DEFAULT   13 igSameLine
+   831: 0027cd39    40 FUNC    GLOBAL DEFAULT   13 igGetFrameHeight
+   832: 0027d7a9    88 FUNC    GLOBAL DEFAULT   13 igDragFloat4
+   833: 0027e529     4 FUNC    GLOBAL DEFAULT   13 igTreeNodeExVStr
+   834: 0027f865    28 FUNC    GLOBAL DEFAULT   13 igIsItemEdited
+   835: 00288219     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_begin
+   836: 0027b4dd     4 FUNC    GLOBAL DEFAULT   13 igShowFontSelector
+   837: 0027ec15    50 FUNC    GLOBAL DEFAULT   13 igPlotHistogramFnPtr
+   838: 00287a41   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_ImVector_ImDrawIdxVector
+   839: 00288fd5   172 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_resize
+   840: 0028ba99     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_pop_back
+   841: 0028bbe1   320 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_push_front
+   842: 0027e2a9   180 FUNC    GLOBAL DEFAULT   13 igTreeNodeStr
+   843: 0027f70d    68 FUNC    GLOBAL DEFAULT   13 igPopClipRect
+   844: 00287d51     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_capacity
+   845: 002886b9    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_swap
+   846: 00432230    40 OBJECT  WEAK   DEFAULT   15 _ZTTNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   847: 00280c55    52 FUNC    GLOBAL DEFAULT   13 ImGuiInputTextCallbackData_destroy
+   848: 0027fb29    24 FUNC    GLOBAL DEFAULT   13 igGetTime
+   849: 0028ccc1   508 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_push_front
+   850: 0027b3a5    12 FUNC    GLOBAL DEFAULT   13 igSetCurrentContext
+   851: 0027f0f5     4 FUNC    GLOBAL DEFAULT   13 igBeginPopupModal
+   852: 002803d1    24 FUNC    GLOBAL DEFAULT   13 igResetMouseDragDelta
+   853: 00284321   180 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_Clear
+   854: 002862e9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_destroy
+   855: 0028a69d   144 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_reserve
+   856: 00285241    38 FUNC    GLOBAL DEFAULT   13 ImFont_FindGlyph
+   857: 00287d71     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_capacity
+   858: 00288625    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_back_const
+   859: 0028109d    52 FUNC    GLOBAL DEFAULT   13 ImGuiTextRange_destroy
+   860: 002810d1    64 FUNC    GLOBAL DEFAULT   13 ImGuiTextRange_ImGuiTextRangeStr
+   861: 00284f15   256 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddCustomRectFontGlyph
+   862: 00285e79   184 FUNC    GLOBAL DEFAULT   13 igGetMouseDragDelta_nonUDT2
+   863: 00287cb3     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_size
+   864: 00287d3f     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_size_in_bytes
+   865: 002885ef    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_back_const
+   866: 00289771   292 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_resizeT
+   867: 0027c24d     4 FUNC    GLOBAL DEFAULT   13 igPushFont
+   868: 0028125d   136 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_reserve
+   869: 00281e79    64 FUNC    GLOBAL DEFAULT   13 ImColor_ImColor
+   870: 00286919   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_destroy
+   871: 00286bd9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_destroy
+   872: 0028efb5     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_index_from_ptr
+   873: 000d5bd4    31 OBJECT  WEAK   DEFAULT   12 _ZTSNSt6__ndk117bad_function_callE
+   874: 0027ca9d    44 FUNC    GLOBAL DEFAULT   13 igGetCursorPosX
+   875: 00281401    68 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_Clear
+   876: 00281445    84 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetInt
+   877: 00283e65    24 FUNC    GLOBAL DEFAULT   13 ImDrawData_Clear
+   878: 0027cac9    44 FUNC    GLOBAL DEFAULT   13 igGetCursorPosY
+   879: 0027d1b9    80 FUNC    GLOBAL DEFAULT   13 igTextColoredV
+   880: 0027f8ed   100 FUNC    GLOBAL DEFAULT   13 igIsItemDeactivatedAfterEdit
+   881: 00282059    80 FUNC    GLOBAL DEFAULT   13 ImColor_ImColorVec4
+   882: 0028aa69   144 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_reserve
+   883: 00282dad   136 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddCircleFilled
+   884: 00285871    52 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionMax_nonUDT2
+   885: 002882fb    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_end
+   886: 00289125   168 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_resize
+   887: 002891cd   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_resize
+   888: 0028ddf5    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_erase_unsorted
+   889: 00284ded    30 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_IsBuilt
+   890: 00286989    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_ImVector_ImFontConfig
+   891: 00287d6d     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_capacity
+   892: 00288261     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_begin_const
+   893: 00288809    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_swap
+   894: 00281eb9    52 FUNC    GLOBAL DEFAULT   13 ImColor_destroy
+   895: 0028843d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_front
+   896: 0028850f    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_back
+   897: 00288aa1   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_resize
+   898: 0028a83d   144 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_reserve
+   899: 0027c65d    68 FUNC    GLOBAL DEFAULT   13 igGetColorU32U32
+   900: 00285aa9    52 FUNC    GLOBAL DEFAULT   13 igGetItemRectSize_nonUDT2
+   901: 0028db79    84 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_erase_unsorted
+   902: 00283dc9     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_UpdateTextureID
+   903: 00287c39    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_empty
+   904: 00285655    28 FUNC    GLOBAL DEFAULT   13 igGetWindowPos_nonUDT
+   905: 00287d85     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_capacity
+   906: 0028844d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_front
+   907: 0028d159   332 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_push_front
+   908: 0028efcf     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_index_from_ptr
+   909: 0027eb85    50 FUNC    GLOBAL DEFAULT   13 igPlotLinesFnPtr
+   910: 0027fbad    32 FUNC    GLOBAL DEFAULT   13 igSetStateStorage
+   911: 00283b47   126 FUNC    GLOBAL DEFAULT   13 ImDrawList_ChannelsSetCurrent
+   912: 00285267    36 FUNC    GLOBAL DEFAULT   13 ImFont_FindGlyphNoFallback
+   913: 00280dcd    60 FUNC    GLOBAL DEFAULT   13 ImGuiOnceUponAFrame_ImGuiOnceUponAFrame
+   914: 002823c5    10 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_Clear
+   915: 00287c61    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_empty
+   916: 00288265     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_begin_const
+   917: 002f7209   212 FUNC    GLOBAL DEFAULT   13 monethook_hook_disable
+   918: 002825ad    48 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddRect
+   919: 00285d81    52 FUNC    GLOBAL DEFAULT   13 igGetMousePosOnOpeningCurrentPopup_nonUDT2
+   920: 002889e1    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2__grow_capacity
+   921: 0028eee9    44 FUNC    GLOBAL DEFAULT   13 ImVector_float_contains
+   922: 0027bb19   348 FUNC    GLOBAL DEFAULT   13 igSetWindowPosStr
+   923: 0027d645    76 FUNC    GLOBAL DEFAULT   13 igComboStr
+   924: 0027f69d    28 FUNC    GLOBAL DEFAULT   13 igGetDragDropPayload
+   925: 0027fb7d    20 FUNC    GLOBAL DEFAULT   13 igGetDrawListSharedData
+   926: 00281055    12 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_IsActive
+   927: 00288299     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_begin_const
+   928: 004321f4    60 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   929: 0027b945    28 FUNC    GLOBAL DEFAULT   13 igSetNextWindowBgAlpha
+   930: 00284815    14 FUNC    GLOBAL DEFAULT   13 ImFontAtlasCustomRect_IsPacked
+   931: 00288585    12 FUNC    GLOBAL DEFAULT   13 ImVector_float_back_const
+   932: 004322e4    64 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   933: 0027b2fd    52 FUNC    GLOBAL DEFAULT   13 ImVec4_destroy
+   934: 0027cd61    48 FUNC    GLOBAL DEFAULT   13 igGetFrameHeightWithSpacing
+   935: 0027de41    80 FUNC    GLOBAL DEFAULT   13 igInputText
+   936: 00288435     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_front
+   937: 0027d255    72 FUNC    GLOBAL DEFAULT   13 igTextWrapped
+   938: 00281bed   320 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetVoidPtrRef
+   939: 002823d3     4 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_Split
+   940: 0028dd8b    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_erase_unsorted
+   941: 0028ef69    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_index_from_ptr
+   942: 0027dd05    24 FUNC    GLOBAL DEFAULT   13 igSliderScalar
+   943: 002859e9    28 FUNC    GLOBAL DEFAULT   13 igGetCursorScreenPos_nonUDT2
+   944: 00287c25    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_empty
+   945: 00287cc3     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_size
+   946: 002882c3    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_end
+   947: 00283e7d   576 FUNC    GLOBAL DEFAULT   13 ImDrawData_DeIndexAllBuffers
+   948: 00286c89   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_destroy
+   949: 00286da9   212 FUNC    GLOBAL DEFAULT   13 ImVector_float_ImVector_floatVector
+   950: 00287d21     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_size_in_bytes
+   951: 0027f535     4 FUNC    GLOBAL DEFAULT   13 igLogFinish
+   952: 0027fbe5   160 FUNC    GLOBAL DEFAULT   13 igCalcTextSize
+   953: 0028dcfd    50 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_erase_unsorted
+   954: 002856c5    68 FUNC    GLOBAL DEFAULT   13 igGetContentRegionMax_nonUDT
+   955: 002887d1    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_swap
+   956: 0027b4f9     4 FUNC    GLOBAL DEFAULT   13 igStyleColorsLight
+   957: 0028006d    60 FUNC    GLOBAL DEFAULT   13 igIsAnyMouseDown
+   958: 00280edd   116 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_destroy
+   959: 00285a75    52 FUNC    GLOBAL DEFAULT   13 igGetItemRectSize_nonUDT
+   960: 00288245     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_begin
+   961: 0028826d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_begin_const
+   962: 002885bd    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_back_const
+   963: 0028a7b5   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_reserve
+   964: 0027bda9   216 FUNC    GLOBAL DEFAULT   13 igSetWindowCollapsedStr
+   965: 0027cefd     4 FUNC    GLOBAL DEFAULT   13 igPushIDInt
+   966: 0027deed    80 FUNC    GLOBAL DEFAULT   13 igInputTextWithHint
+   967: 0027e605    40 FUNC    GLOBAL DEFAULT   13 igGetTreeNodeToLabelSpacing
+   968: 0027ef69   396 FUNC    GLOBAL DEFAULT   13 igBeginPopupContextVoid
+   969: 0028611d    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMax_nonUDT
+   970: 00287fb5    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_clear
+   971: 0028ef37    34 FUNC    GLOBAL DEFAULT   13 ImVector_char_contains
+   972: 002852e5   388 FUNC    GLOBAL DEFAULT   13 ImFont_CalcWordWrapPositionA
+   973: 00288545    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_back
+   974: 0027caf5   120 FUNC    GLOBAL DEFAULT   13 igSetCursorPos
+   975: 0027e3e9     4 FUNC    GLOBAL DEFAULT   13 igTreeNodeVPtr
+   976: 002844f1    60 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_AddRanges
+   977: 002889ad    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4__grow_capacity
+   978: 0028d019   320 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_push_front
+   979: 004316ec    40 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE0_NS_13basic_istreamIcS2_EE
+   980: 0027d2e9    72 FUNC    GLOBAL DEFAULT   13 igBulletText
+   981: 0027fb69    20 FUNC    GLOBAL DEFAULT   13 igGetForegroundDrawList
+   982: 002880c5    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_clear
+   983: 00281df5   132 FUNC    GLOBAL DEFAULT   13 ImGuiListClipper_End
+   984: 0028528b    18 FUNC    GLOBAL DEFAULT   13 ImFont_GetCharAdvance
+   985: 0028e349   232 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_insert
+   986: 0027e26d    60 FUNC    GLOBAL DEFAULT   13 igSetColorEditOptions
+   987: 00284de1    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetTexDataAsRGBA32
+   988: 002855c9     4 FUNC    GLOBAL DEFAULT   13 ImFont_GrowIndex
+   989: 00288979    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr__grow_capacity
+   990: 0028d425    42 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_erase
+   991: 0027cb6d    72 FUNC    GLOBAL DEFAULT   13 igSetCursorPosX
+   992: 0027e761    80 FUNC    GLOBAL DEFAULT   13 igSelectableBoolPtr
+   993: 0027fb41    20 FUNC    GLOBAL DEFAULT   13 igGetFrameCount
+   994: 00281301    64 FUNC    GLOBAL DEFAULT   13 ImGuiStoragePair_ImGuiStoragePairInt
+   995: 00283881     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddDrawCmd
+   996: 0027cbb5    72 FUNC    GLOBAL DEFAULT   13 igSetCursorPosY
+   997: 0027e101   120 FUNC    GLOBAL DEFAULT   13 igInputDouble
+   998: 0028149d    94 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetBool
+   999: 00282691   756 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddQuad
+  1000: 00287ced    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_size_in_bytes
+  1001: 00288255     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_begin
+  1002: 0027b44d     4 FUNC    GLOBAL DEFAULT   13 igShowDemoWindow
+  1003: 0027b855    56 FUNC    GLOBAL DEFAULT   13 igSetNextWindowSize
+  1004: 00282555    88 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddLine
+  1005: 0028d4ed    42 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_erase
+  1006: 0027f271     4 FUNC    GLOBAL DEFAULT   13 igColumns
+  1007: 00280059    20 FUNC    GLOBAL DEFAULT   13 igIsMouseDown
+  1008: 00284cd5     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_Build
+  1009: 00285015    18 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetCustomRectByIndex
+  1010: 00287f2d    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_clear
+  1011: 0027fabd   108 FUNC    GLOBAL DEFAULT   13 igIsRectVisibleVec2
+  1012: 002884a1     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_front_const
+  1013: 0027cfc5   136 FUNC    GLOBAL DEFAULT   13 igGetIDPtr
+  1014: 0027ff19   140 FUNC    GLOBAL DEFAULT   13 igIsKeyPressed
+  1015: 0027d691    20 FUNC    GLOBAL DEFAULT   13 igComboFnPtr
+  1016: 0027db35   148 FUNC    GLOBAL DEFAULT   13 igSliderAngle
+  1017: 0028196d   320 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetBoolRef
+  1018: 00285a59    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMax_nonUDT2
+  1019: 0027b7c1    28 FUNC    GLOBAL DEFAULT   13 igGetWindowSize
+  1020: 00283bd1   122 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimRect
+  1021: 0028d3c5    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_erase
+  1022: 0028d643    74 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_eraseTPtr
+  1023: 0027fa21    48 FUNC    GLOBAL DEFAULT   13 igSetItemAllowOverlap
+  1024: 00282cb9    80 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddTriangleFilled
+  1025: 002882db    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_end
+  1026: 0028e539   204 FUNC    GLOBAL DEFAULT   13 ImVector_char_insert
+  1027: 0043167c    16 OBJECT  WEAK   DEFAULT   15 _ZTTNSt6__ndk119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+  1028: 00283b35    10 FUNC    GLOBAL DEFAULT   13 ImDrawList_ChannelsSplit
+  1029: 0028d7c9    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_eraseTPtr
+  1030: 0027cf01    28 FUNC    GLOBAL DEFAULT   13 igPopID
+  1031: 002811e9    24 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_end
+  1032: 00287cd7     6 FUNC    GLOBAL DEFAULT   13 ImVector_float_size_in_bytes
+  1033: 0028adf9   224 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_push_back
+  1034: 0027ba95    44 FUNC    GLOBAL DEFAULT   13 igSetWindowCollapsedBool
+  1035: 00280e09    52 FUNC    GLOBAL DEFAULT   13 ImGuiOnceUponAFrame_destroy
+  1036: 00286c49    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_ImVector_ImDrawIdx
+  1037: 00280cd9     4 FUNC    GLOBAL DEFAULT   13 ImGuiInputTextCallbackData_InsertChars
+  1038: 002811d5    20 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_begin
+  1039: 0028702d   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_ImVector_ImFontGlyphVector
+  1040: 0028760d   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_ImVector_ImTextureIDVector
+  1041: 00283e19    76 FUNC    GLOBAL DEFAULT   13 ImDrawData_destroy
+  1042: 00286b99    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_ImVector_ImVec4
+  1043: 0028831d    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_end
+  1044: 0028b2ed   180 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_push_back
+  1045: 00283bc5     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_Clear
+  1046: 0028796d   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_ImVector_ImVec4Vector
+  1047: 0027bf75    72 FUNC    GLOBAL DEFAULT   13 igGetContentRegionMax
+  1048: 00280459    28 FUNC    GLOBAL DEFAULT   13 igSetClipboardText
+  1049: 00280d79    36 FUNC    GLOBAL DEFAULT   13 ImGuiPayload_Clear
+  1050: 00288269     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_begin_const
+  1051: 0027b42d     4 FUNC    GLOBAL DEFAULT   13 igEndFrame
+  1052: 0027c781    56 FUNC    GLOBAL DEFAULT   13 igPopTextWrapPos
+  1053: 0027d54d    92 FUNC    GLOBAL DEFAULT   13 igCheckboxFlags
+  1054: 0028860b    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_back_const
+  1055: 0028ba19     8 FUNC    GLOBAL DEFAULT   13 ImVector_float_pop_back
+  1056: 0027c83d    44 FUNC    GLOBAL DEFAULT   13 igSeparator
+  1057: 00282461    64 FUNC    GLOBAL DEFAULT   13 ImDrawList_ImDrawList
+  1058: 00288373    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_end_const
+  1059: 0027b7a5    28 FUNC    GLOBAL DEFAULT   13 igGetWindowPos
+  1060: 0028738d   208 FUNC    GLOBAL DEFAULT   13 ImVector_char_ImVector_charVector
+  1061: 00287d4b     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_size_in_bytes
+  1062: 00431654    40 OBJECT  WEAK   DEFAULT   15 _ZTVNSt6__ndk119basic_istringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+  1063: 0027cc4d    80 FUNC    GLOBAL DEFAULT   13 igSetCursorScreenPos
+  1064: 0027dfb1    32 FUNC    GLOBAL DEFAULT   13 igInputFloat2
+  1065: 0027ed31     4 FUNC    GLOBAL DEFAULT   13 igBeginMainMenuBar
+  1066: 002883b9    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_end_const
+  1067: 00288745    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_swap
+  1068: 0027dfd1    32 FUNC    GLOBAL DEFAULT   13 igInputFloat3
+  1069: 002822f1    92 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_ImDrawListSplitter
+  1070: 0027c2f5     8 FUNC    GLOBAL DEFAULT   13 igPushStyleVarFloat
+  1071: 0027dff1    32 FUNC    GLOBAL DEFAULT   13 igInputFloat4
+  1072: 0028f0c9    10 FUNC    GLOBAL DEFAULT   13 igGET_FLT_MAX
+  1073: 00281969     4 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetIntRef
+  1074: 00286141    92 FUNC    GLOBAL DEFAULT   13 ImFont_CalcTextSizeA_nonUDT
+  1075: 002882e5    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_end
+  1076: 0028ba79     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_pop_back
+  1077: 0028e431   264 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_insert
+  1078: 002824f7    34 FUNC    GLOBAL DEFAULT   13 ImDrawList_PushClipRectFullScreen
+  1079: 00285d39    20 FUNC    GLOBAL DEFAULT   13 igGetMousePos_nonUDT2
+  1080: 00288495     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_front_const
+  1081: 00289895   204 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_resizeT
+  1082: 0028345b     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddConvexPolyFilled
+  1083: 0028c8d5   320 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_push_front
+  1084: 00281aad   320 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetFloatRef
+  1085: 002830c5   892 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddImageRounded
+  1086: 002840bd   124 FUNC    GLOBAL DEFAULT   13 ImDrawData_ScaleClipRects
+  1087: 00287d69     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_capacity
+  1088: 0028845d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_front
+  1089: 0028ba51     8 FUNC    GLOBAL DEFAULT   13 ImVector_char_pop_back
+  1090: 00280ac9   144 FUNC    GLOBAL DEFAULT   13 ImGuiIO_ClearInputCharacters
+  1091: 002842b1   112 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_destroy
+  1092: 00284e0b     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_SetTexID
+  1093: 0027b901    44 FUNC    GLOBAL DEFAULT   13 igSetNextWindowCollapsed
+  1094: 0027e1b9    88 FUNC    GLOBAL DEFAULT   13 igColorPicker3
+  1095: 00285a3d    28 FUNC    GLOBAL DEFAULT   13 igGetItemRectMax_nonUDT
+  1096: 00287c89    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_empty
+  1097: 0027e211     4 FUNC    GLOBAL DEFAULT   13 igColorPicker4
+  1098: 0028452d   612 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_BuildRanges
+  1099: 0027c2fd    56 FUNC    GLOBAL DEFAULT   13 igPushStyleVarVec2
+  1100: 0028ba81     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_pop_back
+  1101: 0028e825   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_insert
+  1102: 0027b601    24 FUNC    GLOBAL DEFAULT   13 igIsWindowCollapsed
+  1103: 0027d43d   136 FUNC    GLOBAL DEFAULT   13 igImage
+  1104: 002802e5    52 FUNC    GLOBAL DEFAULT   13 igGetMousePosOnOpeningCurrentPopup
+  1105: 00287cab     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_size
+  1106: 00288491     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_front_const
+  1107: 00282d09   164 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddCircle
+  1108: 0027c3f1    20 FUNC    GLOBAL DEFAULT   13 igGetFont
+  1109: 0027d2a1    68 FUNC    GLOBAL DEFAULT   13 igLabelText
+  1110: 00281111    14 FUNC    GLOBAL DEFAULT   13 ImGuiTextRange_empty
+  1111: 00288281     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_begin_const
+  1112: 0028a35d   136 FUNC    GLOBAL DEFAULT   13 ImVector_float_reserve
+  1113: 0027b435    24 FUNC    GLOBAL DEFAULT   13 igGetDrawData
+  1114: 0028610b    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMin_nonUDT2
+  1115: 00282fb1   108 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddImage
+  1116: 0027c7b9    10 FUNC    GLOBAL DEFAULT   13 igPushAllowKeyboardFocus
+  1117: 00282519    10 FUNC    GLOBAL DEFAULT   13 ImDrawList_PopClipRect
+  1118: 0028ef8d     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_index_from_ptr
+  1119: 0027b26d    80 FUNC    GLOBAL DEFAULT   13 ImVec2_ImVec2Float
+  1120: 002848c9     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFont
+  1121: 00284bb1    14 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFontFromMemoryCompressedTTF
+  1122: 0028529d    10 FUNC    GLOBAL DEFAULT   13 ImFont_IsLoaded
+  1123: 00286359    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_ImVector_ImDrawVert
+  1124: 002884f5    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_back
+  1125: 002887b5    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_swap
+  1126: 00285d4d    52 FUNC    GLOBAL DEFAULT   13 igGetMousePosOnOpeningCurrentPopup_nonUDT
+  1127: 002864f9   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_destroy
+  1128: 0028028d    68 FUNC    GLOBAL DEFAULT   13 igIsMousePosValid
+  1129: 002812fd     4 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_appendfv
+  1130: 00281639    90 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetFloat
+  1131: 0028a615   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_reserve
+  1132: 0027c419    28 FUNC    GLOBAL DEFAULT   13 igGetFontTexUvWhitePixel
+  1133: 00285501   200 FUNC    GLOBAL DEFAULT   13 ImFont_ClearOutputData
+  1134: 00288295     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_begin_const
+  1135: 00288489     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_front_const
+  1136: 0027d055   160 FUNC    GLOBAL DEFAULT   13 igText
+  1137: 002864b9    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_ImVector_ImGuiTextRange
+  1138: 00285c79    88 FUNC    GLOBAL DEFAULT   13 igColorConvertU32ToFloat4_nonUDT
+  1139: 00287891   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_ImVector_ImDrawCmdVector
+  1140: 002881d5    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_clear
+  1141: 004316dc    16 OBJECT  WEAK   DEFAULT   15 _ZTTNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+  1142: 0027cd15    36 FUNC    GLOBAL DEFAULT   13 igGetTextLineHeightWithSpacing
+  1143: 0027edc1    72 FUNC    GLOBAL DEFAULT   13 igSetTooltip
+  1144: 00280c0d    72 FUNC    GLOBAL DEFAULT   13 ImGuiInputTextCallbackData_ImGuiInputTextCallbackData
+  1145: 002858c1    28 FUNC    GLOBAL DEFAULT   13 igGetFontTexUvWhitePixel_nonUDT2
+  1146: 00286569    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_ImVector_ImGuiStoragePair
+  1147: 00288305    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_end
+  1148: 0027b789    28 FUNC    GLOBAL DEFAULT   13 igGetWindowDrawList
+  1149: 00289f19   192 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_resizeT
+  1150: 0027e011   120 FUNC    GLOBAL DEFAULT   13 igInputInt
+  1151: 00283cd5   142 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimQuadUV
+  1152: 0028848d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_front_const
+  1153: 0027b459     4 FUNC    GLOBAL DEFAULT   13 igShowStyleEditor
+  1154: 0027f601   132 FUNC    GLOBAL DEFAULT   13 igBeginDragDropTarget
+  1155: 00282523     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_PushTextureID
+  1156: 00284f11     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddCustomRectRegular
+  1157: 0028cebd   348 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_push_front
+  1158: 0028d5a7    44 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_erase
+  1159: 00288239     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_begin
+  1160: 0027ef61     4 FUNC    GLOBAL DEFAULT   13 igBeginPopupContextItem
+  1161: 002824a1    64 FUNC    GLOBAL DEFAULT   13 ImDrawList_destroy
+  1162: 00282985   732 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddQuadFilled
+  1163: 0027e9a9    56 FUNC    GLOBAL DEFAULT   13 igListBoxHeaderVec2
+  1164: 0028564b     8 FUNC    GLOBAL DEFAULT   13 ImFont_SetFallbackChar
+  1165: 0028d883    72 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_eraseTPtr
+  1166: 0028de31   220 FUNC    GLOBAL DEFAULT   13 ImVector_float_insert
+  1167: 0028efbd    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_index_from_ptr
+  1168: 002824e1    22 FUNC    GLOBAL DEFAULT   13 ImDrawList_PushClipRect
+  1169: 002868d9    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_ImVector_ImTextureID
+  1170: 00287cb7     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_size
+  1171: 00288249     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_begin
+  1172: 00288441     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_front
+  1173: 0028e6e1   324 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_insert
+  1174: 0028111f     4 FUNC    GLOBAL DEFAULT   13 ImGuiTextRange_split
+  1175: 00288439     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_front
+  1176: 002888f7    26 FUNC    GLOBAL DEFAULT   13 ImVector_char__grow_capacity
+  1177: 0027e62d   184 FUNC    GLOBAL DEFAULT   13 igCollapsingHeader
+  1178: 0027f53d     4 FUNC    GLOBAL DEFAULT   13 igBeginDragDropSource
+  1179: 00284421   208 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_AddText
+  1180: 00287c43    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_empty
+  1181: 00288485     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_front_const
+  1182: 0027c405    20 FUNC    GLOBAL DEFAULT   13 igGetFontSize
+  1183: 0027ed35    72 FUNC    GLOBAL DEFAULT   13 igEndMainMenuBar
+  1184: 0027f2f5    84 FUNC    GLOBAL DEFAULT   13 igSetColumnWidth
+  1185: 00280475   124 FUNC    GLOBAL DEFAULT   13 igLoadIniSettingsFromDisk
+  1186: 00287c2f    10 FUNC    GLOBAL DEFAULT   13 ImVector_char_empty
+  1187: 00288341    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_end
+  1188: 0028a955   140 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_reserve
+  1189: 0028b53d   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_push_back
+  1190: 0028d8cb    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_eraseTPtr
+  1191: 0027fc85   212 FUNC    GLOBAL DEFAULT   13 igCalcListClipping
+  1192: 00287d17    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_size_in_bytes
+  1193: 0027b961   176 FUNC    GLOBAL DEFAULT   13 igSetWindowPosVec2
+  1194: 0027e089    40 FUNC    GLOBAL DEFAULT   13 igInputInt2
+  1195: 0028226d    76 FUNC    GLOBAL DEFAULT   13 ImDrawCmd_ImDrawCmd
+  1196: 00284791    80 FUNC    GLOBAL DEFAULT   13 ImFontAtlasCustomRect_ImFontAtlasCustomRect
+  1197: 00288231     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_begin
+  1198: 0028851b    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_back
+  1199: 0028c1f5   332 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_push_front
+  1200: 0027c6e5    32 FUNC    GLOBAL DEFAULT   13 igSetNextItemWidth
+  1201: 0027e0b1    40 FUNC    GLOBAL DEFAULT   13 igInputInt3
+  1202: 0027ee0d   144 FUNC    GLOBAL DEFAULT   13 igOpenPopup
+  1203: 0028b611   180 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_push_back
+  1204: 0028d9f5    50 FUNC    GLOBAL DEFAULT   13 ImVector_float_erase_unsorted
+  1205: 0027e0d9    40 FUNC    GLOBAL DEFAULT   13 igInputInt4
+  1206: 00283dcd    76 FUNC    GLOBAL DEFAULT   13 ImDrawData_ImDrawData
+  1207: 0028574d    68 FUNC    GLOBAL DEFAULT   13 igGetContentRegionAvail_nonUDT
+  1208: 002885ad    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_back_const
+  1209: 00288617    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_back_const
+  1210: 00287c93     4 FUNC    GLOBAL DEFAULT   13 ImVector_float_size
+  1211: 00287d59     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_capacity
+  1212: 0028db3f    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_erase_unsorted
+  1213: 0027ca01    80 FUNC    GLOBAL DEFAULT   13 igUnindent
+  1214: 00281d2d    28 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_SetAllInt
+  1215: 002883db    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_end_const
+  1216: 0028e901   260 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_insert
+  1217: 0028ea05   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_insert
+  1218: 002843e9    28 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_SetBit
+  1219: 0028df0d   220 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_insert
+  1220: 0027e3ed   180 FUNC    GLOBAL DEFAULT   13 igTreeNodeExStr
+  1221: 00285469    32 FUNC    GLOBAL DEFAULT   13 ImFont_RenderChar
+  1222: 00285f31   228 FUNC    GLOBAL DEFAULT   13 ImColor_HSV_nonUDT
+  1223: 0028827d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_begin_const
+  1224: 0028f00b     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_index_from_ptr
+  1225: 0027b415    20 FUNC    GLOBAL DEFAULT   13 igGetStyle
+  1226: 00283781    80 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathBezierCurveTo
+  1227: 002883e7    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_end_const
+  1228: 002884a5    12 FUNC    GLOBAL DEFAULT   13 ImVector_float_back
+  1229: 00288841    26 FUNC    GLOBAL DEFAULT   13 ImVector_float__grow_capacity
+  1230: 0027d0f5   116 FUNC    GLOBAL DEFAULT   13 igTextV
+  1231: 0027f4e9    76 FUNC    GLOBAL DEFAULT   13 igLogToClipboard
+  1232: 00287ff9    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_clear
+  1233: 002804f1     4 FUNC    GLOBAL DEFAULT   13 igLoadIniSettingsFromMemory
+  1234: 00287f71    68 FUNC    GLOBAL DEFAULT   13 ImVector_char_clear
+  1235: 002882a1    10 FUNC    GLOBAL DEFAULT   13 ImVector_float_end
+  1236: 002885e5    10 FUNC    GLOBAL DEFAULT   13 ImVector_char_back_const
+  1237: 002888c3    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair__grow_capacity
+  1238: 0027d2e5     4 FUNC    GLOBAL DEFAULT   13 igLabelTextV
+  1239: 00281d49    24 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_BuildSortByKey
+  1240: 0027b4e1     4 FUNC    GLOBAL DEFAULT   13 igShowUserGuide
+  1241: 0027fa51   108 FUNC    GLOBAL DEFAULT   13 igIsRectVisible
+  1242: 00282ecd   228 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddTextFontPtr
+  1243: 00283441    26 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddPolyline
+  1244: 0028a3e5   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_reserve
+  1245: 002805c1    48 FUNC    GLOBAL DEFAULT   13 igMemFree
+  1246: 00285921    68 FUNC    GLOBAL DEFAULT   13 igGetCursorPos_nonUDT2
+  1247: 0027e599   104 FUNC    GLOBAL DEFAULT   13 igTreePushPtr
+  1248: 0027f7ad    48 FUNC    GLOBAL DEFAULT   13 igIsItemFocused
+  1249: 0028d44f    58 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_erase
+  1250: 0028ef61     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_index_from_ptr
+  1251: 0027da45    80 FUNC    GLOBAL DEFAULT   13 igSliderFloat2
+  1252: 0028a8cd   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_reserve
+  1253: 0028aaf9   136 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_reserve
+  1254: 0028d3ff    38 FUNC    GLOBAL DEFAULT   13 ImVector_char_erase
+  1255: 0027da95    80 FUNC    GLOBAL DEFAULT   13 igSliderFloat3
+  1256: 00287d7d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_capacity
+  1257: 0028968d   228 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_resizeT
+  1258: 0028dbf9    50 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_erase_unsorted
+  1259: 0027c435   280 FUNC    GLOBAL DEFAULT   13 igGetColorU32
+  1260: 0027dae5    80 FUNC    GLOBAL DEFAULT   13 igSliderFloat4
+  1261: 00282e35   152 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddText
+  1262: 002834dd   196 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathLineTo
+  1263: 00284139   132 FUNC    GLOBAL DEFAULT   13 ImFontConfig_ImFontConfig
+  1264: 00286409    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_ImVector_ImFontGlyph
+  1265: 00287d27     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_size_in_bytes
+  1266: 004322bc    40 OBJECT  WEAK   DEFAULT   15 _ZTCNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE8_NS_13basic_ostreamIcS2_EE
+  1267: 0027c915    92 FUNC    GLOBAL DEFAULT   13 igNewLine
+  1268: 00281ef1   124 FUNC    GLOBAL DEFAULT   13 ImColor_ImColorInt
+  1269: 002848cd   240 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFontDefault
+  1270: 0027c54d   272 FUNC    GLOBAL DEFAULT   13 igGetColorU32Vec4
+  1271: 00283829    88 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddCallback
+  1272: 00287d03    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_size_in_bytes
+  1273: 0028d791    56 FUNC    GLOBAL DEFAULT   13 ImVector_char_eraseTPtr
+  1274: 0028daa9    92 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_erase_unsorted
+  1275: 0028efaf     6 FUNC    GLOBAL DEFAULT   13 ImVector_char_index_from_ptr
+  1276: 00280425    20 FUNC    GLOBAL DEFAULT   13 igCaptureMouseFromApp
+  1277: 00280c89    80 FUNC    GLOBAL DEFAULT   13 ImGuiInputTextCallbackData_DeleteChars
+  1278: 0027b331    96 FUNC    GLOBAL DEFAULT   13 ImVec4_ImVec4Float
+  1279: 0027e52d     4 FUNC    GLOBAL DEFAULT   13 igTreeNodeExVPtr
+  1280: 0027e6e5     4 FUNC    GLOBAL DEFAULT   13 igCollapsingHeaderBoolPtr
+  1281: 00280439    32 FUNC    GLOBAL DEFAULT   13 igGetClipboardText
+  1282: 000d7609    66 OBJECT  WEAK   DEFAULT   12 _ZTSNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+  1283: 0027cd91     4 FUNC    GLOBAL DEFAULT   13 igPushIDStr
+  1284: 0027e179    24 FUNC    GLOBAL DEFAULT   13 igInputScalar
+  1285: 00281201    10 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_size
+  1286: 0028612f    18 FUNC    GLOBAL DEFAULT   13 ImDrawList_GetClipRectMax_nonUDT2
+  1287: 00287d35    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_size_in_bytes
+  1288: 0027b5e5     4 FUNC    GLOBAL DEFAULT   13 igEndChild
+  1289: 002841f1   192 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_ImFontGlyphRangesBuilder
+  1290: 0028870d    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_swap
+  1291: 0028b23d   176 FUNC    GLOBAL DEFAULT   13 ImVector_char_push_back
+  1292: 0027e191    28 FUNC    GLOBAL DEFAULT   13 igInputScalarN
+  1293: 0027e3a1    68 FUNC    GLOBAL DEFAULT   13 igTreeNodePtr
+  1294: 0028104d     8 FUNC    GLOBAL DEFAULT   13 ImGuiTextFilter_Clear
+  1295: 00281499     4 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_SetInt
+  1296: 00288911    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32__grow_capacity
+  1297: 0027b45d   128 FUNC    GLOBAL DEFAULT   13 igShowStyleSelector
+  1298: 0027c971    52 FUNC    GLOBAL DEFAULT   13 igSpacing
+  1299: 002801a1   236 FUNC    GLOBAL DEFAULT   13 igIsMouseHoveringRect
+  1300: 00283bc9     4 FUNC    GLOBAL DEFAULT   13 ImDrawList_ClearFreeMemory
+  1301: 00289b0d   184 FUNC    GLOBAL DEFAULT   13 ImVector_char_resizeT
+  1302: 0027b455     4 FUNC    GLOBAL DEFAULT   13 igShowMetricsWindow
+  1303: 0027d989    34 FUNC    GLOBAL DEFAULT   13 igDragIntRange2
+  1304: 0027ffa5    56 FUNC    GLOBAL DEFAULT   13 igIsKeyReleased
+  1305: 0027b4fd     4 FUNC    GLOBAL DEFAULT   13 igBegin
+  1306: 0028182d   316 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_SetVoidPtr
+  1307: 0028888f    26 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph__grow_capacity
+  1308: 0027c6a9    60 FUNC    GLOBAL DEFAULT   13 igPopItemWidth
+  1309: 0027d611     4 FUNC    GLOBAL DEFAULT   13 igBullet
+  1310: 0027dd91    96 FUNC    GLOBAL DEFAULT   13 igVSliderInt
+  1311: 00282527    10 FUNC    GLOBAL DEFAULT   13 ImDrawList_PopTextureID
+  1312: 0028a4fd   144 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_reserve
+  1313: 00285999    52 FUNC    GLOBAL DEFAULT   13 igGetCursorStartPos_nonUDT2
+  1314: 00286ae9    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_ImVector_ImDrawCmd
+  1315: 00288f31   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_resize
+  1316: 0027c251     4 FUNC    GLOBAL DEFAULT   13 igPopFont
+  1317: 00280781   332 FUNC    GLOBAL DEFAULT   13 ImGuiStyle_ScaleAllSizes
+  1318: 002837d1    88 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathRect
+  1319: 00286399   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_destroy
+  1320: 002883b1     8 FUNC    GLOBAL DEFAULT   13 ImVector_char_end_const
+  1321: 00287d45     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_size_in_bytes
+  1322: 002882b5    14 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_end
+  1323: 00289081   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImTextureID_resize
+  1324: 0028eff1    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_index_from_ptr
+  1325: 0028f01d   104 FUNC    GLOBAL DEFAULT   13 igLogText
+  1326: 00280cdd    12 FUNC    GLOBAL DEFAULT   13 ImGuiInputTextCallbackData_HasSelection
+  1327: 0027c1e5    52 FUNC    GLOBAL DEFAULT   13 igSetScrollFromPosX
+  1328: 002817d5    86 FUNC    GLOBAL DEFAULT   13 ImGuiStorage_GetVoidPtr
+  1329: 002822b9    52 FUNC    GLOBAL DEFAULT   13 ImDrawCmd_destroy
+  1330: 0027b431     4 FUNC    GLOBAL DEFAULT   13 igRender
+  1331: 0027c219    52 FUNC    GLOBAL DEFAULT   13 igSetScrollFromPosY
+  1332: 0027c3d9    24 FUNC    GLOBAL DEFAULT   13 igGetStyleColorVec4
+  1333: 0027d9cf    36 FUNC    GLOBAL DEFAULT   13 igDragScalarN
+  1334: 00287ccb     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_size
+  1335: 0027c11d   100 FUNC    GLOBAL DEFAULT   13 igSetScrollHereX
+  1336: 0027c181   100 FUNC    GLOBAL DEFAULT   13 igSetScrollHereY
+  1337: 0027d29d     4 FUNC    GLOBAL DEFAULT   13 igTextWrappedV
+  1338: 0027e7b1    12 FUNC    GLOBAL DEFAULT   13 igListBoxStr_arr
+  1339: 0027ec79    16 FUNC    GLOBAL DEFAULT   13 igValueInt
+  1340: 00287cfd     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_size_in_bytes
+  1341: 00288bf1   172 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_resize
+  1342: 0027f391     8 FUNC    GLOBAL DEFAULT   13 igSetColumnOffset
+  1343: 0027edb9     4 FUNC    GLOBAL DEFAULT   13 igBeginTooltip
+  1344: 0028bd21   396 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_push_front
+  1345: 0028d6d7    56 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_eraseTPtr
+  1346: 0041c421   304 FUNC    GLOBAL DEFAULT   13 JNI_OnLoad
+  1347: 0027d5ad    30 FUNC    GLOBAL DEFAULT   13 igRadioButtonIntPtr
+  1348: 0027ed89     4 FUNC    GLOBAL DEFAULT   13 igEndMenu
+  1349: 0027ed91    40 FUNC    GLOBAL DEFAULT   13 igMenuItemBoolPtr
+  1350: 002843d5    20 FUNC    GLOBAL DEFAULT   13 ImFontGlyphRangesBuilder_GetBit
+  1351: 00287cd3     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_size
+  1352: 00288259     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_begin
+  1353: 00288475     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_front_const
+  1354: 00288561    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_back
+  1355: 0028a291   204 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_resizeT
+  1356: 0028ba91     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_pop_back
+  1357: 0028f0d5   200 FUNC    GLOBAL DEFAULT   13 igColorConvertRGBtoHSV
+  1358: 0027e35d    68 FUNC    GLOBAL DEFAULT   13 igTreeNodeStrStr
+  1359: 002854fd     4 FUNC    GLOBAL DEFAULT   13 ImFont_BuildLookupTable
+  1360: 0028afe5   196 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_push_back
+  1361: 0027c0b5    20 FUNC    GLOBAL DEFAULT   13 igGetScrollMaxX
+  1362: 00288591    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_back_const
+  1363: 00288761    28 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_swap
+  1364: 0027c0c9    20 FUNC    GLOBAL DEFAULT   13 igGetScrollMaxY
+  1365: 0027edbd     4 FUNC    GLOBAL DEFAULT   13 igEndTooltip
+  1366: 002800a9   132 FUNC    GLOBAL DEFAULT   13 igIsMouseClicked
+  1367: 00287b15   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_ImVector_ImVec2Vector
+  1368: 00287caf     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_size
+  1369: 0028c731   420 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_push_front
+  1370: 00287d2f     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_size_in_bytes
+  1371: 0027bfbd    68 FUNC    GLOBAL DEFAULT   13 igGetContentRegionAvail
+  1372: 0027c805    56 FUNC    GLOBAL DEFAULT   13 igPopButtonRepeat
+  1373: 002836a1    22 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathFillConvex
+  1374: 00288579    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_back
+  1375: 00288631    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawCmd_back_const
+  1376: 0041c575   328 FUNC    GLOBAL DEFAULT   13 OnModLoad
+  1377: 002893c1   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_resize
+  1378: 0027d4c5   132 FUNC    GLOBAL DEFAULT   13 igImageButton
+  1379: 0027ee09     4 FUNC    GLOBAL DEFAULT   13 igSetTooltipV
+  1380: 002836dd    84 FUNC    GLOBAL DEFAULT   13 ImDrawList_PathArcTo
+  1381: 00287c97     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_size
+  1382: 0028838f    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_end_const
+  1383: 0027f399    32 FUNC    GLOBAL DEFAULT   13 igGetColumnsCount
+  1384: 00283461   116 FUNC    GLOBAL DEFAULT   13 ImDrawList_AddBezierCurve
+  1385: 00285201    64 FUNC    GLOBAL DEFAULT   13 ImFont_destroy
+  1386: 00287d81     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_capacity
+  1387: 00288505    10 FUNC    GLOBAL DEFAULT   13 ImVector_char_back
+  1388: 0027dd1d    28 FUNC    GLOBAL DEFAULT   13 igSliderScalarN
+  1389: 0027ed7d     4 FUNC    GLOBAL DEFAULT   13 igBeginMenuBar
+  1390: 002861f9    64 FUNC    GLOBAL DEFAULT   13 ImVector_float_ImVector_float
+  1391: 002889fd   164 FUNC    GLOBAL DEFAULT   13 ImVector_float_resize
+  1392: 0027f98d    40 FUNC    GLOBAL DEFAULT   13 igIsAnyItemFocused
+  1393: 00288455     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_front
+  1394: 00288665    28 FUNC    GLOBAL DEFAULT   13 ImVector_float_swap
+  1395: 0028ef7b    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_index_from_ptr
+  1396: 0028efd7    18 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_index_from_ptr
+  1397: 0028012d    20 FUNC    GLOBAL DEFAULT   13 igIsMouseDoubleClicked
+  1398: 0028619d    92 FUNC    GLOBAL DEFAULT   13 ImFont_CalcTextSizeA_nonUDT2
+  1399: 0028ba29     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_pop_back
+  1400: 0028234d   120 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_destroy
+  1401: 00287c75    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_empty
+  1402: 0027b395     4 FUNC    GLOBAL DEFAULT   13 igDestroyContext
+  1403: 0027ec49    48 FUNC    GLOBAL DEFAULT   13 igValueBool
+  1404: 002866c9    64 FUNC    GLOBAL DEFAULT   13 ImVector_char_ImVector_char
+  1405: 00286d39   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_destroy
+  1406: 002884b1    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_back
+  1407: 002885d5    16 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_back_const
+  1408: 0027cd01    20 FUNC    GLOBAL DEFAULT   13 igGetTextLineHeight
+  1409: 002808cd   192 FUNC    GLOBAL DEFAULT   13 ImGuiIO_AddInputCharacter
+  1410: 00284af1   192 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_AddFontFromMemoryTTF
+  1411: 00288355    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_end
+  1412: 0028cb81   320 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontPtr_push_front
+  1413: 0027d5a9     4 FUNC    GLOBAL DEFAULT   13 igRadioButtonBool
+  1414: 0027ed81     4 FUNC    GLOBAL DEFAULT   13 igEndMenuBar
+  1415: 00284bd1   112 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_ClearTexData
+  1416: 00287cf7     6 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_size_in_bytes
+  1417: 0028c5f1   320 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_push_front
+  1418: 0027d639    12 FUNC    GLOBAL DEFAULT   13 igCombo
+  1419: 0027f881    44 FUNC    GLOBAL DEFAULT   13 igIsItemActivated
+  1420: 002823cf     4 FUNC    GLOBAL DEFAULT   13 ImDrawListSplitter_ClearFreeMemory
+  1421: 00288659    12 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_back_const
+  1422: 0027b1fd    60 FUNC    GLOBAL DEFAULT   13 ImVec2_ImVec2
+  1423: 0027f461   136 FUNC    GLOBAL DEFAULT   13 igLogToFile
+  1424: 00283d95    48 FUNC    GLOBAL DEFAULT   13 ImDrawList_PrimVtx
+  1425: 0027d371    92 FUNC    GLOBAL DEFAULT   13 igSmallButton
+  1426: 0027e7bd   492 FUNC    GLOBAL DEFAULT   13 igListBoxFnPtr
+  1427: 0027fdf1   244 FUNC    GLOBAL DEFAULT   13 igColorConvertFloat4ToU32
+  1428: 002802d1    20 FUNC    GLOBAL DEFAULT   13 igGetMousePos
+  1429: 00288275     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_begin_const
+  1430: 00280591    48 FUNC    GLOBAL DEFAULT   13 igMemAlloc
+  1431: 00284bcd     4 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_ClearInputData
+  1432: 00286449   112 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_destroy
+  1433: 00286e7d   212 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_ImVector_ImWcharVector
+  1434: 00288431     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_front
+  1435: 0028a1d1   192 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawIdx_resizeT
+  1436: 0041c569    12 FUNC    GLOBAL DEFAULT   13 __INeedASpecificGame
+  1437: 0027b505   192 FUNC    GLOBAL DEFAULT   13 igBeginChild
+  1438: 0027b805    80 FUNC    GLOBAL DEFAULT   13 igSetNextWindowPos
+  1439: 0027ec89    16 FUNC    GLOBAL DEFAULT   13 igValueUint
+  1440: 0028f085    68 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_appendf
+  1441: 0027b451     4 FUNC    GLOBAL DEFAULT   13 igShowAboutWindow
+  1442: 0027fbcd    24 FUNC    GLOBAL DEFAULT   13 igGetStateStorage
+  1443: 00287c1b    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_empty
+  1444: 0028c341   372 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawChannel_push_front
+  1445: 0028d801    74 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_eraseTPtr
+  1446: 0028f2c5    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImWchar_Init
+  1447: 0027c335   164 FUNC    GLOBAL DEFAULT   13 igPopStyleVar
+  1448: 0027e4a1    68 FUNC    GLOBAL DEFAULT   13 igTreeNodeExStrStr
+  1449: 0028823d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_begin
+  1450: 00288425     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_front
+  1451: 0028842d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_front
+  1452: 0027f7dd    36 FUNC    GLOBAL DEFAULT   13 igIsItemClicked
+  1453: 00288235     4 FUNC    GLOBAL DEFAULT   13 ImVector_char_begin
+  1454: 00288c9d   164 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_resize
+  1455: 0028ba41     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiStoragePair_pop_back
+  1456: 0028ec31   244 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_insert
+  1457: 0027f539     4 FUNC    GLOBAL DEFAULT   13 igLogButtons
+  1458: 002803e9    20 FUNC    GLOBAL DEFAULT   13 igGetMouseCursor
+  1459: 00286779    64 FUNC    GLOBAL DEFAULT   13 ImVector_ImU32_ImVector_ImU32
+  1460: 00287bfd    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImDrawVert_empty
+  1461: 00287c11    10 FUNC    GLOBAL DEFAULT   13 ImVector_ImGuiTextRange_empty
+  1462: 0028ba71     8 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontConfig_pop_back
+  1463: 0027d6a5    84 FUNC    GLOBAL DEFAULT   13 igDragFloat
+  1464: 0027f751     4 FUNC    GLOBAL DEFAULT   13 igSetItemDefaultFocus
+  1465: 0028056d    36 FUNC    GLOBAL DEFAULT   13 igSetAllocatorFunctions
+  1466: 00285bad   204 FUNC    GLOBAL DEFAULT   13 igCalcTextSize_nonUDT2
+  1467: 0028814d    68 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec4_clear
+  1468: 0028b3a1   232 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontAtlasCustomRect_push_back
+  1469: 0027b239    52 FUNC    GLOBAL DEFAULT   13 ImVec2_destroy
+  1470: 0028829d     4 FUNC    GLOBAL DEFAULT   13 ImVector_ImVec2_begin_const
+  1471: 0028d68d    74 FUNC    GLOBAL DEFAULT   13 ImVector_ImFontGlyph_eraseTPtr
+  1472: 0027c069    36 FUNC    GLOBAL DEFAULT   13 igGetWindowContentRegionWidth
+  1473: 0027d549     4 FUNC    GLOBAL DEFAULT   13 igCheckbox
+  1474: 0028baa1   320 FUNC    GLOBAL DEFAULT   13 ImVector_float_push_front
+  1475: 0027e1ad     8 FUNC    GLOBAL DEFAULT   13 igColorEdit3
+  1476: 0028098d   316 FUNC    GLOBAL DEFAULT   13 ImGuiIO_AddInputCharactersUTF8
+  1477: 002812e5    20 FUNC    GLOBAL DEFAULT   13 ImGuiTextBuffer_c_str
+  1478: 00284f05    12 FUNC    GLOBAL DEFAULT   13 ImFontAtlas_GetGlyphRangesVietnamese

@@ -1,0 +1,99 @@
+There are 27 section headers, starting at offset 0x23ac14:
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .note.android.ident NOTE            00000154 000154 000098 00   A  0   0  4
+  [ 2] .note.gnu.build-id NOTE            000001ec 0001ec 000024 00   A  0   0  4
+  [ 3] .dynsym           DYNSYM          00000210 000210 00cae0 10   A  8   1  4
+  [ 4] .gnu.version      VERSYM          0000ccf0 00ccf0 00195c 02   A  3   0  2
+  [ 5] .gnu.version_r    VERNEED         0000e64c 00e64c 000060 00   A  8   3  4
+  [ 6] .gnu.hash         GNU_HASH        0000e6ac 00e6ac 005b54 00   A  3   0  4
+  [ 7] .hash             HASH            00014200 014200 006578 04   A  3   0  4
+  [ 8] .dynstr           STRTAB          0001a778 01a778 024ff4 00   A  0   0  1
+  [ 9] .rel.dyn          REL             0003f76c 03f76c 012650 08   A  3   0  4
+  [10] .ARM.exidx        ARM_EXIDX       00051dbc 051dbc 00ef68 00  AL 14   0  4
+  [11] .rel.plt          REL             00060d24 060d24 0025a8 08  AI  3  21  4
+  [12] .ARM.extab        PROGBITS        000632cc 0632cc 01f4b8 00   A  0   0  4
+  [13] .rodata           PROGBITS        00082790 082790 057c68 00 AMS  0   0 16
+  [14] .text             PROGBITS        000da3f8 0da3f8 14a5d8 00  AX  0   0  8
+  [15] .plt              PROGBITS        002249d0 2249d0 004b70 00  AX  0   0 16
+  [16] .data.rel.ro      PROGBITS        0022a540 229540 00a1d4 00  WA  0   0 16
+  [17] .fini_array       FINI_ARRAY      00234714 233714 00000c 00  WA  0   0  4
+  [18] .init_array       INIT_ARRAY      00234720 233720 00010c 00  WA  0   0  4
+  [19] .dynamic          DYNAMIC         0023482c 23382c 000100 08  WA  8   0  4
+  [20] .got              PROGBITS        0023492c 23392c 0008f8 00  WA  0   0  4
+  [21] .got.plt          PROGBITS        00235224 234224 0012e0 00  WA  0   0  4
+  [22] .data             PROGBITS        00237508 235508 0055b8 00  WA  0   0  8
+  [23] .bss              NOBITS          0023cac0 23aac0 1476d5 00  WA  0   0 16
+  [24] .ARM.attributes   ARM_ATTRIBUTES  00000000 23aac0 00003c 00      0   0  1
+  [25] .shstrtab         STRTAB          00000000 23aafc 000104 00      0   0  1
+  [26] .gnu_debuglink    PROGBITS        00000000 23ac00 000014 00      0   0  4
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  PHDR           0x000034 0x00000034 0x00000034 0x00120 0x00120 R   0x4
+  LOAD           0x000000 0x00000000 0x00000000 0x229540 0x229540 R E 0x1000
+  LOAD           0x229540 0x0022a540 0x0022a540 0x0bfc4 0x0bfc4 RW  0x1000
+  LOAD           0x235508 0x00237508 0x00237508 0x055b8 0x14cc8d RW  0x1000
+  DYNAMIC        0x23382c 0x0023482c 0x0023482c 0x00100 0x00100 RW  0x4
+  GNU_RELRO      0x229540 0x0022a540 0x0022a540 0x0bfc4 0x0cac0 R   0x1
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0
+  NOTE           0x000154 0x00000154 0x00000154 0x000bc 0x000bc R   0x4
+  EXIDX          0x051dbc 0x00051dbc 0x00051dbc 0x0ef68 0x0ef68 R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .note.gnu.build-id .dynsym .gnu.version .gnu.version_r .gnu.hash .hash .dynstr .rel.dyn .ARM.exidx .rel.plt .ARM.extab .rodata .text .plt 
+   02     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt 
+   03     .data .bss 
+   04     .dynamic 
+   05     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt 
+   06     
+   07     .note.android.ident .note.gnu.build-id 
+   08     .ARM.exidx 
+
+Dynamic section at offset 0x23382c contains 32 entries:
+  Tag        Type                         Name/Value
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [libGLESv2.so]
+ 0x00000001 (NEEDED)                     Shared library: [libz.so]
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libandroid.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x0000000e (SONAME)                     Library soname: [libsamp.so]
+ 0x0000001e (FLAGS)                      BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x00000011 (REL)                        0x3f76c
+ 0x00000012 (RELSZ)                      75344 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffa (RELCOUNT)                   6520
+ 0x00000017 (JMPREL)                     0x60d24
+ 0x00000002 (PLTRELSZ)                   9640 (bytes)
+ 0x00000003 (PLTGOT)                     0x235224
+ 0x00000014 (PLTREL)                     REL
+ 0x00000006 (SYMTAB)                     0x210
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0x1a778
+ 0x0000000a (STRSZ)                      151540 (bytes)
+ 0x6ffffef5 (GNU_HASH)                   0xe6ac
+ 0x00000004 (HASH)                       0x14200
+ 0x00000019 (INIT_ARRAY)                 0x234720
+ 0x0000001b (INIT_ARRAYSZ)               268 (bytes)
+ 0x0000001a (FINI_ARRAY)                 0x234714
+ 0x0000001c (FINI_ARRAYSZ)               12 (bytes)
+ 0x6ffffff0 (VERSYM)                     0xccf0
+ 0x6ffffffe (VERNEED)                    0xe64c
+ 0x6fffffff (VERNEEDNUM)                 3
+ 0x00000000 (NULL)                       0x0

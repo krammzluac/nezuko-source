@@ -1,0 +1,2091 @@
+Android
+4479499
+__cxa_finalize
+libc.so
+libbass.so
+__cxa_atexit
+malloc
+__aeabi_memclr
+__aeabi_memcpy
+getpriority
+setpriority
+pthread_create
+pthread_detach
+pthread_join
+pthread_mutexattr_init
+pthread_mutexattr_settype
+pthread_mutex_init
+pthread_mutexattr_destroy
+pthread_mutex_destroy
+pthread_mutex_lock
+pthread_mutex_unlock
+pthread_mutex_trylock
+pthread_rwlock_init
+pthread_rwlock_destroy
+pthread_rwlock_wrlock
+pthread_rwlock_unlock
+pthread_rwlock_rdlock
+pthread_cond_init
+pthread_cond_broadcast
+usleep
+pthread_cond_destroy
+pthread_cond_signal
+clock_gettime
+pthread_cond_timedwait_monotonic_np
+pthread_cond_wait
+mlock
+munlock
+strdup
+strstr
+strpbrk
+strchr
+strcasecmp
+strrchr
+strlen
+sprintf
+strcat
+getaddrinfo
+fcntl
+strncasecmp
+socket
+connect
+select
+dlopen
+libdl.so
+dlsym
+dlclose
+memcmp
+realloc
+freeaddrinfo
+__errno
+snprintf
+strtoull
+sscanf
+close
+shutdown
+setsockopt
+__aeabi_memclr8
+__system_property_get
+strtoul
+SL_IID_ANDROIDCONFIGURATION
+SL_IID_ANDROIDSIMPLEBUFFERQUEUE
+SL_IID_VOLUME
+SL_IID_PLAY
+pthread_setspecific
+libm.so
+ceilf
+__aeabi_memclr4
+strcmp
+SL_IID_RECORD
+munmap
+__aeabi_memmove
+BASS_ChannelSetSync
+Java_com_un4seen_bass_BASS_BASS_1SetConfig
+BASS_SetConfig
+Java_com_un4seen_bass_BASS_BASS_1GetConfig
+BASS_GetConfig
+Java_com_un4seen_bass_BASS_BASS_1SetConfigPtr
+BASS_SetConfigPtr
+Java_com_un4seen_bass_BASS_BASS_1GetConfigPtr
+BASS_GetConfigPtr
+Java_com_un4seen_bass_BASS_BASS_1GetVersion
+BASS_GetVersion
+Java_com_un4seen_bass_BASS_BASS_1ErrorGetCode
+BASS_ErrorGetCode
+Java_com_un4seen_bass_BASS_BASS_1GetDeviceInfo
+BASS_GetDeviceInfo
+Java_com_un4seen_bass_BASS_BASS_1Init
+BASS_Init
+BASS_Start
+Java_com_un4seen_bass_BASS_BASS_1SetDevice
+BASS_SetDevice
+Java_com_un4seen_bass_BASS_BASS_1GetDevice
+BASS_GetDevice
+Java_com_un4seen_bass_BASS_BASS_1Free
+BASS_Free
+Java_com_un4seen_bass_BASS_BASS_1GetInfo
+BASS_GetInfo
+Java_com_un4seen_bass_BASS_BASS_1Update
+BASS_Update
+gettid
+Java_com_un4seen_bass_BASS_BASS_1GetCPU
+BASS_GetCPU
+Java_com_un4seen_bass_BASS_BASS_1Start
+Java_com_un4seen_bass_BASS_BASS_1Stop
+BASS_Stop
+Java_com_un4seen_bass_BASS_BASS_1Pause
+BASS_Pause
+Java_com_un4seen_bass_BASS_BASS_1IsStarted
+BASS_IsStarted
+Java_com_un4seen_bass_BASS_BASS_1SetVolume
+BASS_SetVolume
+Java_com_un4seen_bass_BASS_BASS_1GetVolume
+BASS_GetVolume
+Java_com_un4seen_bass_BASS_BASS_1PluginLoad
+BASS_PluginLoad
+Java_com_un4seen_bass_BASS_BASS_1PluginFree
+BASS_PluginFree
+Java_com_un4seen_bass_BASS_BASS_1PluginEnable
+BASS_PluginEnable
+Java_com_un4seen_bass_BASS_BASS_1PluginGetInfo
+BASS_PluginGetInfo
+Java_com_un4seen_bass_BASS_BASS_1Set3DFactors
+BASS_Set3DFactors
+Java_com_un4seen_bass_BASS_BASS_1Get3DFactors
+BASS_Get3DFactors
+Java_com_un4seen_bass_BASS_BASS_1Set3DPosition
+BASS_Set3DPosition
+Java_com_un4seen_bass_BASS_BASS_1Get3DPosition
+BASS_Get3DPosition
+Java_com_un4seen_bass_BASS_BASS_1Apply3D
+BASS_Apply3D
+Java_com_un4seen_bass_BASS_BASS_1SampleLoad
+BASS_SampleLoad
+BASS_StreamCreateFile
+BASS_ChannelGetLength
+abort
+BASS_SampleFree
+Java_com_un4seen_bass_BASS_BASS_1SampleCreate
+BASS_SampleCreate
+Java_com_un4seen_bass_BASS_BASS_1SampleFree
+Java_com_un4seen_bass_BASS_BASS_1SampleSetData
+BASS_SampleSetData
+Java_com_un4seen_bass_BASS_BASS_1SampleGetData
+BASS_SampleGetData
+Java_com_un4seen_bass_BASS_BASS_1SampleGetInfo
+BASS_SampleGetInfo
+__aeabi_memcpy4
+Java_com_un4seen_bass_BASS_BASS_1SampleSetInfo
+BASS_SampleSetInfo
+Java_com_un4seen_bass_BASS_BASS_1SampleGetChannel
+BASS_SampleGetChannel
+Java_com_un4seen_bass_BASS_BASS_1SampleGetChannels
+BASS_SampleGetChannels
+Java_com_un4seen_bass_BASS_BASS_1SampleStop
+BASS_SampleStop
+Java_com_un4seen_bass_BASS_BASS_1MusicLoad
+BASS_MusicLoad
+BASS_ChannelFlags
+Java_com_un4seen_bass_BASS_BASS_1MusicFree
+BASS_MusicFree
+Java_com_un4seen_bass_BASS_BASS_1StreamCreate
+BASS_StreamCreate
+Java_com_un4seen_bass_BASS_BASS_1StreamCreateConst
+Java_com_un4seen_bass_BASS_BASS_1StreamCreateFile
+Java_com_un4seen_bass_BASS_BASS_1StreamCreateURL
+BASS_StreamCreateURL
+Java_com_un4seen_bass_BASS_BASS_1StreamCreateFileUser
+BASS_StreamCreateFileUser
+Java_com_un4seen_bass_BASS_BASS_1StreamFree
+BASS_StreamFree
+Java_com_un4seen_bass_BASS_BASS_1StreamGetFilePosition
+BASS_StreamGetFilePosition
+Java_com_un4seen_bass_BASS_BASS_1StreamPutData
+BASS_StreamPutData
+Java_com_un4seen_bass_BASS_BASS_1StreamPutFileData
+BASS_StreamPutFileData
+Java_com_un4seen_bass_BASS_BASS_1RecordGetDeviceInfo
+BASS_RecordGetDeviceInfo
+Java_com_un4seen_bass_BASS_BASS_1RecordInit
+BASS_RecordInit
+Java_com_un4seen_bass_BASS_BASS_1RecordSetDevice
+BASS_RecordSetDevice
+Java_com_un4seen_bass_BASS_BASS_1RecordGetDevice
+BASS_RecordGetDevice
+Java_com_un4seen_bass_BASS_BASS_1RecordFree
+BASS_RecordFree
+Java_com_un4seen_bass_BASS_BASS_1RecordGetInfo
+BASS_RecordGetInfo
+Java_com_un4seen_bass_BASS_BASS_1RecordGetInputName
+Java_com_un4seen_bass_BASS_BASS_1RecordSetInput
+BASS_RecordSetInput
+Java_com_un4seen_bass_BASS_BASS_1RecordGetInput
+BASS_RecordGetInput
+Java_com_un4seen_bass_BASS_BASS_1RecordStart
+BASS_RecordStart
+Java_com_un4seen_bass_BASS_BASS_1ChannelBytes2Seconds
+BASS_ChannelBytes2Seconds
+Java_com_un4seen_bass_BASS_BASS_1ChannelSeconds2Bytes
+BASS_ChannelSeconds2Bytes
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetDevice
+BASS_ChannelGetDevice
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetDevice
+BASS_ChannelSetDevice
+Java_com_un4seen_bass_BASS_BASS_1ChannelIsActive
+BASS_ChannelIsActive
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetInfo
+BASS_ChannelGetInfo
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetTags
+BASS_ChannelGetTags
+Java_com_un4seen_bass_BASS_BASS_1ChannelFlags
+Java_com_un4seen_bass_BASS_BASS_1ChannelUpdate
+BASS_ChannelUpdate
+Java_com_un4seen_bass_BASS_BASS_1ChannelLock
+BASS_ChannelLock
+Java_com_un4seen_bass_BASS_BASS_1ChannelFree
+BASS_ChannelFree
+Java_com_un4seen_bass_BASS_BASS_1ChannelPlay
+BASS_ChannelPlay
+Java_com_un4seen_bass_BASS_BASS_1ChannelStop
+BASS_ChannelStop
+Java_com_un4seen_bass_BASS_BASS_1ChannelPause
+BASS_ChannelPause
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetAttribute
+BASS_ChannelSetAttribute
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetAttribute
+BASS_ChannelGetAttribute
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetAttributeEx
+BASS_ChannelSetAttributeEx
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetAttributeEx
+BASS_ChannelGetAttributeEx
+Java_com_un4seen_bass_BASS_BASS_1ChannelSlideAttribute
+BASS_ChannelSlideAttribute
+log10
+Java_com_un4seen_bass_BASS_BASS_1ChannelIsSliding
+BASS_ChannelIsSliding
+Java_com_un4seen_bass_BASS_BASS_1ChannelSet3DAttributes
+BASS_ChannelSet3DAttributes
+Java_com_un4seen_bass_BASS_BASS_1ChannelGet3DAttributes
+BASS_ChannelGet3DAttributes
+Java_com_un4seen_bass_BASS_BASS_1ChannelSet3DPosition
+BASS_ChannelSet3DPosition
+Java_com_un4seen_bass_BASS_BASS_1ChannelGet3DPosition
+BASS_ChannelGet3DPosition
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetLength
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetPosition
+BASS_ChannelSetPosition
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetPosition
+BASS_ChannelGetPosition
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetLevel
+BASS_ChannelGetLevel
+BASS_ChannelGetLevelEx
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetLevelEx
+BASS_ChannelGetData
+Java_com_un4seen_bass_BASS_BASS_1ChannelGetData
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetSync
+Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveSync
+BASS_ChannelRemoveSync
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetDSP
+BASS_ChannelSetDSP
+Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveDSP
+BASS_ChannelRemoveDSP
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetLink
+BASS_ChannelSetLink
+Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveLink
+BASS_ChannelRemoveLink
+Java_com_un4seen_bass_BASS_BASS_1ChannelSetFX
+BASS_ChannelSetFX
+Java_com_un4seen_bass_BASS_BASS_1ChannelRemoveFX
+BASS_ChannelRemoveFX
+Java_com_un4seen_bass_BASS_BASS_1FXSetParameters
+Java_com_un4seen_bass_BASS_BASS_1FXGetParameters
+Java_com_un4seen_bass_BASS_BASS_1FXReset
+BASS_FXReset
+Java_com_un4seen_bass_BASS_BASS_1FXSetPriority
+BASS_FXSetPriority
+JNI_OnLoad
+pthread_key_create
+readlink
+AAssetManager_fromJava
+AAssetManager_open
+AAsset_openFileDescriptor
+AAsset_close
+strtoll
+__aeabi_memset
+acosf
+slCreateEngine
+SL_IID_ENGINE
+fopen
+fgets
+fclose
+strncmp
+BASS_RecordGetInputName
+__aeabi_memmove4
+BASS_FXSetParameters
+BASS_FXGetParameters
+pthread_getspecific
+fstat
+lseek64
+strcpy
+__aeabi_memcpy8
+pthread_key_delete
+_ZN6config6logvolE
+_ZN6config6logpanE
+_ZN6config8floatdspE
+_ZN6config9pausestopE
+_ZN6config13sample1handleE
+_ZN6config6bufferE
+_ZN6config9recbufferE
+_ZN6config12updateperiodE
+_ZN6config13updatethreadsE
+_ZN6config10devnonstopE
+_ZN6config10devtimeoutE
+_ZN6config13mp3ignorewaveE
+_ZN6config9mp3errorsE
+_ZN6config10mp3oldgapsE
+_ZN6config10oggprescanE
+_ZN6config7defsrcqE
+_ZN6config10samdefsrcqE
+_ZN6config7gvolmodE
+_ZN6config7gvolsamE
+_ZN6config7gvolstrE
+_ZN6config5alg3dE
+_ZN6config9netbufferE
+_ZN6config10nettimeoutE
+_ZN6config14netreadtimeoutE
+_ZN6config9netprebufE
+_ZN6config11netplaylistE
+_ZN6config12netlistdepthE
+_ZN6config7netseekE
+_ZN6config11netrestrateE
+_ZN6config10netpassiveE
+_ZN6config13netprebufwaitE
+_ZN6config7netmetaE
+_ZN6config8netagentE
+_ZN6config8netproxyE
+_ZN6config10modvirtualE
+_ZN6config11modloadprocE
+_ZN6config9devbufferE
+_ZN6config9devperiodE
+_ZN6config6aaudioE
+_ZN6config9sessionidE
+_ZN6config5noamcE
+_ZN6config10aacprescanE
+AAudio_createStreamBuilder
+AAudioStreamBuilder_delete
+AAudioStreamBuilder_openStream
+AAudioStreamBuilder_setBufferCapacityInFrames
+AAudioStreamBuilder_setDataCallback
+AAudioStreamBuilder_setErrorCallback
+AAudioStreamBuilder_setFramesPerDataCallback
+AAudioStreamBuilder_setPerformanceMode
+AAudioStreamBuilder_setSampleRate
+AAudioStreamBuilder_setSessionId
+AAudioStreamBuilder_setUsage
+AAudioStream_close
+AAudioStream_getBufferSizeInFrames
+AAudioStream_getChannelCount
+AAudioStream_getFormat
+AAudioStream_getFramesPerBurst
+AAudioStream_getPerformanceMode
+AAudioStream_getSampleRate
+AAudioStream_requestStart
+AAudioStream_requestStop
+AAudioStream_setBufferSizeInFrames
+AAudioStream_waitForStateChange
+_AMediaCodec_createDecoderByType
+_AMediaCodec_delete
+_AMediaCodec_configure
+_AMediaCodec_start
+_AMediaCodec_flush
+_AMediaCodec_getInputBuffer
+_AMediaCodec_getOutputBuffer
+_AMediaCodec_dequeueInputBuffer
+_AMediaCodec_queueInputBuffer
+_AMediaCodec_dequeueOutputBuffer
+_AMediaCodec_getOutputFormat
+_AMediaCodec_releaseOutputBuffer
+_AMediaCodec_getName
+_AMediaCodec_releaseName
+_AMediaExtractor_new
+_AMediaExtractor_delete
+_AMediaExtractor_setDataSourceFd
+_AMediaExtractor_setDataSource
+_AMediaExtractor_setDataSourceCustom
+_AMediaExtractor_getTrackCount
+_AMediaExtractor_getTrackFormat
+_AMediaExtractor_selectTrack
+_AMediaExtractor_readSampleData
+_AMediaExtractor_getSampleTime
+_AMediaExtractor_advance
+_AMediaExtractor_seekTo
+_AMediaDataSource_new
+_AMediaDataSource_delete
+_AMediaDataSource_setGetSize
+_AMediaDataSource_setReadAt
+_AMediaDataSource_setUserdata
+_AMediaFormat_new
+_AMediaFormat_delete
+_AMediaFormat_getInt32
+_AMediaFormat_getInt64
+_AMediaFormat_getString
+_AMediaFormat_setInt32
+_AMediaFormat_setString
+_AMediaFormat_setBuffer
+AMEDIAFORMAT_KEY_CHANNEL_COUNT
+AMEDIAFORMAT_KEY_DURATION
+AMEDIAFORMAT_KEY_MIME
+AMEDIAFORMAT_KEY_IS_ADTS
+AMEDIAFORMAT_KEY_SAMPLE_RATE
+_ZN6config6verifyE
+jnifuncs
+memcpy
+lrand48
+memalign
+memchr
+__aeabi_memmove8
+calloc
+floor
+qsort
+ldexp
+__bss_start
+raise
+_edata
+__gnu_Unwind_Find_exidx
+__cxa_begin_cleanup
+__cxa_type_match
+__cxa_call_unexpected
+libOpenSLES.so
+libandroid.so
+(F1F"F
+=F2F@F
+FHFnF
+DT(F!F
+b(F@!
+F(F:!5c
+aph1b#!
+ F3kJFyD
+F F*FyD
+ish0k
+ish0k
+F F*FyD
+xDEh(x
+ F*FyD
+FzD F
+FHF!F
+!*F[F
+(yDHc
+(yDHb
+(yDHd
+zDyDPaO
+(yDHe
+`F|D`m
+PDAF*F
+DHFAFO
+tzD F
+!F"FO
+{D FzD
+HF!F"FO
+azD FCF
+HF!F"FO
+tyD F
+HF!F"FO
+|I|HyDxD
+https
+libbass_ssl.so
+libssl.so
+libboringssl.so
+SSL_CTX_new
+SSL_connect
+SSL_ctrl
+SSL_free
+SSL_get_error
+SSL_new
+SSL_peek
+SSL_read
+SSL_set_fd
+SSL_shutdown
+IyDIl
+`h&`(
+0F!F*F
+F0F9F
+0F)F"F
+HF)F"F
+%DHF)F:F
+a F9F2F
+(yDHc
+I FyD
+I FyD
+I FyD
+(yDHd
+I FyD
+I FyD
+I FyD
+{I FyD
+xI FyD
+uI FyD
+(yDHfi
+rI FyD
+oI FyD
+lI FyD
+iI FyD
+(yDHgA
+fI FyD
+cI FyD
+`I FyD
+(yDH`#
+]I FyD
+\M\I}DyD(e F
+lFhe F\!
+WH!FxD
+libaaudio.so
+AAudio_createStreamBuilder
+AAudioStreamBuilder_delete
+AAudioStreamBuilder_openStream
+AAudioStreamBuilder_setDataCallback
+iyD0F
+zqpC-
+JzDRmj
+HxD@m
+(D1F-
+D~Dbd}D
+iyDHF
+@D)F-
+xChI#iyD
+]HaoxD
+aoBmHF
+_IbhxDyD
+6I(hyD	h
+@ HC*
+androidPlaybackStreamType
+"|D i
+F`HxD
+F hYNY
+p~D F2F
+ h)F2F
+PJ)FCF
+pzD F
+Dxg h
+ h)FCF
+ h)FCF
+ h)FCF
+p{D F
+GCIyD
+(IIIIII)V
+(IIIIIII)V
+getMinBufferSize
+(III)I
+getNativeOutputSampleRate
+getState
+pause
+release
+setStereoVolume
+(FF)I
+write
+([SII)I
+setVolume
+ hAl F
+FsHxD
+pHxDBmJ
+GjHxD
+GgJhIzD
+G k1(	
+yDJkiF
+HD9F,
+G,I"F+l
+GjkiF
+}D&m e)n
+L0F|D
+hl9F,
+ F9F2F
+kjlQC
+k*oQC
+(F!F:F
+F}HxD
+#HC)h
+(h9FBF
+@0HC2I
+l#JaoXCzD
+java/nio/Buffer
+position
+F F1FJF
+HaoxD
+HaoxDBo0F
+HaoxD
+JaozD
+*I myDIo
+(HxD?
+ `b n
+HaoxD
+/H/MxD
+%HxDBh
+HxD`0
+HxD`0
+$	HxD`0
+Fd!PF+
+`aFzD
+'0FYFPL
+androidRecordingPreset
+IyDIl
+IyDIo
+I`iyD
+G F)F
+HxD`0
+	IjhyD@
+@ipGBh*
+#HxD`0
+HxD`0
+PF)F+
+EHxD`0
+'xD!jP
+PF)FJF+
+.I`hyDIn
+F/F h
+F@F9F
+p ` h
+G*I`lyD
+468:<
+/BRYe
+d"PC*
+k8F2F
+#yDIj
+I`hyDIn
+I`hyD
+hyDKk9F
+hyD	k
+"ah8Dj`*
+FHFRF
+ FIFRF
+F!h(h
+G h9F2F
+F(` h
+array
+0h9FBm0F
+0h!FBm0F
+	@FyD
+F0h)FBm0F
+0hIFBm0F
+HxD`0
+DOWNLOADPROC
+(Ljava/nio/ByteBuffer;ILjava/lang/Object;)V
+p{D0F
+F0hIFBm0F
+0h!FBm0F
+3HxD`0
+FILECLOSEPROC
+(Ljava/lang/Object;)V
+FILELENPROC
+(Ljava/lang/Object;)J
+FILEREADPROC
+(Ljava/nio/ByteBuffer;ILjava/lang/Object;)I
+FILESEEKPROC
+F8h!FBm8F
+8h1FBm8F
+HxD`0
+HxD`0
+F(h!F
+F0F9F
+(h!F:F
+	HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+%!`Aha`
+HxD`0
+F(h!J!
+xazD(F
+G(h9F
+xazD(FCF
+F(hQF2F
+F(hQF2F
+driver
+=HxD`0
+3xDyD(0
+HxD@j
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+1!bxD
+lFlIh
+'HxDd0
+HxD`0
+xQ0FCF
+G0h9F
+xQzD0F
+minbuf
+latency
+initflags
+speakers
+HxD`0
+F F~D5c
+HxD`0
+ HxD@k
+HxD@0
+HxD@j
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+`lj F
+HxD`0
+HxD`0
+HxD`0
+F0h)F:F
+&HxD80
+&HxD`0
+HxD`0
+BASSplugin
+F;H9NxD~D
+JzD<2
+HxD`0
+F F9F
+F h+hAF
+F hkhAF
+G h2Fih
+PzD F
+F F1F
+F heJS
+xQzD F
+G h1F]J[F
+xQzD F
+F Fih
+F hBFQF
+F hQF:F
+G hJF
+G hQF
+xqzD F
+HxD`0
+com/un4seen/bass/BASS$BASS_PLUGININFO
+com/un4seen/bass/BASS$BASS_PLUGINFORM
+version
+formatc
+[Lcom/un4seen/bass/BASS$BASS_PLUGINFORM;
+HxD`0
+HxD`0
+9F2F+F
+HxD`0
+F h!J"
+xQzD F
+xQzD F
+xazD F
+9F2F+F
+HxD`0
+DIFZF
+8FAF2F
+<FXF1F*F#F
+xA0FCF
+F0h)F
+0h9FCF
+F0h)F
+0h9FCF
+F0h)F
+)F2FCF
+HxD`0
+)F2FCF
+HxD`0
+xa(FCF
+HxDL0
+HxDL0
+HxD`0
+XF"FSF
+0HxD`0
+HxD`0
+"!F;F	
+HxD`0
+0F*FCF
+HxD`0
+HxDd0
+(jlyD
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+xazD(FSF
+yJ9FKF
+xazD(F
+G(h9FkJSF
+xazD(F
+G(h9FdJSF
+xazD(F
+G(h9FUJSF
+xazD(F
+G(h9FNJSF
+xazD(F
+G(h9FFJSF
+xazD(F
+G(h9F?JSF
+xazD(F
+G(h9F7JKF
+xazD(F
+G(h9F0JKF
+xazD(F
+G(h9F(JSF
+xazD(F
+G(h9F!JSF
+xazD(F
+G(h9F
+xazD(F
+HxD`0
+F0hjJ
+xAzD0FSF
+F0h)F
+0h9FaJKF
+xAzD0F
+F0h)F
+0h9FKF
+F0h)F
+9F0hSFSJ
+xAzD0F
+F0h)F
+0h9FSF
+F0h)F
+9F0hSFDJ
+xAzD0F
+F0h)F
+9F0hSF=J
+xAzD0F
+F0h)F
+9F0hKF5J
+xAzD0F
+F0h)F
+9F0hKF.J
+xAzD0F
+F0h)F
+9F0hSF&J
+xAzD0F
+F0h)F
+9F0hSF
+xAzD0F
+F0h)F
+9F0hKF
+xAzD0F
+F0h)F
+HxD`0
+JxDyDt`zDCl3`
+HxDP0
+hRh[h
+mHxDP0
+jHxDP0
+@p`hHxDP0
+HxD`0
+F(F9F
+F0h!F:F
+HxD`0
+HxD`0
+qHxD`0
+PF!F2F
+HFAFO
+(hAFO
+HxD`0
+HxD`0
+HxD`0
+0F)FBF;F
+ F9FJF
+F0F)F{DBF
+ F)F:F
+HxD`0
+STREAMPROC
+(ILjava/nio/ByteBuffer;ILjava/lang/Object;)I
+P FQFBF
+`xD`0
+HxD`0
+HxD`0
+G hIF:F
+HxD`0
+HxD`0
+B0F9F
+(F9F"F
+B0F9F
+'(hAF2F
+HF1FSF
+pHxD`0
+mHxD`0
+ LxDG
+F0FIF*F
+ 4FpU
+8F1F+F
+ F1F*F
+0F:FCF
+HxD`0
+HxD`0
+HxD`0
+`(F1F
+0F9F*F
+ hAF:F
+HxD`0
+JACPF'
+0iPD0a
+HxD`0
+HxD`0
+,#ph!D
+,#qh D
+HxD`0
+%!`Aha`
+HxD`0
+1!axD
+%%axD`0
+$	HxD`0
+HxD`0
+HxD`0
+HxD`0
+1!axD
+HxD`0
+F0h,J
+xQzD0FCF
+G0h9F$JCF
+xQzD0F
+G0h9F
+xQzD0F
+inputs
+singlein
+`xD`0
+%xD`0
+HxD`0
+.{D8F
+3FIFBF
+ F)F2F
+HxD`0
+RECORDPROC
+(ILjava/nio/ByteBuffer;ILjava/lang/Object;)Z
+5HxD`0
+)F:F0F
+!HxD`0
+HxD`0
+G hIF:F
+(F!F&
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+F(hHJ
+xazD(FKF
+G(h9F@JKF
+xazD(F
+G(h9F8JKF
+xazD(F
+G(h9F1JKF
+xazD(F
+G(h9F)JKF
+xazD(F
+xa{D(F
+F(h!F2F
+plugin
+sample
+filename
+F F !
+`a(Fii
+hb`*i
+`NK1C
+HxD`0
+F@F9F
+iyD F
+F h1F
+F hAF:F
+pzD F
+F FYF
+xq{D F
+J F1FzD
+F hAFRF
+D FSF
+J F1FzD
+F hAF:F
+J F1FzD
+F hAF:F
+J F1FzD
+F hAF:F
+J F1F
+F hAF:F
+xq{D F
+F F1FzD
+F hAFJF
+xqzD F
+`zD F
+F F9F
+F h@K@
+xa{D F
+F hAFJF
+F hAFJF
+xazD F
+q FAF
+HxD`0
+"HxD`0
+com/un4seen/bass/BASS$TAG_APE_BINARY
+Ljava/nio/ByteBuffer;
+com/un4seen/bass/BASS$TAG_ID3
+title
+%.30s
+artist
+album
+comment
+track
+$&(Ek8
+Sq@mYCEX
+HxD`0
+hHxD`0
+JHxD`0
+FFHxD`0
+6 F1F
+H@haoj
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+hAhIj
+HxD`0
+HxD`0
+% HxD`0
+o F9F
+xazD F
+8F2FCF
+ hIF2F
+HxD`0
+8F2FCF
+ hIF2F
+HxD`0
+FsFbF
+HxDl0
+XFIFBF
+HxD`0
+HxDl0
+FbFsF
+!1F*F
+F hHJI
+xazD F
+F h=J<
+xazD F
+F h2J/
+xazD F
+F h%J&
+xazD F
+xqzD F
+xqzD F
+HxD`0
+DQF*F
+	8FJF!F
+8FZF1F
+)F"F3F
+9F2F+F
+HxD`0
+ F1F}D
+HxD`0
+0F"F+F
+ F)F$
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+JmF)F
+HxD`0
+F(F9F
+F0h!F:F
+ HxD`0
+0F9F*F
+ hAF:F
+HxD`0
+AC0F#
+F"F8F
+FPF2F
+0F!F#
+FPFQF#F
+7FiHxD`0
+aHxD`0
+FHxD`0
+(FQF2F
+HQFJFxD
+HxD`0
+SYNCPROC
+(IIILjava/lang/Object;)V
+tHxD`0
+` F9FCF
+oHxD`0
+!9F2F
+0FAF$
++HxD4
+'HxD:
+HxD`0
+HxD`0
+HxDl0
+HxD`0
+'0F)F
+F F*FyD;F
+HxD`0
+DSPPROC
+(IILjava/nio/ByteBuffer;ILjava/lang/Object;)V
+8F*F#F
+HxD`0
+HxD`0
+%&HxD`0
+HxD`0
+HxD`0
+>HxD`0
+;HxD`0
+1FJFP
+ HxD`0
+HxD`0
+hKh)F
+xD`0	
+xD`0	
+HxD`0	
+HxD`0	
+IyD	iY
+IzDyD
+F!k l
+20F)F
+1F8"(F
+0F)F8"
+&HF:F3F
+HF)F"F
+RF64RIFFFORMAIFCAIFFid3 ID3 ID3
+LISTINFOcue bextsmplcartDISP
+t2F#F
+HF2F+F
+#X@Q@
+HF*F3F
+ftypTAG
+AGEXAPET
+uHF2F+F
+HF)F2F
+F.hlh
+%.4s=%.*s
+data%s=
+%u/%u
+udtametailstmoovLYRICS200
+# F)F
+`pG	KJ@
+YFxD"F
+QFXF\
+oPFYF
+FPFYF
+0F)F@
+!)T(F
+YFBmPF
+G,F `4F
+xQ{DPF
+xQ{DPF
+F0F)F
+1HxD`0
+java/nio/ByteBuffer
+android/os/ParcelFileDescriptor
+detachFd
+/proc/self/fd/%d
+com/un4seen/bass/BASS$Asset
+manager
+ftyp-
+?xD!`
+fBFal;F
+HxD`0
+YF:F0D
+0FBFSF
+HxD`0
+HxD`0
+|HxD`0
+` ` F
+&HxD`0
+HxD`0
+location:
+icy-metaint:
+content-length:
+ F)F2F
+=HxD`0
+HxD`0
+@ ` F
+#HxD(0
+!HxD`0
+F0iyD	i
+)F F	
+zD@h0a
+$	HxD(0
+[HxD`0
+nHCd! 
+#HxD`0
+HxD`0
+HxD`0
+0HxD`0
+a@F!F
+HxD`0
+(knNn
+8`f(F
+0h `4`
+F`h!F
+  `(F
+iQC*h
+bnfhAC
+`f(F 
+xD@h@
+Ffh!F0F
+`)F`h"F
+~P``xh6I `x
+-HxD`0
+9F`a(FBF3F
+i`d(F
+HxDd0
+HxD(0
+I+hyD
+HxD(0
+ p<FT
+1HxD(0
+%HxD(0
+F HxDP0
+HxDP0
+JyD#h
+$@WHxD
+;HxD(0
+,HxD(0
+"&IxDyD
+HxD(0
+HxD`0
+Neo~D
+F(h``
+HzDxD
+IxDyD
+HxD@j`
+HxD@0
+FxD`0
+(FAF:F
+0j@j`
+HxDl0
+C0C(C
+`(`(a
+HxDl0
+CHxDx
+3HxD`0
+HxD`0
+	xD`0
+<	xD`0
+fjACO
+!*F#F
+F F:FSF.F
+D 3vhI
+nXF1F
+lHxD`0
+@n@EO
+FXF1F
+`o(`8Feg
+gIFBF
+HxDGb
+IyDOb8`G`
+HxDl0
+(H&OxD
+HxDAi
+$XFQF
+5F(FqF
+@F!F2F
+]F FQF*F
+cRBqCYCIB
+C1C)CG
+j!i(D'h
+b8F1F*F
+@AC(F
+0FJFAF
+qxD@h
+xDH0_
+FIF|D
+D|D}D!
+D|D}D!
+xD 0h
+xD00^
+xD\0Y
+xD<0+
+xD@0&
+HxD$0
+HxDl0
+HxD,0
+HxD$0
+HxDh0
+HxDx0
+HxD 0
+HxD40
+HxD(0
+HxD`0
+HxD`0
+]HxD$0R
+HxD 0
+YFJFP
+sHxD`0
++L|D 
+"H#IxD#KyD
+o{D	h
+H!FxD
+No sound
+Default
+Default (alarm)
+Default (voice)
+HxDL0
+!xDX0
+*@F)F
+yhA`yh	
+IyDHb8F
+ |D`b
+HxD`0
+HxD`0
+HxD`0
+HxDd0
+!xDt0
+&xDyD
+HxDd0
+F x/(=
+"HxD@xh
+ /!xp
+!xDAp
+/proc/self/maps
+/libbass.so
+HxD`0
+hqaEh[
+AI(h%F\F
+RF64FORMRIFFWAVEAIFCAIFFfmt factSSNDCOMMdatads64
+FL32fl32FL64sowtNONEtwosfl64wvpk"
+hPF!F
+yDLl4
+}"QCG
+!%Tqb
+!0j"F
+(FIF2b
+i(Fak
+F|D l
+F|D o
+xDAlpj
+xDAmpj
+xDAlpj
+l0bPF
+)Fpj5j"F[F
+Cqj|D
+@XC ``
+GWHxD
+http://
+https://
+#extm3u
+[playlist]
+audio/
+encoder-delay
+encoder-padding
+audio/mp4a-latm
+csd-0
+ pGH7
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxD`0
+HxDP0
+HxDP0
+	xD`0
+HFQF!
+FxD`0
+HxD`0
+BFA`)F
+HxD`0
+*hc`@
+HxD`0
+HxD00
+HxD(0
+# bE	
+p F)F
+HxD`0
+0F*F#F
+ F2FCF
+(F!F@
+LyD|D
+M|D}D
+/proc/cpuinfo
+BASS/2.4
+ H LxD|D
+LxD|D
+M}Dhh
+I FyD
+F h)F
+G(h!h
+G hAF2F
+hrlCh
+9@Bj\
+;FgF$
+8>x_D 
+(yDHa
+I FyD
+I FyD
+I FyD
+(yDHb
+I FyD
+I FyD
+I FyD
+I FyD
+(yDHc
+I FyD
+(yDHd
+I FyD
+I FyD
+I FyD
+(yDHe
+I FyD
+I FyD
+I FyD
+I FyD
+(yDHf
+I FyD
+I FyD
+I FyD
+I FyD
+I FyD
+I FyD
+(yDHab
+I FyD
+I FyD
+I FyD
+I FyD
+(yDHb:
+IxDyD
+I~DyD
+c FyD
+}H}IxDyD
+G{N|I~DyD0g F
+GzIpg FyD
+GxOyI
+DyDx` F
+GwI8` FyD
+rHrIxDyDEbO
+libmediandk.so
+AMediaCodec_createDecoderByType
+AMediaCodec_delete
+AMediaCodec_configure
+AMediaCodec_start
+AMediaCodec_flush
+AMediaExtractor_new
+2I3JyDzD
+IxDyD
+A#HxD`0
+D!OxD!N
+D~DxD
+HxDd0
+GLxDGM
+(	KHIO|DxD}D
+"xDAh0F
+HxD(0
+HxD@0
+HxD`0
+SF f@
+*hc`@
+[(F1F
+F(F1F
+hdF	h
+&,FRF)F
+iyD0F
+F0hQF"F
+J!F[F
+xQzD0F
+F0hQF
+!F0hzD[F
+F0hQF
+!F0h[F}J
+xQzD0F
+F0hQF
+iyD(F
+F(h!F:F
+(J9FCF
+xazD(F
+G(h9F!JCF
+xazD(F
+G(h9F
+xazD(F
+iyD F
+F hQF*F
+iyD F
+F hQF*F
+xa FzD
+F hQF
+xazD F
+F hQF
+)F h[F
+xazD F
+F hQF
+)F h[F
+xazD F
+F hQF
+|( h)F
+xazD F
+F hQF
+)F h[F
+xazD F
+F hQF
+)F hCF
+xazD F
+F hQFW
+iyD(F
+F(h!F:F
+iyD(F
+F(h!F:F
+NJ9FCF
+xazD(F
+G(h9FGJCF
+xazD(F
+G(h9F?JCF
+xazD(F
+G(h9F7JCF
+xazD(F
+	.J9FKF
+xazD(F
+G(h9F'JCF
+xazD(F
+G(h9F
+xazD(F
+iyD0F
+F0hQF"F
+yJ!FKF
+xQzD0F
+F0hQF
+KF0hpJ
+xQzD0F
+F0hQF
+!F0hKFhJ
+xQzD0F
+F0hQF
+!F0hKF`J
+xQzD0F
+F0hQF
+0h!FXJ
+xQzD0F
+F0hQF
+iyD(F
+F(h!F:F
+:J9FCF
+xazD(F
+G(h9F3JCF
+xazD(F
+G(h9F+JCF
+xazD(F
+G(h9F#JCF
+xazD(F
+xazD(F
+8FyDO
+iyD0F
+F0hYF"F
+xQ0FzD
+F0hYF
+!F0hKF
+xQzD0F
+F0hYF
+!F0hzDKF
+F0hYF
+!F0hKF
+xQzD0F
+F0hYF
+!F0hKF
+xQzD0F
+F0hYFW
+iyD(F
+F(h!F:F
+:J9FCF
+xazD(F
+G(h9F3JCF
+xazD(F
+G(h9F+JCF
+xazD(F
+G(h9F#JCF
+xazD(F
+G(h9F
+xazD(F
+=zSQ=B
+iyD0F
+F0hYF"F
+F0h!F
+xQzDG
+,)0FKF
+F0hYF
+!F0hzDKF
+F0hYF
+!F0hKF{J
+xQzD0F
+F0hYF
+KF0h!FsJW
+xQzD0F
+F0hYF
++@FQF
+2qi;m
+'Oax*
+iyD(F
+F(h!F:F
+1J9FCF
+xazD(F
+G(h9F*JCF
+xazD(F
+G(h9F"JCF
+xazD(F
+G(h9F
+xazD(F
+iyD0F
+F0hQF"F
+uJ!FKF
+xQzD0F
+F0hQF
+!F0hKFmJ
+xQzD0F
+F0hQF
+!F0hKFeJ
+xQzD0F
+F0hQF
+0hzD!F
+F0hQF
+iyD(F
+F(h!F:F
+/J9FCF
+F(h3j!F
+G(h9F(JCF
+F(hsj!F
+G(h9F!JCF
+HxD `
+} 2!pCiC
+D/+FnhS
+DDB0| 
+tlpd  
+wm)Ftd
+`PF1F
+Fwe0m
+xMx+*
+""PF1F
+"wl5m
+pdPF1F
+0m5fwd
+l1FHDB
+pdPF1F
+pdPF1FC"
+pdPF1F
+F0e0f
+pdPF1F
+PF1FJF
+PF1FJF
+ePF1F
+$PF1F	"
+`x1F@((
+bPF1F
+<FGFT
+aPF1F
+aPF1F
+ PF1F
+aPF1F
+$+2p|
+0m1FpfPF
+PPC2"
+DB0| 
+PF1F:F
+DFB(| 
+D{DzD
+J{DzD
+Z,DT`
+z>DV`
+C ` F
+DFB8|8
+" F9F
+8 gNF
+(F!F2F
+alcn"m
+x_x3F
+@@C$@@O
+ h ))
+`P\pG
+`XZpG
+`XXpG-
+``FpGp
+0F)F"F
+p@F1F
+p@FYF
+p@F1F
+p@FYF
+z(F1F
+@YH!h
+' PFIF
+~IyD	h	h
+DigiBooster
+XCPC@
+`13hN
+ `b(F
+r`h!F~D'k
+GxCah
+F(F!F
+F(F!F
+`IyDQ
+KIyDQ
+blw*R
+l!PF!F
+Dd!pC
+@&8ipC
+!ac9{
+ `c:M
+rPF!F
+p`bPF!F
+rJb"iz
+ eh`t
+ (FAFO
+!'f'e
+F@F!F2F
+#*hHC
+a(F!F
+epGCi
+	HxDP
+a(F!F
+GtI0h
+8Q]Xbk
+8FAF"F+F
+8FAF"F+F
+0F!F*FO
+`Uy=s
+% FQF
+MIDIOMPTVERS-
+ 8`!)"
+@E8F(
+Extended Module: 
+#}!Xc
+  `@ 
+N.T.CD61NSMSFLT4CD81M&K!M K TDZ03
+ADPCM
+  b} `b
+  `@ 
+XFqF%"uF
+`d(FO
+dF@" F
+NF8FAF2F
+!:\!*
+@0d+	
+2DIxQpX
+F(F2F
+`(F!F
+`(F!F
+`(F!F
+C `(F
+`(FP"
+l@#JF
+Fai%FI
+ua&x6
+H/DxD
+40F9F
+hh@E(
+`(FQF
+XTPMSTPMCHFXMIDItextCNAM|
+XTPMSTPMAUTH.FSM
+IB x 
+(DAxI
+^%,3:AHOTenu|
+8F)F"F
+LLLLLL
+LL#(LLL-L2L_LLd7BG
+xBpCq
+5aV9D
+OggSp
+O!hZ&
+FHF	!(
+DFHF"F
+XF)F	
+FQF2F
+@%Dup
+&F;FJF
+$PU`S
+&pFQFCFzD
+	qFH"
+x6:F{D
+ 	|D4
+x xzDex
+8\^E%
+>)L"?
+?)L"?
+								
+DsF!D
++!C	+
+@hhPA
+'pL L
+'/`/h
+``` F
+D8`%FU
+IyD	h	h
+ jfbB
+-IyD	h	hq
+UUUUUU
+iTunSMPB
+%x %x %x
+IyD	h	h
+i"kHC
+##jbi
+VBRIXingInfo
+(h2FSF
+8F1FB
+ 0FYF
+#yD	hNnYF
+ '` b8F
+>F9FV
+L|D F
+)D*D(D
+333333
+	HxD@h
+!xDA`
+mF0F)FO
+OggSvorb
+ h2F;F
+OggS-
+=FcF F*F
+0h*F#F
+g0F9F
+u0F)F
+HFQF*F
+HFQF*F
+x8F1F
+ @F)F
+G F)F
+X!X#:
+F?H#FxD
+hEnHF
+F"HAF:FxD#F
+AxDa`
+I hyD
+OggSt
+,>y}y
+ FYFuF
+#``i@
+d!pGO
+vGi>Y'D
+V'aDCb
+F FX!
+5<D9D
+h:DVT
+%H !xD
+G a(F !
+G`a(F
+D2DqE
+8F1F*F#F
+F0FQF
+G a(F
+{hhyX
+F!F2F8F
+@33*@
+K0F)F
+@K8F1F
+ p;Fo
+vorbis
+0IhAE
+! BE	
+Lmi F
+{8F!F
+F8F!F
+F F9F
+K FYF
+F FYF
+7GEH`
+FWF&F
+hREQ`P
+5ah`i
+G F)F
+ ,!,$
+LF^F@
+)p0F)F
+F F1F
+M}D-h
+&PFAF
+ ,HCG
+M}D-h
+4.FDE
+F jyD
+G F)F
+F iyD
+G F,!
+KPF1F
+@F1F*F
+aFdE(
+% ` j
+2}lFo
+06I7J
+@hpPA
+r)FHF
+DF=F%
+"dFEF
+!1C "
+GET %s HTTP/1.0
+Host: %s
+Proxy-Authorization: Basic %s
+GET %s%s HTTP/1.0
+Host: %s
+Authorization: Basic %s
+User-Agent:
+User-Agent: %s
+Range: bytes=%d-
+USER %s
+anonymous
+PASS %s
+TYPE I
+SIZE %s
+REST %d
+%u,%u,%u,%u,%u,%u
+RETR %s
+HTTP/
+AAudioStreamBuilder_setBufferCapacityInFrames
+AAudioStreamBuilder_setErrorCallback
+AAudioStreamBuilder_setFramesPerDataCallback
+AAudioStreamBuilder_setPerformanceMode
+AAudioStreamBuilder_setSampleRate
+AAudioStream_close
+AAudioStream_getBufferSizeInFrames
+AAudioStream_getChannelCount
+AAudioStream_getFormat
+AAudioStream_getFramesPerBurst
+AAudioStream_getPerformanceMode
+AAudioStream_getSampleRate
+AAudioStream_requestStart
+AAudioStream_requestStop
+AAudioStream_setBufferSizeInFrames
+AAudioStream_waitForStateChange
+AAudioStreamBuilder_setSessionId
+AAudioStreamBuilder_setUsage
+ro.build.version.sdk
+android/media/AudioTrack
+Camcorder
+channel-count
+durationUs
+is-adts
+sample-rate
+java/lang/String
+<init>
+ctype
+Ljava/lang/String;
+formats
+value
+volume
+flags
+length
+origres
+chans
+mingap
+mode3d
+mindist
+maxdist
+iangle
+oangle
+outvol
+genre
+Landroid/content/res/AssetManager;
+SSL_write
+TLS_client_method
+SSLv23_client_method
+SSL_library_init
+CRYPTO_get_locking_callback
+CRYPTO_num_locks
+CRYPTO_set_locking_callback
+flush
+(Ljava/nio/ByteBuffer;II)I
+(JLjava/lang/Object;)Z
+Title
+Artist
+Writer
+Album
+Comment
+Genre
+Track
+Tempo
+Copyright
+AlbumArtist
+Description
+Keywords
+Category
+Grouping
+Lyrics
+Advisory
+AMediaCodec_getInputBuffer
+AMediaCodec_getOutputBuffer
+AMediaCodec_dequeueInputBuffer
+AMediaCodec_queueInputBuffer
+AMediaCodec_dequeueOutputBuffer
+AMediaCodec_getOutputFormat
+AMediaCodec_releaseOutputBuffer
+AMediaExtractor_delete
+AMediaExtractor_setDataSourceFd
+AMediaExtractor_setDataSource
+AMediaExtractor_getTrackCount
+AMediaExtractor_getTrackFormat
+AMediaExtractor_selectTrack
+AMediaExtractor_readSampleData
+AMediaExtractor_getSampleTime
+AMediaExtractor_advance
+AMediaExtractor_seekTo
+AMediaFormat_new
+AMediaFormat_delete
+AMediaFormat_getInt32
+AMediaFormat_getInt64
+AMediaFormat_getString
+AMediaFormat_setInt32
+AMediaFormat_setString
+AMediaFormat_setBuffer
+AMediaCodec_getName
+AMediaCodec_releaseName
+AMediaExtractor_setDataSourceCustom
+AMediaDataSource_new
+AMediaDataSource_delete
+AMediaDataSource_setUserdata
+AMediaDataSource_setReadAt
+AMediaDataSource_setGetSize
+com/un4seen/bass/BASS$BASS_DX8_PARAMEQ
+fCenter
+fBandwidth
+fGain
+com/un4seen/bass/BASS$BASS_DX8_CHORUS
+com/un4seen/bass/BASS$BASS_DX8_FLANGER
+fWetDryMix
+fDepth
+fFeedback
+fFrequency
+lWaveform
+fDelay
+lPhase
+com/un4seen/bass/BASS$BASS_DX8_ECHO
+fLeftDelay
+fRightDelay
+lPanDelay
+com/un4seen/bass/BASS$BASS_DX8_DISTORTION
+fEdge
+fPostEQCenterFrequency
+fPostEQBandwidth
+fPreLowpassCutoff
+com/un4seen/bass/BASS$BASS_DX8_REVERB
+fInGain
+fReverbMix
+fReverbTime
+fHighFreqRTRatio
+com/un4seen/bass/BASS$BASS_FX_VOLUME_PARAM
+fTarget
+fCurrent
+fTime
+lCurve
+Accept-Encoding: identity
+Icy-MetaData: 1
+gentrkndiskgnretmpocprtaARTdesckeywcatg
+lyrrtng
+ &.4<D:6
+ (08@LZ
+ &.4<D:6
+ &.6>FL$
+ &.4<D:6
+"*26L
+"(.66
+&.8DTf
+   ***
+   ,,,
+"""***
+   ***
+   ,,,
+"""***
+						
+|l\L<,
+>tG:>
+h<2{r;
+bK0sm!0
+<K/-O!/
+."3K.
+,[1K6
+ADH~OqW/`
+GCC: (GNU) 4.9.x 20150123 (prerelease)
+Android clang version 5.0.300080  (based on LLVM 5.0.300080)
+gold 1.12
+aeabi
+cortex-a8
+.init_array
+.fini_array
+.ARM.exidx
+.text
+.comment
+.note.android.ident
+.rel.plt
+.ARM.attributes
+.dynstr
+.gnu.version_r
+.data.rel.ro
+.rel.dyn
+.gnu.version
+.note.gnu.gold-version
+.dynsym
+.hash
+.note.gnu.build-id
+.gnu.version_d
+.dynamic
+.ARM.extab
+.shstrtab
+.rodata
+.data

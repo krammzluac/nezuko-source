@@ -1,0 +1,1604 @@
+__cxa_finalize
+__cxa_atexit
+loader_JNI_OnLoad
+loader_getOrigJniProcAddr
+__aeabi_unwind_cpp_pr1
+__aeabi_unwind_cpp_pr0
+loader_end
+JNI_OnLoad
+ver_code_str
+ver_code
+ver_date
+_ZNSt12__node_alloc8allocateERj
+_Znwj
+_ZNSt12__node_alloc11_M_allocateERj
+abort
+_ZNSt12__node_alloc10deallocateEPvj
+_ZdlPv
+_ZNSt12__node_alloc13_M_deallocateEPvj
+asm_call
+strcmp
+memcpy
+strlen
+memcmp
+_ZSt24__stl_throw_out_of_rangePKc
+memmove
+_ZSt24__stl_throw_length_errorPKc
+getenv
+sprintf
+fopen
+malloc
+memset
+__aeabi_uidiv
+strstr
+__aeabi_atexit
+_tolower_tab_
+__aeabi_idiv
+gettimeofday
+__aeabi_uidivmod
+__aeabi_idivmod
+__android_log_vprint
+remove
+fprintf
+vfprintf
+fputc
+fflush
+fseek
+ftell
+fread
+fclose
+opendir
+readdir
+closedir
+_Znaj
+_ZdaPv
+strchr
+fgets
+sscanf
+sqrtf
+dlopen
+dlsym
+fwrite
+pthread_mutexattr_init
+pthread_mutexattr_settype
+pthread_mutex_init
+pthread_mutexattr_destroy
+pthread_mutex_lock
+pthread_mutex_unlock
+mprotect
+__cxa_end_cleanup
+__cxa_call_unexpected
+pthread_cond_wait
+pthread_cond_broadcast
+_Unwind_VRS_Set
+_Unwind_VRS_Get
+_ZNKSt17__Named_exception4whatEv
+_ZNSt17__Named_exceptionD2Ev
+_ZTVSt17__Named_exception
+_ZNSt13runtime_errorD2Ev
+_ZTVSt13runtime_error
+_ZNSt15underflow_errorD2Ev
+_ZTVSt15underflow_error
+_ZNSt15underflow_errorD0Ev
+_ZNSt15underflow_errorD1Ev
+_ZNSt14overflow_errorD2Ev
+_ZTVSt14overflow_error
+_ZNSt14overflow_errorD0Ev
+_ZNSt14overflow_errorD1Ev
+_ZNSt11range_errorD2Ev
+_ZTVSt11range_error
+_ZNSt11range_errorD0Ev
+_ZNSt11range_errorD1Ev
+_ZNSt13runtime_errorD0Ev
+_ZNSt13runtime_errorD1Ev
+_ZNSt11logic_errorD2Ev
+_ZTVSt11logic_error
+_ZNSt12out_of_rangeD2Ev
+_ZTVSt12out_of_range
+_ZNSt12out_of_rangeD0Ev
+_ZNSt12out_of_rangeD1Ev
+_ZNSt12length_errorD2Ev
+_ZTVSt12length_error
+_ZNSt12length_errorD0Ev
+_ZNSt12length_errorD1Ev
+_ZNSt16invalid_argumentD2Ev
+_ZTVSt16invalid_argument
+_ZNSt16invalid_argumentD0Ev
+_ZNSt16invalid_argumentD1Ev
+_ZNSt12domain_errorD2Ev
+_ZTVSt12domain_error
+_ZNSt12domain_errorD0Ev
+_ZNSt12domain_errorD1Ev
+_ZNSt11logic_errorD0Ev
+_ZNSt11logic_errorD1Ev
+_ZNSt17__Named_exceptionD0Ev
+_ZNSt17__Named_exceptionD1Ev
+_ZNSt17__Named_exceptionC2ERKSs
+strncpy
+_ZNSt17__Named_exceptionC2ERKS_
+_ZNSt17__Named_exceptionaSERKS_
+_ZSt25__stl_throw_runtime_errorPKc
+_ZTISt13runtime_error
+_ZSt23__stl_throw_range_errorPKc
+_ZTISt11range_error
+_ZTISt12out_of_range
+_ZTISt12length_error
+_ZSt28__stl_throw_invalid_argumentPKc
+_ZTISt16invalid_argument
+_ZSt26__stl_throw_overflow_errorPKc
+_ZTISt14overflow_error
+_ZTSSt17__Named_exception
+_ZTISt17__Named_exception
+_ZTSSt11logic_error
+_ZTISt11logic_error
+_ZTSSt13runtime_error
+_ZTSSt12domain_error
+_ZTISt12domain_error
+_ZTSSt16invalid_argument
+_ZTSSt12length_error
+_ZTSSt12out_of_range
+_ZTSSt11range_error
+_ZTSSt14overflow_error
+_ZTSSt15underflow_error
+_ZTISt15underflow_error
+_ZNSt17__Named_exceptionC1ERKSs
+_ZNSt17__Named_exceptionC1ERKS_
+pthread_mutex_destroy
+_ZNSt14__malloc_alloc8allocateEj
+_ZNSt14__malloc_alloc18set_malloc_handlerEPFvvE
+pthread_setspecific
+pthread_getspecific
+pthread_key_create
+realloc
+_ZNSt4priv14_Pthread_alloc8allocateERj
+_ZNSt4priv14_Pthread_alloc10deallocateEPvj
+_ZNSt4priv14_Pthread_alloc8allocateERjPNS_31_Pthread_alloc_per_thread_stateE
+_ZNSt4priv14_Pthread_alloc10deallocateEPvjPNS_31_Pthread_alloc_per_thread_stateE
+_ZNSt4priv14_Pthread_alloc10reallocateEPvjRj
+_ZNSt4priv14_Pthread_alloc23_S_get_per_thread_stateEv
+_Unwind_Resume
+__cxa_type_match
+__cxa_begin_cleanup
+pthread_key_delete
+_Unwind_RaiseException
+_Unwind_DeleteException
+__assert2
+_Unwind_GetLanguageSpecificData
+_Unwind_GetRegionStart
+__gnu_unwind_frame
+dlclose
+_ZTIv
+__gnu_thumb1_case_sqi
+_ZTIPKDn
+_ZTSPKDn
+_ZTIDn
+_ZTIPDn
+_ZTSPDn
+_ZTSDn
+_ZTIPKDe
+_ZTSPKDe
+_ZTIDe
+_ZTIPDe
+_ZTSPDe
+_ZTSDe
+_ZTIPKDd
+_ZTSPKDd
+_ZTIDd
+_ZTIPDd
+_ZTSPDd
+_ZTSDd
+_ZTIPKDf
+_ZTSPKDf
+_ZTIDf
+_ZTIPDf
+_ZTSPDf
+_ZTSDf
+_ZTIPKe
+_ZTSPKe
+_ZTIe
+_ZTIPe
+_ZTSPe
+_ZTSe
+_ZTIPKd
+_ZTSPKd
+_ZTId
+_ZTIPd
+_ZTSPd
+_ZTSd
+_ZTIPKf
+_ZTSPKf
+_ZTIf
+_ZTIPf
+_ZTSPf
+_ZTSf
+_ZTIPKy
+_ZTSPKy
+_ZTIy
+_ZTIPy
+_ZTSPy
+_ZTSy
+_ZTIPKx
+_ZTSPKx
+_ZTIx
+_ZTIPx
+_ZTSPx
+_ZTSx
+_ZTIPKm
+_ZTSPKm
+_ZTIm
+_ZTIPm
+_ZTSPm
+_ZTSm
+_ZTIPKl
+_ZTSPKl
+_ZTIl
+_ZTIPl
+_ZTSPl
+_ZTSl
+_ZTIPKj
+_ZTSPKj
+_ZTIj
+_ZTIPj
+_ZTSPj
+_ZTSj
+_ZTIPKi
+_ZTSPKi
+_ZTIi
+_ZTIPi
+_ZTSPi
+_ZTSi
+_ZTIPKt
+_ZTSPKt
+_ZTIt
+_ZTIPt
+_ZTSPt
+_ZTSt
+_ZTIPKs
+_ZTSPKs
+_ZTIs
+_ZTIPs
+_ZTSPs
+_ZTSs
+_ZTIPKh
+_ZTSPKh
+_ZTIh
+_ZTIPh
+_ZTSPh
+_ZTSh
+_ZTIPKa
+_ZTSPKa
+_ZTIa
+_ZTIPa
+_ZTSPa
+_ZTSa
+_ZTIPKc
+_ZTSPKc
+_ZTIc
+_ZTIPc
+_ZTSPc
+_ZTSc
+_ZTIPKDi
+_ZTSPKDi
+_ZTIDi
+_ZTIPDi
+_ZTSPDi
+_ZTSDi
+_ZTIPKDs
+_ZTSPKDs
+_ZTIDs
+_ZTIPDs
+_ZTSPDs
+_ZTSDs
+_ZTIPKw
+_ZTSPKw
+_ZTIw
+_ZTIPw
+_ZTSPw
+_ZTSw
+_ZTIPKb
+_ZTSPKb
+_ZTIb
+_ZTIPb
+_ZTSPb
+_ZTSb
+_ZTIPKv
+_ZTSPKv
+_ZTIPv
+_ZTSPv
+_ZTSv
+__udivsi3
+__aeabi_idiv0
+__divsi3
+__aeabi_ldiv0
+raise
+__gnu_Unwind_Find_exidx
+__aeabi_unwind_cpp_pr2
+__gnu_Unwind_Restore_VFP_D
+__gnu_Unwind_Restore_VFP
+__gnu_Unwind_Restore_VFP_D_16_to_31
+__gnu_Unwind_Restore_WMMXD
+__gnu_Unwind_Restore_WMMXC
+restore_core_regs
+__gnu_unwind_execute
+_Unwind_VRS_Pop
+__gnu_Unwind_Save_VFP_D
+__gnu_Unwind_Save_VFP
+__gnu_Unwind_Save_VFP_D_16_to_31
+__gnu_Unwind_Save_WMMXD
+__gnu_Unwind_Save_WMMXC
+_Unwind_GetCFA
+__gnu_Unwind_RaiseException
+__gnu_Unwind_ForcedUnwind
+__gnu_Unwind_Resume
+__gnu_Unwind_Resume_or_Rethrow
+_Unwind_Complete
+__gnu_Unwind_Backtrace
+__restore_core_regs
+___Unwind_RaiseException
+___Unwind_Resume
+___Unwind_Resume_or_Rethrow
+_Unwind_Resume_or_Rethrow
+___Unwind_ForcedUnwind
+_Unwind_ForcedUnwind
+___Unwind_Backtrace
+_Unwind_Backtrace
+_Unwind_GetDataRelBase
+_Unwind_GetTextRelBase
+_edata
+__bss_start
+liblog.so
+libstdc++.so
+libm.so
+libc.so
+libdl.so
+libCLEO.so
+v"j F!
+<	a#O
+n&t%o'O
+ e /"
+60y"3hO
+F)F8F
+pb!Zp
+pZqc!e"
+q.!o"
+pGpGpG
+M F9F}D-hBF3F
+F{DZh
+K0F)F{D
+i"FCF
+K{DXhpG
+K{DXipG
+K{DXlpG~C
+lpGrC
+mpG:C
+F{D[h
+F{D[h
+@4{D[h
+K{D[i
+YK{D[h
+FVHxD
+FUHxD
+"L|Dci
+L|Dci
+L|Dch
+H}DxD
+0 o)F
+`o)F<
+!#FzD
+0~K{DA
+exHxD
+edHxD
+`aHxD
+f_HxD
+0YI o
+H|DxD
+!ahxD
+F}HxD
+F{HxD
+FzHxD
+[K	"{D1
+"{DZaEK{DZi
+#<JzDSa<L<K=H|Dbi{DxDS
+K{DZh
+K{DZh
+	L|Ddh
+F/NxD
+P~D,h
+bhZ`$h
+K{DZh
+0HFQF
+5b Fp
+F%j@j
+F a`a
+F a`a
+F a`a
+F{D[h
+I+FhFyD
+J!FzD
+00F)F
+DSFBF
+PF9FJF
+F`i#i9F
+#`%aga
+U#i*x
+F@i"i
+ai#iJ
+!ici F:F
+F{D[h
+<-K)F{D
+!HF"F
+(Fqi2i
+zDQhxD
+#h FIF
+`zD[F F
+FnH9FnNxD
+!hgJgK
+pzD{D F
+F_K hzD{D
+FQFcF F
+G!hTJTK
+xqzDaF
+G#hBF
+FGH9FxD
+!h?J@K
+xqzDaF{D F
+d8HxD
+!h7J7K
+`zD{D F
+G#h4I
+2yD F
+FIF F
+G#h*J
+`zD[F F
+F H!FxD
+I FyD
+K(F!F{D
+pci#ajx
+pci#a
+K{D[h
+Fsi	i
+pqi2i
+ Fii*i
+ahF,`
+K0F)F{D
+p"FCF
+!F8H8L
+K F)F{D
+K{D[h
+$yD&F
+/HxD3
+%K%H{D
+H|DxD
+L>	K(F1F{D
+F`i"i)F
+&`'aea
+"Zp#i
+F`j)F
+F`j9F
+F@j"jv
+aj F"j
+!jcj F:F
+F b`bNj
+:j{jvb
+$0@FIF
+kjHF)F
+x8"j{D
+7{D[i
+#+`(F
+T7(F{D
+HaixD
+HaixD
+HaixD
+ F1FO
+XFqi2i
+3| }Doh
+0 FaF
+F8"\#
+Q8"\#
+Q@F)F
+Q	K{D
+~D}D-h1F*F8F
+1F*F8F
+d&efe
+p*FyD
+"|D `@
+h!h 3
+K"F)F{D
+h(F;`
+h!h 3
+KEiLi{D
+i*F#F
+ yD"F}D
+(`3N~D3h
+2}D!F(h
+I@iyD
+F(` F
+!2F#F
+ZAFPF
+0F!F:F
+>(F1F
+ FiF:F
+!F(FjF;F
+ FiF*F
+%F4Fnici
+ iaiki*iA
+)a#amada
++a'`fa
++h"h*`#`kibijaca+i"i*a#a
+8F)F*F3F
+)F FZF3F
+*ikida
+0@FIF
+kiHF)F
+L8F)F|D
+8F)F"F
+F a`a
+`#a F
+achCa
+P`BhZ`
+`C`pG
+P`BhZ`
+`C`pG-
+,Fch9F
+pch[h
+pch[h
+pch\h
+,Fch9F
+pch[h
+eh*x"
+`8F~`!
+3#a/`
++F9F2F
++F9F2F
+##q F
+ F1F+F
+F}D+i
+H!FxD
+8}mF|D
+"F1FhF
+#mFyDzD
+h F#pc`
+K{DXjpGR
+F a`a
+2H2I3LxDyD
+1K2M|D
+`#a F
+ b`bii*i
+`8F~`!
+3#a/`
+3F)FBF
+'` q F
+ FAF*FR
+ F)FJF,
+ F)FBF$
+ F)F3F
+h,F%F
+0F!F-h
+(	~n	
+:i1FFD	
+oMpNO
+hzb[i
+	{D(3
+	%iy*yB
++}h}YFC
+&bfb0F
+pyD0F
+I0F:FyD
+b&cfc
+F{D\h	
+*hFp"!F
+-#vcv
+!"qaq
+!"rar
+!"pap
+@ bwO
+G FiFp"
+F{D_i
+!:qyq
+!:ryr
+K:pyp
+< {Dzw
+@333333
+BFPFIF;F
+-H-L.NxD
+|D b,H
+%~DxD
+`b)HxD
+b(HxD
+b&HxD
+!zD c
+`a!HxD
+K a1F{D
+K*FhF{D
+FhFX"9F
+ {D[m
+ {D[m
+ {D[m
+!:qyq
+!:ryr
+K:pyp
+@ {Dzw
+G8FiFX"
+ffffff
+@F9F2F+F
+&H&L'NxD
+%~DxD
+!zD f
+d1F{D
+K*FhF{D
+FhF@"9F
+!:qyq
+!:ryr
+K:pyp
+p{Dzw
+G8FiF@"
+ffffff
+?ffffff
+@F9F2F+F
+'H'L(NxD
+%~DxD
+K*FhF{D
+*H*L+NxD
+|D `)H
+%~DxD
+``"HxD
+` HxD
+"H#J)L
+4 FyD
+?ff&?
+2{DZ`
+F{D_h
+<(FAF
+BL(F|D
+&K{DZhQ
+:Z`"K{DZh
+cZh(F
+${DYh
+iLVHVJWKWI|D
+LILKO
+zDRhyDBD
+(F-I.J
+G5K{DZh
+"{DZ`0K1M1L{D^h1K}D
+>ff&?
+4ecJ( 
+/ :L2J2H|D
+c0I0N
+>?p=*?
+K{D[h
+K{D[n
+K{D[k
+#h(;#`#h*h
+NC(!qC
+0Fyj:j
+(7(6	
+@Fyj:j
+5e` F
+L)F|D
+4zDS`
+&}D-h
+p*F9F@F
+59F*F
+K{DXipG
+`-K{DC`,K{D
+`,K{D
+`+K{D
+a+K{DCa*K{D
+a*K{D
+a)K{D
+b)K{DCb(K{D
+b(K{D
+b'K{D
+c'K{DCc&K{D
+c&K{D
+c%K{D
+d%K{DCd$K{D
+d$K{D
+d#K{D
+e#K{DCe"K{D
+e"K{D
+e!K{D
+f!K{DCf K{D
+f K{D
+K{DCgpG
+F+hIh
+(hmh"h
+F a`a
+M&F}D
+F a`a
+(F1Fbi
+F"FhF)F
+H!FxD
+I FyD
+	HxD00
+F"FhF)F
+`#a F
+`#a F
+Fai#i
+	JF(F
+&`'aea
+"ZU#i]
+pii*i
+FyDhF
+`0Fw`!
+3#a.`
++F9F2F
++F9F2F
+##q F
+ F1F:F%
+ F1F+F
+`8F~`!
+3#a/`
+3F)F:F
+ FAF*FM
+ F)FJF,
+ F)FBF$
+ F)F3F
+h,F%F
+FbIyD
+F_HxD
+ {D F9F
+^](.%
+7HxDY
+h=(F1F
+C0L1M1O|D
+D?h)F:F
+)F:F0F
+!BFhF
+1FBFHF
+`yDpF:F
+$%F'F
+hChBF
+20Ih[D
+$}D,`l`
+F a`aHi
+$ada FYi
+F b`b
+BLFEF
+F%idi
+F a`a
+/%SBC
+6zi9i
+F a`a
+-ama(Fai"i
+0FAF.
+(F1F8
+(FKD#a1F
+0FQF*F
+FBF`i)F
+F*FAF
+2i(F!F
+F*F9F
+0F!F:F
+FCFJF
+qi:FH
+0F!FJFCF
+JF3F(FAF
+BDyi;i(F
+$ada Fii*i
+!hF "
+ F)FO
+I$adayD F
+"FyDhF
+(FiF"F
+"hFyD
+HxDpG
+3C#`(
+WFNFEF
+LOKF_@LKRFS@
+C{B_ACF
+k[k2asa 
+++CCUNG
+HxDpG
+HxDpG
+HxDpG
+HxDpG
+K{D 3
+K{D83
+K{DP3
+Kwi{D
+WFNFEF
+BFb`RF
+KhF{D
+JyDzD	h
+KhF{D
+JyDzD	h
+KhF{D
+JyDzD	h
+KhF{D
+JyDzD	h
+KhF{D
+JyDzD	h
+KhF{D
+JyDzD	h
+ch+de` 
+JyDzD	h
+_FVFMFDF
+JKKM{D
+;i#`RFkm;a*ejeCFZ
+{DXe8K9	{D
+{DZe 
+0`HFHC 
+"KZF{D
+JKFzD
+LGF|D`e
+K{D\h
+"lZ` 
+-K\"{D,L
++M}D(
+!{D\"
+WFNFEF
+F}D|D!
+`RFkn
+7hkn:
+0`HFPC@Dhf
++X#`,P8
+CD6 `0
+"hZQ0
+3Y+`8
+IzDyD
+JyDzD	h
+++CCUNG8
+++CCUNG
+_FVFMFDF
+h?K}D
+++CCUNG
+#e`2h#`
+JyDzD 
+++CCUNG
+++CCUNG
+ca,`kh`k
+CUNG8
+++CCUNG4\
+88@kpG
+ChZBSA
+IxDyD
+J	IxDzD
+_FVFMFDF
+$H%J%KxDzD{D
+X1iHDZFSF
+YFKBKA[B
+_FVFMFDF
+BF"a#h
+,J,H-KzDxD
+2{D+I
+X@D1i"
+#[BcaKF#a
+WFNFEF
+DB`A@B(@
+_FVFMFDF
+8X2AF
+KF8;[h
+bIbJyDzD	h
+QFX2Ja
+`X3Sa
+CBCA	 
+#bkicb+h
++i#c0
+##c`cp
+hyD	h
+JyDzD	h
+_FVFMFDF
+BDIFRh
+KxDzD{D
+KxDo!zD{D
+KzD{D
+p##@	
+JyDzD	h
+JyDzD	h
+JyDzD	h
+!1C "
+ 8out of memory
+required pattern %d not found!
+_Z11NVImeClosedv
+separators
+_ZTV7APKFile
+windowSize
+ScriptParams
+_ZN6CTimer22m_snTimeInMillisecondsE
+_ZN11CTheScripts11ScriptSpaceE
+_ZN11CTheScripts14pActiveScriptsE
+_ZN14CRunningScript17UpdateCompareFlagEh
+_ZN11CTheScripts4InitEv
+_ZN14CRunningScript17ProcessOneCommandEv
+_Z14AND_TouchEventiiii
+_Z17AND_KeyboardEventbiib
+_Z11OS_FileOpen14OSFileDataAreaPPvPKc16OSFileAccessType
+_ZN11CTheScripts14StartNewScriptEi
+_ZN14CRunningScript26GetPointerToScriptVariableEPjh
+_ZN14CRunningScript17CollectParametersEPjs
+_ZN9CKeyArray6SearchEPKc
+_ZN11CTheScripts14LoadAllScriptsEPhj
+_ZN11CTheScripts14SaveAllScriptsEPhPj
+_ZN5CText3GetEPKc
+_ZN11CTheScripts14StartNewScriptEPh
+_ZN14CRunningScript26GetPointerToScriptVariableEh
+_ZN14CRunningScript17CollectParametersEs
+_ZN11CTheScripts4LoadEv
+_ZN11CTheScripts4SaveEv
+_ZN4base7BcfOpenEPKcS1_i
+_Z8callVoidPKcS0_P8_jobject
+Height
+_ZN14CRunningScript17CollectParametersEPjiPi
+_ZN11CTheScripts4InitEb
+CLEO ANDROID (04 Apr 2021)
+initialize start
+game's (index %d) main library resolved (image base 0x%08X)
+GetJavaVM
+crc32
+_Z14GxtCharToAsciiPth
+_Z14GetHeightScalev
+initialize failed - can't resolve game's main library
+game ver: %s
+_Z9decodePNGRSt6vectorIhSaIhEERmS3_PKhjb
+_Z10EnumStringj
+code initialized
+ui code initialized
+initialize success
+initialize failed - can't initialize code
+launch_scripts start
+starting script '%s'
+launch_scripts success
+save_scripts start
+skipping '%.8s'
+save_scripts success
+CTheScripts::Save()
+vector
+basic_string
+EXTERNAL_STORAGE
+%s/cleo/%s/
+OnActivityInit()
+getPackageName
+()Ljava/lang/String;
+package name %s
+getPackageManager
+()Landroid/content/pm/PackageManager;
+getPackageInfo
+(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+versionName
+Ljava/lang/String;
+package version name %s
+versionCode
+package version code %d
+getDir
+(Ljava/lang/String;I)Ljava/io/File;
+cleoplugins
+getAbsolutePath
+dirname %s
+launchMainGame
+_Z9getJNIEnvv
+file: %s => %s
+_Z11lgMemMallocj
+_Znwj
+_ZN8Platform4FileC2EPNS_8FileImplE
+can't read script '%s'
+script '%s' with size %d preloaded
+can't read fxt '%s'
+fxt '%s' loaded
+total preloaded scripts %d
+CTheScripts::Init()
+CTheScripts::Load()
+func call param type has to be 8byte string
+func call has unknown param type '%s'
+func call has more than 32 params
+starting invokable script '%s'
+restarting invokable script '%s'
+invokable script '%s' already running
+invokable script %d not found
+missing
+wrong param type in '%s' at %d, terminating
+terminating script '%s'
+VER_NONE
+VER_GTA3_1_4
+VER_GTAVC_1_03
+VER_GTASA_1_00
+VER_GTASA_1_01
+VER_GTASA_1_02
+VER_GTASA_1_03
+VER_GTASA_1_05
+VER_GTASA_1_06
+VER_GTASA_1_05_GER
+VER_GTASA_1_07
+VER_GTA3_1_6
+VER_GTAVC_1_06
+VER_GTASA_1_08
+VER_GTALCS_2_2
+VER_GTA3_1_8_OR_HIGHER
+VER_GTAVC_1_09_OR_HIGHER
+VER_GTASA_2_00_OR_HIGHER
+VER_GTALCS_2_4_OR_HIGHER
+VER_GTALCS_PSP_1_05_OR_HIGHER
+VER_GTAVCS_PSP_1_02_OR_HIGHER
+SPACE LIMIT REACHED
+%s/cleo/cleo.log
+[%s%02d:%02d:%02d] 
+gtavcs
+gtavc
+gtasa
+gtalcs
+CLEO ANDROID               04 Apr 2021                   (C) Alexander Blade          www.dev-c.com
+CLEO ANDROID~n~04 Apr 2021~n~(C) Alexander Blade~n~www.dev-c.com
+SPLASH
+CLDSC
+CLEO ANDROID (04 Apr 2021)~n~(C) Alexander Blade~n~http://dev-c.com
+CLDSCL
+CLMNU
+cleo menu
+CLMNUD
+Touch screen up or down to select a script, center to start it
+CLMNUN
+You have no scripts for menu, are you sure the game has STORAGE access permission?
+CLMNU0
+No such script !
+CLMNU1
+Script is already running !
+CLMNU2
+<CLEO MENU > Touch screen left or right to select script, center to start, any other screen part to dismiss
+CLMNUL
+CLMNUT
+CLMNUB
+CLMNUR
+RIGHT
+CLMNUS
+DISMISS
+/proc/self/maps
+%x-%x %s %x %x:%x %d %s
+libR1.so
+libGTAVC.so
+libGTASA.so
+libGTALcs.so
+_ZN9CSprite2d11SetVerticesEffffffffRK5CRGBAS2_S2_S2_
+_Z16RwRenderStateSet13RwRenderStatePv
+_Z21RwIm2DRenderPrimitive15RwPrimitiveTypeP14RwOpenGLVertexi
+_ZN9CSprite2d10maVerticesE
+_ZN4CHud4DrawEv
+_ZN5CFont7DetailsE
+_ZN5CFont12SetFontStyleEs
+_ZN5CFont11PrintStringEffPt
+RsGlobal
+_ZN9CSprite2d13Draw2DPolygonEffffffffRK5CRGBA
+_ZN5CFont12SetFontStyleEh
+_ZN5CFont11PrintStringEffPtPi
+OPEN CLEO MENU
+%d of %d
+plugin is loading '%s'
+handle %08x
+plugin_init
+plugin loaded successfully
+plugin loading failed
+copying %s -> %s
+deleting %s
+1000: func name isn't defined
+1000: func name has to be a set of 8byte strings
+1000: func name has more than 64 chars (limit while using 8byte strings) '%s'
+1000: func '%s' not found
+CSI_%d
+St9bad_alloc
+std::bad_alloc
+N10__cxxabiv120__si_class_type_infoE
+St9exception
+St13bad_exception
+St8bad_cast
+St10bad_typeid
+std::exception
+std::bad_exception
+std::bad_cast
+std::bad_typeid
+St17__Named_exception
+St11logic_error
+St13runtime_error
+St12domain_error
+St16invalid_argument
+St12length_error
+St12out_of_range
+St11range_error
+St14overflow_error
+St15underflow_error
+basic_string
+N10__cxxabiv117__class_type_infoE
+N10__cxxabiv116__shim_type_infoE
+Can't allocate thread-specific C++ runtime info block.
+Pure virtual function called!
+Not enough memory to allocate exception!
+Exception destructor has thrown!
+Attempting to rethrow an exception that doesn't exist!
+Can't handle non-C++ exception!
+Internal error during exception handling!
+Can't allocate C++ runtime pthread_key_t
+void const* (anonymous namespace)::walk_object(void const*, const __cxxabiv1::__class_type_info*, void const*, const __cxxabiv1::__class_type_info*)
+void (anonymous namespace)::base_to_derived_cast(void const*, const __cxxabiv1::__class_type_info*, (anonymous namespace)::cast_context*)
+/usr/local/google/home/andrewhsieh/mydroid/ndk/sources/cxx-stl/gabi++/src/dynamic_cast.cc
+PANIC:GAbi++:%s
+liblog.so
+__android_log_print
+GAbi++
+N10__cxxabiv119__pointer_type_infoE
+St9type_info
+virtual bool __cxxabiv1::__vmi_class_type_info::walk_to(const __cxxabiv1::__class_type_info*, void*&, __cxxabiv1::__UpcastInfo&) const
+N10__cxxabiv121__vmi_class_type_infoE
+/usr/local/google/home/andrewhsieh/mydroid/ndk/sources/cxx-stl/gabi++/src/vmi_class_type_info.cc
+info.base_type != NULL && cur_base_info.base_type != NULL
+*info.base_type == *cur_base_info.base_type
+info.adjustedPtr && cur_base_info.adjustedPtr
+N10__cxxabiv120__function_type_infoE
+N10__cxxabiv123__fundamental_type_infoE
+N10__cxxabiv117__pbase_type_infoE
+2.0.1
+04 Apr 2021
+CLDSCL
+CLMNUN
+CLMNU1
+Marketing_HudDisabled
+CLEO MENU
+CLOSE
+CSI_0
+CSI_1
+CSI_2
+CSI_3
+CSI_4
+CSI_5
+CSI_6
+CSI_7
+CSI_8
+CSI_9
+CSI_10
+CSI_11
+CSI_12
+CSI_13
+CSI_14
+CSI_15
+CSI_16
+CSI_17
+CSI_18
+CSI_19
+CSI_20
+CSI_21
+CSI_22
+CSI_23
+CSI_24
+CSI_25
+CSI_26
+CSI_27
+CSI_28
+CSI_29
+CSI_30
+CSI_31
+CSI_32
+CSI_33
+CSI_34
+CSI_35
+CSI_36
+CSI_37
+CSI_38
+CSI_39
+CSI_40
+CSI_41
+CSI_42
+CSI_43
+CSI_44
+CSI_45
+CSI_46
+CSI_47
+CSI_48
+CSI_49
+CSI_50
+CSI_51
+CSI_52
+CSI_53
+CSI_54
+CSI_55
+CSI_56
+CSI_57
+CSI_58
+CSI_59
+CSI_60
+CSI_61
+CSI_62
+CSI_63
+CSI_64
+CSI_65
+CSI_66
+CSI_67
+CSI_68
+CSI_69
+CSI_70
+CSI_71
+CSI_72
+CSI_73
+CSI_74
+CSI_75
+CSI_76
+CSI_77
+CSI_78
+CSI_79
+CSI_80
+CSI_81
+CSI_82
+CSI_83
+CSI_84
+CSI_85
+CSI_86
+CSI_87
+CSI_88
+CSI_89
+CSI_90
+CSI_91
+CSI_92
+CSI_93
+CSI_94
+CSI_95
+CSI_96
+CSI_97
+CSI_98
+CSI_99
+CSI_100
+CSI_101
+CSI_102
+CSI_103
+CSI_104
+CSI_105
+CSI_106
+CSI_107
+CLDSCL
+CLMNUN
+CLMNU1
+CLEO MENU
+CLOSE
+CSI_0
+CSI_1
+CSI_2
+CSI_3
+CSI_4
+CSI_5
+CSI_6
+CSI_7
+CSI_8
+CSI_9
+CSI_10
+CSI_11
+CSI_12
+CSI_13
+CSI_14
+CSI_15
+CSI_16
+CSI_17
+CSI_18
+CSI_19
+CSI_20
+CSI_21
+CSI_22
+CSI_23
+CSI_24
+CSI_25
+CSI_26
+CSI_27
+CSI_28
+CSI_29
+CSI_30
+CSI_31
+CSI_32
+CSI_33
+CSI_34
+CSI_35
+CSI_36
+CSI_37
+CSI_38
+CSI_39
+CSI_40
+CSI_41
+CSI_42
+CSI_43
+CSI_44
+CSI_45
+CSI_46
+CSI_47
+CSI_48
+CSI_49
+CSI_50
+CSI_51
+CSI_52
+CSI_53
+CSI_54
+CSI_55
+CSI_56
+CSI_57
+CSI_58
+CSI_59
+CSI_60
+CSI_61
+CSI_62
+CSI_63
+CSI_64
+CSI_65
+CSI_66
+CSI_67
+CSI_68
+CSI_69
+CSI_70
+CSI_71
+CSI_72
+CSI_73
+CSI_74
+CSI_75
+CSI_76
+CSI_77
+CSI_78
+CSI_79
+CSI_80
+CSI_81
+CSI_82
+CSI_83
+CSI_84
+CSI_85
+CSI_86
+CSI_87
+CSI_88
+CSI_89
+CSI_90
+CSI_91
+CSI_92
+CSI_93
+CSI_94
+CSI_95
+CSI_96
+CSI_97
+CSI_98
+CSI_99
+CSI_100
+CSI_101
+CSI_102
+CSI_103
+CSI_104
+CSI_105
+CSI_106
+CSI_107
+	MENU
+	CLDSC
+	CLMNUN
+	CLMNU1
+CLEO MENU
+CLOSE
+CSI_0
+CSI_1
+CSI_2
+CSI_3
+CSI_4
+CSI_5
+CSI_6
+CSI_7
+CSI_8
+CSI_9
+CSI_10
+CSI_11
+CSI_12
+CSI_13
+CSI_14
+CSI_15
+CSI_16
+CSI_17
+CSI_18
+CSI_19
+CSI_20
+CSI_21
+CSI_22
+CSI_23
+CSI_24
+CSI_25
+CSI_26
+CSI_27
+CSI_28
+CSI_29
+CSI_30
+CSI_31
+CSI_32
+CSI_33
+CSI_34
+CSI_35
+CSI_36
+CSI_37
+CSI_38
+CSI_39
+CSI_40
+CSI_41
+CSI_42
+CSI_43
+CSI_44
+CSI_45
+CSI_46
+CSI_47
+CSI_48
+CSI_49
+CSI_50
+CSI_51
+CSI_52
+CSI_53
+CSI_54
+CSI_55
+CSI_56
+CSI_57
+CSI_58
+CSI_59
+CSI_60
+CSI_61
+CSI_62
+CSI_63
+CSI_64
+CSI_65
+CSI_66
+CSI_67
+CSI_68
+CSI_69
+CSI_70
+CSI_71
+CSI_72
+CSI_73
+CSI_74
+CSI_75
+CSI_76
+CSI_77
+CSI_78
+CSI_79
+CSI_80
+CSI_81
+CSI_82
+CSI_83
+CSI_84
+CSI_85
+CSI_86
+CSI_87
+CSI_88
+CSI_89
+CSI_90
+CSI_91
+CSI_92
+CSI_93
+CSI_94
+CSI_95
+CSI_96
+CSI_97
+CSI_98
+CSI_99
+CSI_100
+CSI_101
+CSI_102
+CSI_103
+CSI_104
+CSI_105
+CSI_106
+CSI_107
+CLDSC
+CLDSCL
+CLMNUN
+CLMNU1
+CLEO MENU
+CLOSE
+CSI_0
+CSI_1
+CSI_2
+CSI_3
+CSI_4
+CSI_5
+CSI_6
+CSI_7
+CSI_8
+CSI_9
+CSI_10
+CSI_11
+CSI_12
+CSI_13
+CSI_14
+CSI_15
+CSI_16
+CSI_17
+CSI_18
+CSI_19
+CSI_20
+CSI_21
+CSI_22
+CSI_23
+CSI_24
+CSI_25
+CSI_26
+CSI_27
+CSI_28
+CSI_29
+CSI_30
+CSI_31
+CSI_32
+CSI_33
+CSI_34
+CSI_35
+CSI_36
+CSI_37
+CSI_38
+CSI_39
+CSI_40
+CSI_41
+CSI_42
+CSI_43
+CSI_44
+CSI_45
+CSI_46
+CSI_47
+CSI_48
+CSI_49
+CSI_50
+CSI_51
+CSI_52
+CSI_53
+CSI_54
+CSI_55
+CSI_56
+CSI_57
+CSI_58
+CSI_59
+CSI_60
+CSI_61
+CSI_62
+CSI_63
+CSI_64
+CSI_65
+CSI_66
+CSI_67
+CSI_68
+CSI_69
+CSI_70
+CSI_71
+CSI_72
+CSI_73
+CSI_74
+CSI_75
+CSI_76
+CSI_77
+CSI_78
+CSI_79
+CSI_80
+CSI_81
+CSI_82
+CSI_83
+CSI_84
+CSI_85
+CSI_86
+CSI_87
+CSI_88
+CSI_89
+CSI_90
+CSI_91
+CSI_92
+CSI_93
+CSI_94
+CSI_95
+CSI_96
+CSI_97
+CSI_98
+CSI_99
+CSI_100
+CSI_101
+CSI_102
+CSI_103
+CSI_104
+CSI_105
+CSI_106
+CSI_107
+GCC: (GNU) 4.6 20120106 (prerelease)
+gold 1.10
+aeabi
+ARM v7
+.init_array
+.fini_array
+.ARM.exidx
+.text
+.comment
+.rel.plt
+.ARM.attributes
+.dynstr
+.data.rel.ro
+.rel.dyn
+.note.gnu.gold-version
+.dynsym
+.hash
+.dynamic
+.ARM.extab
+.shstrtab
+.rodata
+.data

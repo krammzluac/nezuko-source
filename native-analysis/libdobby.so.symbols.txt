@@ -1,0 +1,44 @@
+
+Symbol table '.dynsym' contains 41 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZdlPv
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     6: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND _Znwj
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strlen_chk@LIBC (2)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND __vsnprintf_chk@LIBC (2)
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND feof@LIBC (2)
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgets@LIBC (2)
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND getc@LIBC (2)
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+    16: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncpy@LIBC (2)
+    19: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND sysconf@LIBC (2)
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+    23: 00000000     0 FUNC    GLOBAL DEFAULT  UND mprotect@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND stat@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND open@LIBC (2)
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+    32: 000054b5   114 FUNC    GLOBAL DEFAULT   14 DobbyCodePatch
+    33: 0000469d   164 FUNC    GLOBAL DEFAULT   14 DobbyInstrument
+    34: 00004795   180 FUNC    GLOBAL DEFAULT   14 DobbyHook
+    35: 00005569    28 FUNC    GLOBAL DEFAULT   14 dobby_disable_near_branch_trampoline
+    36: 000041f5    10 FUNC    GLOBAL DEFAULT   14 common_closure_bridge_handler
+    37: 00004bb5    12 FUNC    GLOBAL DEFAULT   14 DobbyGetVersion
+    38: 00004bc1    56 FUNC    GLOBAL DEFAULT   14 DobbyDestroy
+    39: 00005535    52 FUNC    GLOBAL DEFAULT   14 dobby_enable_near_branch_trampoline
+    40: 00005a87    32 FUNC    GLOBAL DEFAULT   14 DobbySymbolResolver

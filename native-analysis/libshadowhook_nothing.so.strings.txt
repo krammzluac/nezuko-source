@@ -1,0 +1,7 @@
+libshadowhook_nothing.so
+.dynstr
+.dynsym
+.hash
+.relro_padding
+.dynamic
+.shstrtab

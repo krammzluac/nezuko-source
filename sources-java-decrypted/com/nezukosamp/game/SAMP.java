@@ -1,0 +1,126 @@
+package com.nezukosamp.game;
+
+import android.content.res.AssetManager;
+import android.os.Build;
+import android.os.Bundle;
+import android.util.Log;
+import android.widget.Toast;
+import com.nezukosamp.game.ui.UI;
+import com.rockstargames.gtasa.GTASA;
+import java.util.Objects;
+import r6.a;
+
+/* JADX INFO: loaded from: classes.dex */
+public class SAMP extends GTASA {
+    private static final String TAG = "SAMP";
+    public UI ui;
+
+    static {
+        try {
+            System.loadLibrary("NezukoSA-MP");
+            System.loadLibrary("samp");
+        } catch (ExceptionInInitializerError | UnsatisfiedLinkError e9) {
+            String strA = "SAMP";
+            String message = e9.getMessage();
+            Objects.requireNonNull(message);
+            Log.e(strA, message);
+        }
+    }
+
+    private native void initializeSAMP(UI ui, AssetManager assetManager);
+
+    private native boolean multiTouchEvent4Ex(int i9, int i10, int i11, int i12, int i13, int i14, int i15, int i16, int i17, int i18);
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarGamepad, com.wardrumstudios.utils.WarBase, com.nvidia.devtech.NvEventQueueActivity, androidx.fragment.app.u, androidx.activity.m, h2.m, android.app.Activity
+    public void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        Toast.makeText(this, "SA-MP Mobile Started", 1).show();
+        if (getSharedPreferences("samp_settings", 0).getBoolean("cleo_scripts", false)) {
+            try {
+                System.loadLibrary("CLEO");
+            } catch (ExceptionInInitializerError | UnsatisfiedLinkError e9) {
+                String strA = "SAMP";
+                String message = e9.getMessage();
+                Objects.requireNonNull(message);
+                Log.e(strA, message);
+            }
+        }
+        if (getSharedPreferences("samp_settings", 0).getBoolean("aml_scripts", false)) {
+            try {
+                System.loadLibrary("AML");
+            } catch (ExceptionInInitializerError | UnsatisfiedLinkError e10) {
+                String strA2 = "SAMP";
+                String message2 = e10.getMessage();
+                Objects.requireNonNull(message2);
+                Log.e(strA2, message2);
+            }
+        }
+        if (getSharedPreferences("samp_settings", 0).getBoolean("monet_scripts", false)) {
+            try {
+                System.loadLibrary("monetloader");
+            } catch (ExceptionInInitializerError | UnsatisfiedLinkError e11) {
+                String strA3 = "SAMP";
+                String message3 = e11.getMessage();
+                Objects.requireNonNull(message3);
+                Log.e(strA3, message3);
+            }
+        }
+        UI ui = new UI(this);
+        this.ui = ui;
+        ui.initializeUI();
+        try {
+            initializeSAMP(this.ui, getAssets());
+        } catch (UnsatisfiedLinkError e12) {
+            String strA4 = "SAMP";
+            String message4 = e12.getMessage();
+            Objects.requireNonNull(message4);
+            Log.e(strA4, message4);
+        }
+        if (getSharedPreferences("samp_settings", 0).getBoolean("fullscreen", false)) {
+            int i9 = Build.VERSION.SDK_INT;
+            if (i9 >= 30) {
+                getWindow().getAttributes().layoutInDisplayCutoutMode = 3;
+            } else if (i9 >= 28) {
+                getWindow().getAttributes().layoutInDisplayCutoutMode = 1;
+            }
+            hideSystemUI();
+        }
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarGamepad, com.wardrumstudios.utils.WarBase, com.nvidia.devtech.NvEventQueueActivity, d.p, androidx.fragment.app.u, android.app.Activity
+    public void onDestroy() {
+        Log.i("SAMP", "**** onDestroy");
+        super.onDestroy();
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarBase, com.nvidia.devtech.NvEventQueueActivity, androidx.fragment.app.u, android.app.Activity
+    public void onPause() {
+        Log.i("SAMP", "**** onPause");
+        super.onPause();
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.nvidia.devtech.NvEventQueueActivity, android.app.Activity
+    public void onRestart() {
+        Log.i("SAMP", "**** onRestart");
+        super.onRestart();
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarBase, com.nvidia.devtech.NvEventQueueActivity, androidx.fragment.app.u, android.app.Activity
+    public void onResume() {
+        Log.i("SAMP", "**** onResume");
+        super.onResume();
+        this.ui.onResume();
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarBase, d.p, androidx.fragment.app.u, android.app.Activity
+    public void onStart() {
+        Log.i("SAMP", "**** onStart");
+        super.onStart();
+    }
+
+    @Override // com.rockstargames.gtasa.GTASA, com.wardrumstudios.utils.WarMedia, com.wardrumstudios.utils.WarBase, com.nvidia.devtech.NvEventQueueActivity, d.p, androidx.fragment.app.u, android.app.Activity
+    public void onStop() {
+        Log.i("SAMP", "**** onStop");
+        super.onStop();
+    }
+}

@@ -1,0 +1,913 @@
+
+Symbol table '.dynsym' contains 910 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16chrono12steady_clock3nowEv
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (2)
+     5: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __stack_chk_guard@LIBC (2)
+     6: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk111this_thread9sleep_forERKNS_6chrono8durationIxNS_5ratioILx1ELx1000000000EEEEE
+     7: 00000000     0 FUNC    GLOBAL DEFAULT  UND __vsnprintf_chk@LIBC (2)
+     8: 00000000     0 FUNC    GLOBAL DEFAULT  UND dladdr@LIBC (3)
+     9: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZdlPv
+    10: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_end_cleanup
+    11: 00000000     0 FUNC    GLOBAL DEFAULT  UND __gxx_personality_v0
+    12: 00000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+    13: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_allocate_exception
+    14: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_throw
+    15: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_free_exception
+    16: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTISt12length_error
+    17: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt12length_errorD1Ev
+    18: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt11logic_errorC2EPKc
+    19: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVSt12length_error
+    20: 00000000     0 FUNC    GLOBAL DEFAULT  UND _Znwj
+    21: 00000000     0 FUNC    GLOBAL DEFAULT  UND atoi@LIBC (2)
+    22: 00000000     0 FUNC    GLOBAL DEFAULT  UND exit@LIBC (2)
+    23: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+    24: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115__thread_structC1Ev
+    25: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_create@LIBC (2)
+    26: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16thread6detachEv
+    27: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16threadD1Ev
+    28: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk120__throw_system_errorEiPKc
+    29: 00000000     0 FUNC    GLOBAL DEFAULT  UND strchr@LIBC (2)
+    30: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strncpy_chk@LIBC (2)
+    31: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncpy@LIBC (2)
+    32: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcasecmp@LIBC (2)
+    33: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk119__thread_local_dataEv
+    34: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+    35: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115__thread_structD1Ev
+    36: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    37: 00000000     0 FUNC    GLOBAL DEFAULT  UND usleep@LIBC (2)
+    38: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_exit@LIBC (2)
+    39: 00000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+    40: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (2)
+    41: 00000000     0 FUNC    GLOBAL DEFAULT  UND DobbyHook
+    42: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVN10__cxxabiv117__class_type_infoE
+    43: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVN10__cxxabiv120__si_class_type_infoE
+    44: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEjPKcj
+    45: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcj
+    46: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strlen_chk@LIBC (2)
+    47: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_guard_acquire
+    48: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_guard_release
+    49: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_guard_abort
+    50: 00000000     0 FUNC    GLOBAL DEFAULT  UND __vsprintf_chk@LIBC (2)
+    51: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettimeofday@LIBC (2)
+    52: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigemptyset@LIBC (2)
+    53: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+    54: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (3)
+    55: 00000000     0 FUNC    GLOBAL DEFAULT  UND _exit@LIBC (2)
+    56: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_begin_catch
+    57: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_end_catch
+    58: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZSt9terminatev
+    59: 00000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (2)
+    60: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt20bad_array_new_lengthC1Ev
+    61: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTISt20bad_array_new_length
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt20bad_array_new_lengthD1Ev
+    63: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTISt12out_of_range
+    64: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt12out_of_rangeD1Ev
+    65: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVSt12out_of_range
+    66: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNKSt6__ndk18ios_base6getlocEv
+    67: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNKSt6__ndk16locale9use_facetERNS0_2idE
+    68: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16localeD1Ev
+    69: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (2)
+    70: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk14stoiERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPji
+    71: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk14stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPj
+    72: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZNSt6__ndk15ctypeIcE2idE
+    73: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE5closeEv
+    74: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk18ios_base5clearEj
+    75: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEED1Ev
+    76: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED2Ev
+    77: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk19basic_iosIcNS_11char_traitsIcEEED2Ev
+    78: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTTNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+    79: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk18ios_base4initEPv
+    80: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEEC1Ev
+    81: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE4openEPKcj
+    82: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVNSt6__ndk114basic_ifstreamIcNS_11char_traitsIcEEEE
+    83: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEf
+    84: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE3putEc
+    85: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE5flushEv
+    86: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEi
+    87: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED2Ev
+    88: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTTNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+    89: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVNSt6__ndk114basic_ofstreamIcNS_11char_traitsIcEEEE
+    90: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEE6sentryC1ERS3_b
+    91: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc
+    92: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_rethrow
+    93: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_
+    94: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev
+    95: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk18ios_base33__set_badbit_and_consider_rethrowEv
+    96: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5eraseEjj
+    97: 00000000     0 FUNC    GLOBAL DEFAULT  UND time@LIBC (2)
+    98: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpid@LIBC (2)
+    99: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk19to_stringEy
+   100: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk19to_stringEi
+   101: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_
+   102: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk19to_stringEx
+   103: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_
+   104: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoull@LIBC (2)
+   105: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVSt9exception
+   106: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTISt9exception
+   107: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt9exceptionD1Ev
+   108: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev
+   109: 00000000     0 FUNC    GLOBAL DEFAULT  UND access@LIBC (2)
+   110: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEj
+   111: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtoll@LIBC (2)
+   112: 00000000     0 FUNC    GLOBAL DEFAULT  UND __memcpy_chk@LIBC (2)
+   113: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_PKEY_new_raw_public_key@OPENSSL_3.0.0 (4)
+   114: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_MD_CTX_new@OPENSSL_3.0.0 (4)
+   115: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_DigestVerifyInit@OPENSSL_3.0.0 (4)
+   116: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_DigestVerify@OPENSSL_3.0.0 (4)
+   117: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_MD_CTX_free@OPENSSL_3.0.0 (4)
+   118: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_PKEY_free@OPENSSL_3.0.0 (4)
+   119: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEjc
+   120: 00000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+   121: 00000000     0 FUNC    GLOBAL DEFAULT  UND close@LIBC (2)
+   122: 00000000     0 FUNC    GLOBAL DEFAULT  UND __open_2@LIBC (2)
+   123: 00000000     0 FUNC    GLOBAL DEFAULT  UND lseek@LIBC (2)
+   124: 00000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+   125: 00000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+   126: 00000000     0 FUNC    GLOBAL DEFAULT  UND inflateInit2_
+   127: 00000000     0 FUNC    GLOBAL DEFAULT  UND inflate
+   128: 00000000     0 FUNC    GLOBAL DEFAULT  UND inflateEnd
+   129: 00000000     0 FUNC    GLOBAL DEFAULT  UND rand@LIBC (2)
+   130: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_detach@LIBC (2)
+   131: 00000000     0 FUNC    GLOBAL DEFAULT  UND sleep@LIBC (2)
+   132: 00000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+   133: 00000000     0 FUNC    GLOBAL DEFAULT  UND fread@LIBC (2)
+   134: 00000000     0 FUNC    GLOBAL DEFAULT  UND fclose@LIBC (2)
+   135: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strcpy_chk@LIBC (2)
+   136: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt11logic_errorC2ERKNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+   137: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVSt16invalid_argument
+   138: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTISt16invalid_argument
+   139: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt16invalid_argumentD1Ev
+   140: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk15mutex4lockEv
+   141: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk15mutex6unlockEv
+   142: 00000000     0 FUNC    GLOBAL DEFAULT  UND shutdown@LIBC (2)
+   143: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk15mutexD1Ev
+   144: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115recursive_mutexD1Ev
+   145: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_pton@LIBC (2)
+   146: 00000000     0 FUNC    GLOBAL DEFAULT  UND socket@LIBC (2)
+   147: 00000000     0 FUNC    GLOBAL DEFAULT  UND getaddrinfo@LIBC (2)
+   148: 00000000     0 FUNC    GLOBAL DEFAULT  UND setsockopt@LIBC (2)
+   149: 00000000     0 FUNC    GLOBAL DEFAULT  UND fcntl@LIBC (2)
+   150: 00000000     0 FUNC    GLOBAL DEFAULT  UND connect@LIBC (2)
+   151: 00000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+   152: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockopt@LIBC (2)
+   153: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt9exceptionD2Ev
+   154: 00000000     0 FUNC    GLOBAL DEFAULT  UND poll@LIBC (2)
+   155: 00000000     0 FUNC    GLOBAL DEFAULT  UND freeaddrinfo@LIBC (2)
+   156: 00000000     0 FUNC    GLOBAL DEFAULT  UND recvfrom@LIBC (2)
+   157: 00000000     0 FUNC    GLOBAL DEFAULT  UND sendto@LIBC (2)
+   158: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpeername@LIBC (2)
+   159: 00000000     0 FUNC    GLOBAL DEFAULT  UND getnameinfo@LIBC (2)
+   160: 00000000     0 FUNC    GLOBAL DEFAULT  UND getsockname@LIBC (2)
+   161: 00000000     0 FUNC    GLOBAL DEFAULT  UND TLS_client_method@OPENSSL_3.0.0 (5)
+   162: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_new@OPENSSL_3.0.0 (5)
+   163: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_ctrl@OPENSSL_3.0.0 (5)
+   164: 00000000     0 FUNC    GLOBAL DEFAULT  UND ERR_get_error@OPENSSL_3.0.0 (4)
+   165: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_free@OPENSSL_3.0.0 (5)
+   166: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_default_passwd_cb_userdata@OPENSSL_3.0.0 (5)
+   167: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_use_certificate_chain_file@OPENSSL_3.0.0 (5)
+   168: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_use_PrivateKey_file@OPENSSL_3.0.0 (5)
+   169: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_shutdown@OPENSSL_3.0.0 (5)
+   170: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_free@OPENSSL_3.0.0 (5)
+   171: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_ctrl@OPENSSL_3.0.0 (5)
+   172: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk111__call_onceERVmPvPFvS2_E
+   173: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_get_ex_data@OPENSSL_3.0.0 (5)
+   174: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_verify@OPENSSL_3.0.0 (5)
+   175: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_new@OPENSSL_3.0.0 (5)
+   176: 00000000     0 FUNC    GLOBAL DEFAULT  UND BIO_new_socket@OPENSSL_3.0.0 (4)
+   177: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_set_bio@OPENSSL_3.0.0 (5)
+   178: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_verify_result@OPENSSL_3.0.0 (5)
+   179: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get1_peer_certificate@OPENSSL_3.0.0 (5)
+   180: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get0_param@OPENSSL_3.0.0 (5)
+   181: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_VERIFY_PARAM_set_hostflags@OPENSSL_3.0.0 (4)
+   182: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_VERIFY_PARAM_set1_host@OPENSSL_3.0.0 (4)
+   183: 00000000     0 FUNC    GLOBAL DEFAULT  UND CRYPTO_get_ex_new_index@OPENSSL_3.0.0 (4)
+   184: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_load_verify_locations@OPENSSL_3.0.0 (5)
+   185: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_default_verify_paths@OPENSSL_3.0.0 (5)
+   186: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_rbio@OPENSSL_3.0.0 (5)
+   187: 00000000     0 FUNC    GLOBAL DEFAULT  UND BIO_ctrl@OPENSSL_3.0.0 (4)
+   188: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_connect@OPENSSL_3.0.0 (5)
+   189: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_error@OPENSSL_3.0.0 (5)
+   190: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_check_ip_asc@OPENSSL_3.0.0 (4)
+   191: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_check_host@OPENSSL_3.0.0 (4)
+   192: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_ex_data_X509_STORE_CTX_idx@OPENSSL_3.0.0 (5)
+   193: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_CTX_get_ex_data@OPENSSL_3.0.0 (4)
+   194: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_SSL_CTX@OPENSSL_3.0.0 (5)
+   195: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk119__shared_weak_count14__release_weakEv
+   196: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_CTX_get_current_cert@OPENSSL_3.0.0 (4)
+   197: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_CTX_get_error_depth@OPENSSL_3.0.0 (4)
+   198: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_CTX_get_error@OPENSSL_3.0.0 (4)
+   199: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_verify_cert_error_string@OPENSSL_3.0.0 (4)
+   200: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_is_server@OPENSSL_3.0.0 (5)
+   201: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_get_verify_mode@OPENSSL_3.0.0 (5)
+   202: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_free@OPENSSL_3.0.0 (4)
+   203: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk19to_stringEj
+   204: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_peek@OPENSSL_3.0.0 (5)
+   205: 00000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (2)
+   206: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcspn@LIBC (2)
+   207: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEED2Ev
+   208: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED1Ev
+   209: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEEC2Ev
+   210: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEEE
+   211: 00000000     0 FUNC    GLOBAL DEFAULT  UND __emutls_get_address
+   212: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_thread_atexit
+   213: 00000000     0 FUNC    GLOBAL DEFAULT  UND ceilf@LIBC (6)
+   214: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112__next_primeEj
+   215: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEj
+   216: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED2Ev
+   217: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTTNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   218: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVNSt6__ndk115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   219: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113random_deviceclEv
+   220: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113random_deviceD1Ev
+   221: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVNSt6__ndk118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   222: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_sha256@OPENSSL_3.0.0 (4)
+   223: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_sha512@OPENSSL_3.0.0 (4)
+   224: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_md5@OPENSSL_3.0.0 (4)
+   225: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_DigestInit_ex@OPENSSL_3.0.0 (4)
+   226: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_DigestUpdate@OPENSSL_3.0.0 (4)
+   227: 00000000     0 FUNC    GLOBAL DEFAULT  UND EVP_DigestFinal_ex@OPENSSL_3.0.0 (4)
+   228: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk113random_deviceC2ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+   229: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_pending@OPENSSL_3.0.0 (5)
+   230: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_read@OPENSSL_3.0.0 (5)
+   231: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_write@OPENSSL_3.0.0 (5)
+   232: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115recursive_mutexC1Ev
+   233: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115recursive_mutex4lockEv
+   234: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115recursive_mutex6unlockEv
+   235: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_self@LIBC (2)
+   236: 00000000     0 FUNC    GLOBAL DEFAULT  UND i2d_X509@OPENSSL_3.0.0 (4)
+   237: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_get_cert_store@OPENSSL_3.0.0 (5)
+   238: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_get0_objects@OPENSSL_3.0.0 (4)
+   239: 00000000     0 FUNC    GLOBAL DEFAULT  UND OPENSSL_sk_num@OPENSSL_3.0.0 (4)
+   240: 00000000     0 FUNC    GLOBAL DEFAULT  UND OPENSSL_sk_value@OPENSSL_3.0.0 (4)
+   241: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_OBJECT_get_type@OPENSSL_3.0.0 (4)
+   242: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_OBJECT_get0_X509@OPENSSL_3.0.0 (4)
+   243: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_up_ref@OPENSSL_3.0.0 (4)
+   244: 00000000     0 FUNC    GLOBAL DEFAULT  UND BIO_new_mem_buf@OPENSSL_3.0.0 (4)
+   245: 00000000     0 FUNC    GLOBAL DEFAULT  UND PEM_read_bio_X509@OPENSSL_3.0.0 (4)
+   246: 00000000     0 FUNC    GLOBAL DEFAULT  UND X509_STORE_add_cert@OPENSSL_3.0.0 (4)
+   247: 00000000     0 FUNC    GLOBAL DEFAULT  UND ERR_peek_last_error@OPENSSL_3.0.0 (4)
+   248: 00000000     0 FUNC    GLOBAL DEFAULT  UND BIO_free@OPENSSL_3.0.0 (4)
+   249: 00000000     0 FUNC    GLOBAL DEFAULT  UND ERR_clear_error@OPENSSL_3.0.0 (4)
+   250: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_ex_data@OPENSSL_3.0.0 (5)
+   251: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_options@OPENSSL_3.0.0 (5)
+   252: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_set_num_tickets@OPENSSL_3.0.0 (5)
+   253: 00000000     0 FUNC    GLOBAL DEFAULT  UND SSL_CTX_get_verify_mode@OPENSSL_3.0.0 (5)
+   254: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk119__shared_weak_countD2Ev
+   255: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVN10__cxxabiv120__function_type_infoE
+   256: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVN10__cxxabiv119__pointer_type_infoE
+   257: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNKSt9exception4whatEv
+   258: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE
+   259: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE6setbufEPci
+   260: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7seekdirEj
+   261: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE7seekposENS_4fposI9mbstate_tEEj
+   262: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE4syncEv
+   263: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv
+   264: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPci
+   265: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9underflowEv
+   266: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE5uflowEv
+   267: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE9pbackfailEi
+   268: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk115basic_streambufIcNS_11char_traitsIcEEE8overflowEi
+   269: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTINSt6__ndk115basic_streambufIcNS_11char_traitsIcEEEE
+   270: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNKSt6__ndk119__shared_weak_count13__get_deleterERKSt9type_info
+   271: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTINSt6__ndk119__shared_weak_countE
+   272: 00000000     0 FUNC    GLOBAL DEFAULT  UND atoll@LIBC (2)
+   273: 00000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+   274: 00000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (2)
+   275: 00000000     0 FUNC    GLOBAL DEFAULT  UND floorf@LIBC (6)
+   276: 00000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (2)
+   277: 00000000     0 FUNC    GLOBAL DEFAULT  UND _Znaj
+   278: 00000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_pure_virtual
+   279: 00000000     0 FUNC    GLOBAL DEFAULT  UND localtime@LIBC (2)
+   280: 00000000     0 FUNC    GLOBAL DEFAULT  UND strftime@LIBC (2)
+   281: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strncpy_chk2@LIBC (2)
+   282: 00000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (2)
+   283: 00000000     0 FUNC    GLOBAL DEFAULT  UND strcpy@LIBC (2)
+   284: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7replaceEjjPKcj
+   285: 00000000     0 OBJECT  GLOBAL DEFAULT  UND _ZTVN10__cxxabiv121__vmi_class_type_infoE
+   286: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16thread4joinEv
+   287: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_addr@LIBC (2)
+   288: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZdaPv
+   289: 00000000     0 FUNC    GLOBAL DEFAULT  UND _ZNSt6__ndk16chrono12system_clock3nowEv
+   290: 00000000     0 FUNC    GLOBAL DEFAULT  UND inet_ntoa@LIBC (2)
+   291: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_init@LIBC (2)
+   292: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_setdetachstate@LIBC (2)
+   293: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+   294: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+   295: 00000000     0 FUNC    GLOBAL DEFAULT  UND __memset_chk@LIBC (2)
+   296: 00000000     0 FUNC    GLOBAL DEFAULT  UND fseek@LIBC (2)
+   297: 00000000     0 FUNC    GLOBAL DEFAULT  UND ftell@LIBC (2)
+   298: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_init@LIBC (2)
+   299: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_destroy@LIBC (2)
+   300: 00000000     0 FUNC    GLOBAL DEFAULT  UND bind@LIBC (2)
+   301: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostbyname@LIBC (2)
+   302: 00000000     0 FUNC    GLOBAL DEFAULT  UND gethostname@LIBC (2)
+   303: 00000000     0 FUNC    GLOBAL DEFAULT  UND strrchr@LIBC (2)
+   304: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlerror@LIBC (3)
+   305: 00000000     0 FUNC    GLOBAL DEFAULT  UND powf@LIBC (6)
+   306: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgetc@LIBC (2)
+   307: 00000000     0 FUNC    GLOBAL DEFAULT  UND ungetc@LIBC (2)
+   308: 00000000     0 FUNC    GLOBAL DEFAULT  UND feof@LIBC (2)
+   309: 00000000     0 FUNC    GLOBAL DEFAULT  UND ferror@LIBC (2)
+   310: 00000000     0 FUNC    GLOBAL DEFAULT  UND strtol@LIBC (2)
+   311: 00000000     0 FUNC    GLOBAL DEFAULT  UND ldexpf@LIBC (6)
+   312: 00000000     0 FUNC    GLOBAL DEFAULT  UND qsort@LIBC (2)
+   313: 00000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+   314: 00000000     0 FUNC    GLOBAL DEFAULT  UND strstr@LIBC (2)
+   315: 00000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (2)
+   316: 00000000     0 FUNC    GLOBAL DEFAULT  UND vfprintf@LIBC (2)
+   317: 00000000     0 FUNC    GLOBAL DEFAULT  UND __strchr_chk@LIBC (2)
+   318: 00000000     0 FUNC    GLOBAL DEFAULT  UND sincosf@LIBC (6)
+   319: 00000000     0 FUNC    GLOBAL DEFAULT  UND sysconf@LIBC (2)
+   320: 00000000     0 FUNC    GLOBAL DEFAULT  UND mprotect@LIBC (2)
+   321: 00000000     0 FUNC    GLOBAL DEFAULT  UND fgets@LIBC (2)
+   322: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+   323: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (2)
+   324: 00000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (2)
+   325: 00000000     0 FUNC    GLOBAL DEFAULT  UND getpagesize@LIBC (2)
+   326: 00000000     0 FUNC    WEAK   DEFAULT  UND getauxval@LIBC (2)
+   327: 00000000     0 FUNC    GLOBAL DEFAULT  UND gettid@LIBC (2)
+   328: 00000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (2)
+   329: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigsetjmp@LIBC (2)
+   330: 00000000     0 FUNC    GLOBAL DEFAULT  UND write@LIBC (2)
+   331: 00000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (3)
+   332: 00000000     0 NOTYPE  WEAK   DEFAULT  UND sigaddset64
+   333: 00000000     0 NOTYPE  WEAK   DEFAULT  UND sigismember64
+   334: 00000000     0 NOTYPE  WEAK   DEFAULT  UND sigfillset64
+   335: 00000000     0 NOTYPE  WEAK   DEFAULT  UND sigemptyset64
+   336: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigfillset@LIBC (2)
+   337: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigismember@LIBC (2)
+   338: 00000000     0 FUNC    GLOBAL DEFAULT  UND sigaddset@LIBC (2)
+   339: 00000000     0 FUNC    GLOBAL DEFAULT  UND siglongjmp@LIBC (2)
+   340: 00000000     0 FUNC    GLOBAL DEFAULT  UND strdup@LIBC (2)
+   341: 00000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+   342: 00000000     0 FUNC    GLOBAL DEFAULT  UND prctl@LIBC (2)
+   343: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_rdlock@LIBC (2)
+   344: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_unlock@LIBC (2)
+   345: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_wrlock@LIBC (2)
+   346: 00000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (2)
+   347: 00000000     0 FUNC    GLOBAL DEFAULT  UND strlcpy@LIBC (2)
+   348: 00000000     0 FUNC    GLOBAL DEFAULT  UND fstat@LIBC (2)
+   349: 00000000     0 FUNC    GLOBAL DEFAULT  UND __read_chk@LIBC (2)
+   350: 00000000     0 FUNC    WEAK   DEFAULT  UND dl_iterate_phdr@LIBC (3)
+   351: 00000000     0 FUNC    GLOBAL DEFAULT  UND rewind@LIBC (2)
+   352: 00000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (2)
+   353: 00000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (2)
+   354: 00000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (2)
+   355: 00000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (2)
+   356: 00029865    37 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFvvEEE
+   357: 0013684c     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFbjjEEE
+   358: 000fdde1   372 FUNC    GLOBAL DEFAULT   16 shadowhook_proxy_android_linker_soinfo_call_destructors
+   359: 00128b77    54 FUNC    GLOBAL DEFAULT   16 silk_interpolate
+   360: 0010bd21   788 FUNC    GLOBAL DEFAULT   16 silk_shell_encoder
+   361: 00107485    46 FUNC    GLOBAL DEFAULT   16 opus_packet_get_nb_frames
+   362: 00102b9d   132 FUNC    GLOBAL DEFAULT   16 sh_txx_fix_addr
+   363: 0002f540    97 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtEEE
+   364: 000faa7d   112 FUNC    GLOBAL DEFAULT   16 shadowhook_intercept_func_addr
+   365: 00104f99    46 FUNC    GLOBAL DEFAULT   16 xdl_info
+   366: 00035b30     3 OBJECT  GLOBAL DEFAULT   13 silk_LTP_vq_sizes
+   367: 0010a63f     4 FUNC    GLOBAL DEFAULT   16 silk_resampler_private_up2_HQ_wrapper
+   368: 0010db85  2600 FUNC    GLOBAL DEFAULT   16 silk_decode_core
+   369: 00109dd5    86 FUNC    GLOBAL DEFAULT   16 silk_bwexpander
+   370: 00036022    24 OBJECT  GLOBAL DEFAULT   13 silk_Lag_range_stage3
+   371: 0011a185    28 FUNC    GLOBAL DEFAULT   16 encode_size
+   372: 0002f485     5 OBJECT  WEAK   DEFAULT   13 _ZTSFvvE
+   373: 00104513    40 FUNC    GLOBAL DEFAULT   16 xdl_open
+   374: 0011f739   206 FUNC    GLOBAL DEFAULT   16 silk_ana_filt_bank_1
+   375: 0010b415   252 FUNC    GLOBAL DEFAULT   16 silk_stereo_decode_pred
+   376: 0002f5ea    72 OBJECT  WEAK   DEFAULT   13 _ZTSFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+   377: 00105891    32 FUNC    GLOBAL DEFAULT   16 xdl_linker_lock
+   378: 0011309b    78 FUNC    GLOBAL DEFAULT   16 bitexact_cos
+   379: 0003ece9   128 FUNC    GLOBAL DEFAULT   16 Java_com_nezukosamp_game_ui_UI_sendDirectInput
+   380: 00100949    12 FUNC    GLOBAL DEFAULT   16 sh_recorder_get_recordable
+   381: 00109e2b   392 FUNC    GLOBAL DEFAULT   16 silk_LPC_analysis_filter
+   382: 000fb1b1    54 FUNC    GLOBAL DEFAULT   16 sh_util_ends_with
+   383: 000fb061     4 FUNC    GLOBAL DEFAULT   16 shadowhook_get_return_address
+   384: 00128e29   736 FUNC    GLOBAL DEFAULT   16 silk_NLSF_encode
+   385: 00105fc9    64 FUNC    GLOBAL DEFAULT   16 xdl_util_get_pagesize
+   386: 00120325    16 FUNC    GLOBAL DEFAULT   16 silk_stereo_encode_mid_only
+   387: 000fb565    86 FUNC    GLOBAL DEFAULT   16 sh_util_write
+   388: 00104f6d    34 FUNC    GLOBAL DEFAULT   16 xdl_addr_clean
+   389: 00130c6b     4 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_destroy
+   390: 0010005d     4 FUNC    GLOBAL DEFAULT   16 sh_ref_uninit
+   391: 000fb3b5    12 FUNC    GLOBAL DEFAULT   16 sh_util_get_page_size
+   392: 000fe979    70 FUNC    GLOBAL DEFAULT   16 shadowhook_interceptor_caller
+   393: 0011f89d   318 FUNC    GLOBAL DEFAULT   16 check_control_input
+   394: 000349fa    12 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_2_3_COEFS_LQ
+   395: 000fb3d1    20 FUNC    GLOBAL DEFAULT   16 sh_util_page_end
+   396: 001023b9    12 FUNC    GLOBAL DEFAULT   16 sh_enter_alloc
+   397: 001161e5    56 FUNC    GLOBAL DEFAULT   16 isqrt32
+   398: 0003ec3d    68 FUNC    GLOBAL DEFAULT   16 Java_com_nezukosamp_game_SAMP_initializeSAMP
+   399: 0003ec81   104 FUNC    GLOBAL DEFAULT   16 Java_com_nezukosamp_game_ui_UI_keyboardSend
+   400: 00100061     4 FUNC    GLOBAL DEFAULT   16 sh_ref_lock
+   401: 00100729    20 FUNC    GLOBAL DEFAULT   16 sh_hub_disallow_reentrant
+   402: 0012105d   274 FUNC    GLOBAL DEFAULT   16 silk_HP_variable_cutoff
+   403: 0010b511    28 FUNC    GLOBAL DEFAULT   16 silk_stereo_decode_mid_only
+   404: 000fcb05   500 FUNC    GLOBAL DEFAULT   16 sh_trampo_alloc_between
+   405: 0010c7f3   132 FUNC    GLOBAL DEFAULT   16 ec_enc_bits
+   406: 0010da73    72 FUNC    GLOBAL DEFAULT   16 silk_insertion_sort_increasing_all_values_int16
+   407: 001034f1    16 FUNC    GLOBAL DEFAULT   16 sh_a32_absolute_jump
+   408: 000fef59   532 FUNC    GLOBAL DEFAULT   16 sh_switch_intercept
+   409: 00127029  1008 FUNC    GLOBAL DEFAULT   16 silk_quant_LTP_gains
+   410: 00126bdd   146 FUNC    GLOBAL DEFAULT   16 silk_corrVector_FIX
+   411: 001361d0     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFbPKcS3_EEE
+   412: 000fa789    28 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_name_2
+   413: 0011da45  4532 FUNC    GLOBAL DEFAULT   16 silk_Encode
+   414: 00123181   884 FUNC    GLOBAL DEFAULT   16 silk_find_pitch_lags_FIX
+   415: 00135fb0     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFbvEEE
+   416: 001019e5    96 FUNC    GLOBAL DEFAULT   16 sh_inst_free_after_dlclose
+   417: 000fbbb5    68 FUNC    GLOBAL DEFAULT   16 sh_util_snprintf
+   418: 000fe2c5   136 FUNC    GLOBAL DEFAULT   16 sh_linker_register_dl_init_callback
+   419: 000fa325     4 FUNC    GLOBAL DEFAULT   16 shadowhook_get_debuggable
+   420: 00104615    82 FUNC    GLOBAL DEFAULT   16 xdl_open2
+   421: 00105bb5   612 FUNC    GLOBAL DEFAULT   16 xdl_lzma_decompress
+   422: 00126069   500 FUNC    GLOBAL DEFAULT   16 silk_schur64
+   423: 0010e7c1   152 FUNC    GLOBAL DEFAULT   16 celt_decoder_init
+   424: 00034ad8    32 OBJECT  GLOBAL DEFAULT   13 silk_stereo_pred_quant_Q13
+   425: 00035f6e    44 OBJECT  GLOBAL DEFAULT   13 silk_CB_lags_stage2
+   426: 00127625   270 FUNC    GLOBAL DEFAULT   16 silk_LTP_analysis_filter_FIX
+   427: 000fc489    54 FUNC    GLOBAL DEFAULT   16 sh_safe_mmap
+   428: 001119dd   208 FUNC    GLOBAL DEFAULT   16 quant_fine_energy
+   429: 00035f9a   136 OBJECT  GLOBAL DEFAULT   13 silk_CB_lags_stage3
+   430: 0011a21f   862 FUNC    GLOBAL DEFAULT   16 opus_packet_parse_impl
+   431: 001037f9   604 FUNC    GLOBAL DEFAULT   16 sh_t16_rewrite
+   432: 000fdf55   880 FUNC    GLOBAL DEFAULT   16 sh_linker_init
+   433: 00121e15   564 FUNC    GLOBAL DEFAULT   16 silk_stereo_quant_pred
+   434: 0003ed69    22 FUNC    GLOBAL DEFAULT   16 Java_com_nvidia_devtech_NvEventQueueActivity_onNativeKeyEvent
+   435: 0011d96d     4 FUNC    GLOBAL DEFAULT   16 opus_encoder_destroy
+   436: 000fb415     6 FUNC    GLOBAL DEFAULT   16 sh_util_clear_cache
+   437: 00108f75    46 FUNC    GLOBAL DEFAULT   16 silk_PLC_Reset
+   438: 00035f4c     6 OBJECT  GLOBAL DEFAULT   13 silk_CB_lags_stage2_10_ms
+   439: 0010350f    16 FUNC    GLOBAL DEFAULT   16 sh_a32_relative_jump
+   440: 000fb0dd    32 FUNC    GLOBAL DEFAULT   16 sh_errno_reset
+   441: 000fc7b1   188 FUNC    GLOBAL DEFAULT   16 sh_xdl_sym
+   442: 0010b1a9   508 FUNC    GLOBAL DEFAULT   16 ec_dec_uint
+   443: 0011217b   152 FUNC    GLOBAL DEFAULT   16 ec_laplace_decode
+   444: 00117611   864 FUNC    GLOBAL DEFAULT   16 celt_pitch_xcorr_c
+   445: 00111331  1036 FUNC    GLOBAL DEFAULT   16 quant_coarse_energy
+   446: 00103d0f   116 FUNC    GLOBAL DEFAULT   16 sh_task_create_intercept_by_target_addr
+   447: 000fb059     4 FUNC    GLOBAL DEFAULT   16 shadowhook_allow_reentrant
+   448: 00034b48     6 OBJECT  GLOBAL DEFAULT   13 silk_uniform6_iCDF
+   449: 0002a08d    42 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFbPKcS3_EEE
+   450: 000fe7d1   208 FUNC    GLOBAL DEFAULT   16 sh_linker_get_addr_info_by_handle
+   451: 000fe8ab    52 FUNC    GLOBAL DEFAULT   16 sh_linker_copy_addr_info
+   452: 000fa331     4 FUNC    GLOBAL DEFAULT   16 shadowhook_set_recordable
+   453: 0011ec39   120 FUNC    GLOBAL DEFAULT   16 silk_VAD_Init
+   454: 000fb11d    40 FUNC    GLOBAL DEFAULT   16 sh_errno_get
+   455: 000fb191    32 FUNC    GLOBAL DEFAULT   16 sh_util_starts_with
+   456: 00105485   276 FUNC    GLOBAL DEFAULT   16 xdl_iterate_phdr_impl
+   457: 0010afcd    46 FUNC    GLOBAL DEFAULT   16 ec_decode
+   458: 00034abd    11 OBJECT  GLOBAL DEFAULT   13 silk_pitch_contour_NB_iCDF
+   459: 000fc9ad    24 FUNC    GLOBAL DEFAULT   16 sh_island_init
+   460: 0010b52d   772 FUNC    GLOBAL DEFAULT   16 silk_decode_indices
+   461: 00034b56     7 OBJECT  GLOBAL DEFAULT   13 silk_NLSF_EXT_iCDF
+   462: 00129689   352 FUNC    GLOBAL DEFAULT   16 silk_residual_energy_FIX
+   463: 0002c546    38 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFbjjEEE
+   464: 00137044    12 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+   465: 000fb83d   888 FUNC    GLOBAL DEFAULT   16 sh_util_vsnprintf
+   466: 000fe67d    20 FUNC    GLOBAL DEFAULT   16 sh_linker_free_addr_info
+   467: 00103d83   106 FUNC    GLOBAL DEFAULT   16 sh_task_create_intercept_by_sym_name
+   468: 001059c9   252 FUNC    GLOBAL DEFAULT   16 xdl_linker_force_dlopen
+   469: 0010b01f   134 FUNC    GLOBAL DEFAULT   16 ec_dec_update
+   470: 00035b37   180 OBJECT  GLOBAL DEFAULT   13 silk_pulses_per_block_iCDF
+   471: 000faaed   108 FUNC    GLOBAL DEFAULT   16 shadowhook_intercept_sym_addr
+   472: 000fadc5    64 FUNC    GLOBAL DEFAULT   16 shadowhook_dlopen
+   473: 00127419   426 FUNC    GLOBAL DEFAULT   16 silk_VQ_WMat_EC_c
+   474: 00124da5    30 FUNC    GLOBAL DEFAULT   16 silk_scale_vector32_Q26_lshift_18
+   475: 0011a985   174 FUNC    GLOBAL DEFAULT   16 frame_size_select
+   476: 000fe8a1    10 FUNC    GLOBAL DEFAULT   16 sh_linker_close_handle
+   477: 000fadb1    20 FUNC    GLOBAL DEFAULT   16 shadowhook_dump_records
+   478: 00113085    22 FUNC    GLOBAL DEFAULT   16 celt_lcg_rand
+   479: 0010a069   328 FUNC    GLOBAL DEFAULT   16 silk_decoder_set_fs
+   480: 0010d96f   260 FUNC    GLOBAL DEFAULT   16 silk_insertion_sort_decreasing_int16
+   481: 00111295    84 FUNC    GLOBAL DEFAULT   16 init_caps
+   482: 0003af05    52 FUNC    GLOBAL DEFAULT   16 Java_com_nvidia_devtech_NvEventQueueActivity_onCaptureStatusChanged
+   483: 000fb41b    20 FUNC    GLOBAL DEFAULT   16 sh_util_is_thumb32
+   484: 000fc3f5    24 FUNC    GLOBAL DEFAULT   16 sh_safe_pthread_getspecific
+   485: 000fae09    72 FUNC    GLOBAL DEFAULT   16 shadowhook_dlsym
+   486: 0012360d    42 FUNC    GLOBAL DEFAULT   16 silk_autocorr
+   487: 00107285    56 FUNC    GLOBAL DEFAULT   16 opus_packet_get_bandwidth
+   488: 0013123d   360 FUNC    GLOBAL DEFAULT   16 opus_multistream_packet_unpad
+   489: 0011a0a1   114 FUNC    GLOBAL DEFAULT   16 opus_fft_c
+   490: 00034a06    96 OBJECT  GLOBAL DEFAULT   13 silk_resampler_frac_FIR_12
+   491: 00130d2d     4 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_get_nb_frames
+   492: 0002aaf1    40 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFbPKcjEEE
+   493: 00105599    68 FUNC    GLOBAL DEFAULT   16 xdl_iterate_get_full_pathname
+   494: 00034b60    60 OBJECT  GLOBAL DEFAULT   13 silk_Transition_LP_B_Q28
+   495: 00034966    28 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_1_2_COEFS
+   496: 0010899d   348 FUNC    GLOBAL DEFAULT   16 silk_LPC_fit
+   497: 000fbbf9    92 FUNC    GLOBAL DEFAULT   16 sh_util_get_process_uptime
+   498: 00105e7b    48 FUNC    GLOBAL DEFAULT   16 xdl_util_trim_ending
+   499: 000fe3c5   136 FUNC    GLOBAL DEFAULT   16 sh_linker_register_dl_fini_callback
+   500: 000fc86d   160 FUNC    GLOBAL DEFAULT   16 sh_xdl_sym_dynsym
+   501: 000fa18d    12 FUNC    GLOBAL DEFAULT   16 shadowhook_get_version
+   502: 0011d971    10 FUNC    GLOBAL DEFAULT   16 silk_Get_Encoder_Size
+   503: 00100259     6 FUNC    GLOBAL DEFAULT   16 sh_hub_get_trampo_addr
+   504: 00116605   892 FUNC    GLOBAL DEFAULT   16 exp_rotation
+   505: 00109b21   372 FUNC    GLOBAL DEFAULT   16 silk_PLC_glue_frames
+   506: 00034ad4     3 OBJECT  GLOBAL DEFAULT   13 silk_pitch_contour_10_ms_NB_iCDF
+   507: 0002f4d1   111 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+   508: 00103501    14 FUNC    GLOBAL DEFAULT   16 sh_a32_restore_ip
+   509: 00100955    12 FUNC    GLOBAL DEFAULT   16 sh_recorder_set_recordable
+   510: 00105e45    54 FUNC    GLOBAL DEFAULT   16 xdl_util_ends_with
+   511: 000fe9c1   696 FUNC    GLOBAL DEFAULT   16 sh_switch_hook
+   512: 000ff16d   292 FUNC    GLOBAL DEFAULT   16 sh_switch_unintercept
+   513: 00103a55   336 FUNC    GLOBAL DEFAULT   16 sh_t16_parse_it
+   514: 00136ff4    12 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+   515: 001000b5    10 FUNC    GLOBAL DEFAULT   16 sh_ref_is_destroyed
+   516: 0011a7fd   224 FUNC    GLOBAL DEFAULT   16 opus_encoder_create
+   517: 000fb145    28 FUNC    GLOBAL DEFAULT   16 sh_errno_to_errmsg
+   518: 001059b5    20 FUNC    GLOBAL DEFAULT   16 xdl_linker_unlock
+   519: 00137a94    12 OBJECT  GLOBAL DEFAULT   18 silk_LTP_vq_gain_ptrs_Q7
+   520: 00123885  3480 FUNC    GLOBAL DEFAULT   16 silk_pitch_analysis_core
+   521: 00137050     8 OBJECT  WEAK   DEFAULT   18 _ZTIFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+   522: 00130925   800 FUNC    GLOBAL DEFAULT   16 opus_custom_encoder_ctl
+   523: 00116edd   428 FUNC    GLOBAL DEFAULT   16 stereo_itheta
+   524: 0011f9dd  1612 FUNC    GLOBAL DEFAULT   16 silk_control_encoder
+   525: 00102e91  1288 FUNC    GLOBAL DEFAULT   16 sh_a32_rewrite
+   526: 000fb315   160 FUNC    GLOBAL DEFAULT   16 sh_util_init
+   527: 0010073d    88 FUNC    GLOBAL DEFAULT   16 sh_hub_get_prev_func
+   528: 00101481   116 FUNC    GLOBAL DEFAULT   16 sh_recorder_trace_append
+   529: 00113a0f    98 FUNC    GLOBAL DEFAULT   16 haar1
+   530: 00034904    58 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_3_4_COEFS
+   531: 00109fb3   182 FUNC    GLOBAL DEFAULT   16 silk_sum_sqr_shift
+   532: 001202a1   132 FUNC    GLOBAL DEFAULT   16 silk_stereo_encode_pred
+   533: 001035a4   204 FUNC    GLOBAL DEFAULT   16 shadowhook_interceptor_glue_vfpv3d16
+   534: 000fc309   192 FUNC    GLOBAL DEFAULT   16 sh_safe_init
+   535: 00116369   156 FUNC    GLOBAL DEFAULT   16 celt_rcp
+   536: 00107ff9  1588 FUNC    GLOBAL DEFAULT   16 silk_CNG
+   537: 001291d1  1208 FUNC    GLOBAL DEFAULT   16 silk_NLSF_del_dec_quant
+   538: 00108af9   126 FUNC    GLOBAL DEFAULT   16 silk_bwexpander_32
+   539: 00102c21    20 FUNC    GLOBAL DEFAULT   16 sh_a32_get_rewrite_inst_len
+   540: 00122c3d   604 FUNC    GLOBAL DEFAULT   16 silk_LP_variable_cutoff
+   541: 00111d99   116 FUNC    GLOBAL DEFAULT   16 unquant_fine_energy
+   542: 000fa329     4 FUNC    GLOBAL DEFAULT   16 shadowhook_set_debuggable
+   543: 0011aa33   572 FUNC    GLOBAL DEFAULT   16 compute_stereo_width
+   544: 001072cb    48 FUNC    GLOBAL DEFAULT   16 opus_decode
+   545: 001046a7   382 FUNC    GLOBAL DEFAULT   16 xdl_sym
+   546: 00104d0d     6 FUNC    GLOBAL DEFAULT   16 xdl_addr
+   547: 00130c71   188 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_cat
+   548: 00101625    68 FUNC    GLOBAL DEFAULT   16 sh_inst_rehook
+   549: 00137a20    40 OBJECT  GLOBAL DEFAULT   18 silk_NLSF_CB_WB
+   550: 0010a4e9   342 FUNC    GLOBAL DEFAULT   16 silk_resampler_private_up2_HQ
+   551: 000fa199   364 FUNC    GLOBAL DEFAULT   16 shadowhook_init
+   552: 000fbc55    18 FUNC    GLOBAL DEFAULT   16 sh_util_get_stable_timestamp
+   553: 000fcac9     4 FUNC    GLOBAL DEFAULT   16 sh_island_cleanup_after_dlclose
+   554: 000fa391     4 FUNC    GLOBAL DEFAULT   16 shadowhook_to_errmsg
+   555: 0010b125   132 FUNC    GLOBAL DEFAULT   16 ec_dec_icdf
+   556: 00034b43     5 OBJECT  GLOBAL DEFAULT   13 silk_uniform5_iCDF
+   557: 00034b28     5 OBJECT  GLOBAL DEFAULT   13 silk_NLSF_interpolation_factor_iCDF
+   558: 00124de3    34 FUNC    GLOBAL DEFAULT   16 silk_inner_prod16_aligned_64_c
+   559: 0002f5a1    73 OBJECT  WEAK   DEFAULT   13 _ZTSPFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE
+   560: 00131059   144 FUNC    GLOBAL DEFAULT   16 opus_packet_pad
+   561: 00100069    34 FUNC    GLOBAL DEFAULT   16 sh_ref_increment_count
+   562: 000fa7a5    28 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_name_callback
+   563: 00104667    64 FUNC    GLOBAL DEFAULT   16 xdl_close
+   564: 001005c9   184 FUNC    GLOBAL DEFAULT   16 sh_hub_add_proxy
+   565: 00137a7c    12 OBJECT  GLOBAL DEFAULT   18 silk_LTP_gain_BITS_Q5_ptrs
+   566: 000299dc    37 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFbvEEE
+   567: 000fcafd     8 FUNC    GLOBAL DEFAULT   16 sh_trampo_alloc
+   568: 001005ad    28 FUNC    GLOBAL DEFAULT   16 sh_hub_is_proxy_duplicated
+   569: 00108fa3   578 FUNC    GLOBAL DEFAULT   16 silk_PLC
+   570: 0011a5a1    92 FUNC    GLOBAL DEFAULT   16 opus_encoder_get_size
+   571: 001023d5    24 FUNC    GLOBAL DEFAULT   16 sh_t32_get_rewrite_inst_len
+   572: 000fb5bd   640 FUNC    GLOBAL DEFAULT   16 sh_util_localtime_r
+   573: 0010057d    48 FUNC    GLOBAL DEFAULT   16 sh_hub_destroy
+   574: 00104f8f    10 FUNC    GLOBAL DEFAULT   16 xdl_iterate_phdr
+   575: 00113847   456 FUNC    GLOBAL DEFAULT   16 spreading_decision
+   576: 00111aad   334 FUNC    GLOBAL DEFAULT   16 quant_energy_finalise
+   577: 00034b1d     2 OBJECT  GLOBAL DEFAULT   13 silk_lsb_iCDF
+   578: 00128bad   368 FUNC    GLOBAL DEFAULT   16 silk_process_NLSFs
+   579: 0011a57d    34 FUNC    GLOBAL DEFAULT   16 opus_packet_parse
+   580: 001006e1     4 FUNC    GLOBAL DEFAULT   16 sh_hub_get_proxy_count
+   581: 00111e0d   264 FUNC    GLOBAL DEFAULT   16 unquant_energy_finalise
+   582: 00129109   200 FUNC    GLOBAL DEFAULT   16 silk_NLSF_VQ
+   583: 00125e45   548 FUNC    GLOBAL DEFAULT   16 silk_warped_autocorrelation_FIX_c
+   584: 000fd485   180 FUNC    GLOBAL DEFAULT   16 sh_elf_cleanup_after_dlclose
+   585: 00100961   424 FUNC    GLOBAL DEFAULT   16 sh_recorder_add_op
+   586: 000fa5c1   104 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_addr_2
+   587: 000faca5    28 FUNC    GLOBAL DEFAULT   16 shadowhook_intercept_sym_name_callback
+   588: 00104d15   300 FUNC    GLOBAL DEFAULT   16 xdl_addr4
+   589: 0010d4bf    24 FUNC    GLOBAL DEFAULT   16 silk_gains_ID
+   590: 001297e9   804 FUNC    GLOBAL DEFAULT   16 silk_process_gains_FIX
+   591: 0013101b    30 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_out_range
+   592: 000fe961    24 FUNC    GLOBAL DEFAULT   16 sh_switch_init
+   593: 000fa629    26 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_name
+   594: 0010e859  3832 FUNC    GLOBAL DEFAULT   16 celt_decode_with_ec
+   595: 0010c8df    30 FUNC    GLOBAL DEFAULT   16 ec_enc_shrink
+   596: 00102b13    42 FUNC    GLOBAL DEFAULT   16 sh_t32_absolute_jump
+   597: 0011d97b   202 FUNC    GLOBAL DEFAULT   16 silk_InitEncoder
+   598: 0003ad49   444 FUNC    GLOBAL DEFAULT   16 Java_com_nvidia_devtech_NvEventQueueActivity_mouseButtonEvent
+   599: 001018dd   264 FUNC    GLOBAL DEFAULT   16 sh_inst_unhook
+   600: 0010affb    36 FUNC    GLOBAL DEFAULT   16 ec_decode_bin
+   601: 0012c3bd   144 FUNC    GLOBAL DEFAULT   16 silk_control_SNR
+   602: 00123639   440 FUNC    GLOBAL DEFAULT   16 silk_schur
+   603: 00100681    96 FUNC    GLOBAL DEFAULT   16 sh_hub_del_proxy
+   604: 000fca79    56 FUNC    GLOBAL DEFAULT   16 sh_island_free
+   605: 00110e7d    80 FUNC    GLOBAL DEFAULT   16 opus_custom_mode_create
+   606: 00124b95   484 FUNC    GLOBAL DEFAULT   16 silk_resampler_down2_3
+   607: 00137a88    12 OBJECT  GLOBAL DEFAULT   18 silk_LTP_vq_ptrs_Q7
+   608: 00035cb1   152 OBJECT  GLOBAL DEFAULT   13 silk_shell_code_table0
+   609: 00100049    20 FUNC    GLOBAL DEFAULT   16 sh_ref_init
+   610: 0010aee9   228 FUNC    GLOBAL DEFAULT   16 ec_dec_init
+   611: 00116bed   332 FUNC    GLOBAL DEFAULT   16 alg_quant
+   612: 00035d49   152 OBJECT  GLOBAL DEFAULT   13 silk_shell_code_table1
+   613: 001237f1   146 FUNC    GLOBAL DEFAULT   16 silk_k2a
+   614: 00107501    80 FUNC    GLOBAL DEFAULT   16 opus_decoder_get_nb_samples
+   615: 00035944    41 OBJECT  GLOBAL DEFAULT   13 silk_delta_gain_iCDF
+   616: 00035de1   152 OBJECT  GLOBAL DEFAULT   13 silk_shell_code_table2
+   617: 00101a45    88 FUNC    GLOBAL DEFAULT   16 sh_inst_build_glue_launcher
+   618: 00103ba5    24 FUNC    GLOBAL DEFAULT   16 sh_t16_rewrite_it_else
+   619: 00100795    40 FUNC    GLOBAL DEFAULT   16 sh_hub_get_return_address
+   620: 00103bcf   116 FUNC    GLOBAL DEFAULT   16 sh_task_create_hook_by_target_addr
+   621: 00105ead   284 FUNC    GLOBAL DEFAULT   16 xdl_util_get_api_level
+   622: 00035e79   152 OBJECT  GLOBAL DEFAULT   13 silk_shell_code_table3
+   623: 00121ded    38 FUNC    GLOBAL DEFAULT   16 silk_inner_prod_aligned_scale
+   624: 00130c51    26 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_create
+   625: 000fc4e1    36 FUNC    GLOBAL DEFAULT   16 sh_safe_prctl
+   626: 0011a113   114 FUNC    GLOBAL DEFAULT   16 opus_ifft_c
+   627: 00127735   604 FUNC    GLOBAL DEFAULT   16 silk_find_LPC_FIX
+   628: 0011a1a1   126 FUNC    GLOBAL DEFAULT   16 opus_packet_get_samples_per_frame
+   629: 000fc0fd   136 FUNC    GLOBAL DEFAULT   16 bytesig_unprotect
+   630: 00100261    40 FUNC    GLOBAL DEFAULT   16 sh_hub_pop_stack
+   631: 001130e9   116 FUNC    GLOBAL DEFAULT   16 bitexact_log2tan
+   632: 0010a1b1   588 FUNC    GLOBAL DEFAULT   16 silk_resampler_init
+   633: 001220c9  2932 FUNC    GLOBAL DEFAULT   16 silk_encode_frame_FIX
+   634: 0003ed81    20 FUNC    GLOBAL DEFAULT   16 JNI_OnLoad
+   635: 001000c1   308 FUNC    GLOBAL DEFAULT   16 sh_ref_delayed_destroy
+   636: 00100579     4 FUNC    GLOBAL DEFAULT   16 sh_hub_get_orig_addr
+   637: 00113391   440 FUNC    GLOBAL DEFAULT   16 denormalise_bands
+   638: 0003ad35    18 FUNC    GLOBAL DEFAULT   16 Java_com_nvidia_devtech_NvEventQueueActivity_updateCursorPos
+   639: 000fb1e9   288 FUNC    GLOBAL DEFAULT   16 sh_util_get_api_level
+   640: 001023a1    24 FUNC    GLOBAL DEFAULT   16 sh_enter_init
+   641: 001014f5     6 FUNC    GLOBAL DEFAULT   16 sh_recorder_trace_backup_len
+   642: 00116d39   288 FUNC    GLOBAL DEFAULT   16 alg_unquant
+   643: 00126c6f   954 FUNC    GLOBAL DEFAULT   16 silk_corrMatrix_FIX
+   644: 00101545   224 FUNC    GLOBAL DEFAULT   16 sh_inst_hook
+   645: 0010b0a5   128 FUNC    GLOBAL DEFAULT   16 ec_dec_bit_logp
+   646: 0010c731   194 FUNC    GLOBAL DEFAULT   16 ec_enc_uint
+   647: 00107fb1    72 FUNC    GLOBAL DEFAULT   16 silk_CNG_Reset
+   648: 00035beb   162 OBJECT  GLOBAL DEFAULT   13 silk_pulses_per_block_BITS_Q5
+   649: 00127991  3004 FUNC    GLOBAL DEFAULT   16 silk_burg_modified_c
+   650: 00103520   132 FUNC    GLOBAL DEFAULT   16 shadowhook_interceptor_glue
+   651: 0003824a    25 OBJECT  GLOBAL DEFAULT   13 eMeans
+   652: 0012625d   166 FUNC    GLOBAL DEFAULT   16 silk_k2a_Q16
+   653: 00029736    31 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk117bad_function_callE
+   654: 000fb309    12 FUNC    GLOBAL DEFAULT   16 sh_util_get_arm_cpu_features
+   655: 00107551    10 FUNC    GLOBAL DEFAULT   16 silk_Get_Decoder_Size
+   656: 001072bd    14 FUNC    GLOBAL DEFAULT   16 opus_packet_get_nb_channels
+   657: 0010e5ad   490 FUNC    GLOBAL DEFAULT   16 silk_stereo_MS_to_LR
+   658: 0010862d   880 FUNC    GLOBAL DEFAULT   16 silk_NLSF2A
+   659: 000fc045   184 FUNC    GLOBAL DEFAULT   16 bytesig_protect
+   660: 000fc90d   160 FUNC    GLOBAL DEFAULT   16 sh_xdl_sym_symtab
+   661: 00116465   158 FUNC    GLOBAL DEFAULT   16 celt_sqrt
+   662: 0010cb39   476 FUNC    GLOBAL DEFAULT   16 silk_encode_signs
+   663: 00137a70    12 OBJECT  GLOBAL DEFAULT   18 silk_LTP_gain_iCDF_ptrs
+   664: 00034b3f     4 OBJECT  GLOBAL DEFAULT   13 silk_uniform4_iCDF
+   665: 000fb161    24 FUNC    GLOBAL DEFAULT   16 sh_log_get_debuggable
+   666: 000fae99    72 FUNC    GLOBAL DEFAULT   16 shadowhook_dlsym_symtab
+   667: 00110f11   900 FUNC    GLOBAL DEFAULT   16 comb_filter
+   668: 00119281   666 FUNC    GLOBAL DEFAULT   16 clt_mdct_backward_c
+   669: 00126305  1156 FUNC    GLOBAL DEFAULT   16 silk_find_pred_coefs_FIX
+   670: 000fa349    68 FUNC    GLOBAL DEFAULT   16 shadowhook_set_disable
+   671: 001234f5   280 FUNC    GLOBAL DEFAULT   16 silk_apply_sine_window
+   672: 00106009    88 FUNC    GLOBAL DEFAULT   16 opus_decoder_get_size
+   673: 0002f443    60 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+   674: 000fd721   464 FUNC    GLOBAL DEFAULT   16 shadowhook_proxy_android_linker_soinfo_call_constructors
+   675: 000fa7c1    28 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_name_callback_2
+   676: 00105e25    32 FUNC    GLOBAL DEFAULT   16 xdl_util_starts_with
+   677: 0010d575   268 FUNC    GLOBAL DEFAULT   16 silk_NLSF_decode
+   678: 0012016d   308 FUNC    GLOBAL DEFAULT   16 silk_control_audio_bandwidth
+   679: 001132ad   228 FUNC    GLOBAL DEFAULT   16 normalise_bands
+   680: 00118c31   560 FUNC    GLOBAL DEFAULT   16 _celt_autocorr
+   681: 00111bfd   412 FUNC    GLOBAL DEFAULT   16 unquant_coarse_energy
+   682: 001219c5  1064 FUNC    GLOBAL DEFAULT   16 silk_stereo_find_predictor
+   683: 00103ca9   102 FUNC    GLOBAL DEFAULT   16 sh_task_create_hook_by_sym_name
+   684: 000faf3d    92 FUNC    GLOBAL DEFAULT   16 shadowhook_unregister_dl_init_callback
+   685: 00120335   832 FUNC    GLOBAL DEFAULT   16 silk_encode_indices
+   686: 0013dad8     4 OBJECT  GLOBAL DEFAULT   25 sh_log_priority
+   687: 0012c511   194 FUNC    GLOBAL DEFAULT   16 celt_preemphasis
+   688: 00110ca9   468 FUNC    GLOBAL DEFAULT   16 opus_custom_decoder_ctl
+   689: 00112215  3608 FUNC    GLOBAL DEFAULT   16 clt_compute_allocation
+   690: 00034b9c    40 OBJECT  GLOBAL DEFAULT   13 silk_Transition_LP_A_Q28
+   691: 0011ecb1  2696 FUNC    GLOBAL DEFAULT   16 silk_VAD_GetSA_Q8_c
+   692: 00128d1d   268 FUNC    GLOBAL DEFAULT   16 silk_NLSF_VQ_weights_laroia
+   693: 00136fc8    44 OBJECT  WEAK   DEFAULT   18 _ZTVNSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+   694: 00136fb8    16 OBJECT  WEAK   DEFAULT   18 _ZTIPFvvE
+   695: 000fc459    24 FUNC    GLOBAL DEFAULT   16 sh_safe_pthread_mutex_unlock
+   696: 00034b11     2 OBJECT  GLOBAL DEFAULT   13 silk_stereo_only_code_mid_iCDF
+   697: 00035c8d    18 OBJECT  GLOBAL DEFAULT   13 silk_rate_levels_iCDF
+   698: 0002f4c9     8 OBJECT  WEAK   DEFAULT   13 _ZTSPDoFvvE
+   699: 00116405    96 FUNC    GLOBAL DEFAULT   16 celt_rsqrt_norm
+   700: 00034a66    32 OBJECT  GLOBAL DEFAULT   13 silk_pitch_lag_iCDF
+   701: 00035b33     4 OBJECT  GLOBAL DEFAULT   13 silk_max_pulses_table
+   702: 0010b831   130 FUNC    GLOBAL DEFAULT   16 silk_NLSF_unpack
+   703: 00135f1c    12 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk117bad_function_callE
+   704: 00136270     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFvPKcS3_EEE
+   705: 0002f48a    63 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__funcIPDoFvvENS_9allocatorIS3_EEFvvEEE
+   706: 000fb42f    12 FUNC    GLOBAL DEFAULT   16 sh_util_arm_expand_imm
+   707: 001120a9   210 FUNC    GLOBAL DEFAULT   16 ec_laplace_encode
+   708: 0010758d  2544 FUNC    GLOBAL DEFAULT   16 silk_Decode
+   709: 0012b461  3932 FUNC    GLOBAL DEFAULT   16 silk_NSQ_c
+   710: 0010aced   508 FUNC    GLOBAL DEFAULT   16 silk_resampler_private_IIR_FIR
+   711: 000ff481   388 FUNC    GLOBAL DEFAULT   16 sh_switch_free_after_dlclose
+   712: 0010c035   848 FUNC    GLOBAL DEFAULT   16 silk_shell_decoder
+   713: 0011a5fd   512 FUNC    GLOBAL DEFAULT   16 opus_encoder_init
+   714: 00130d31   746 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_out_range_impl
+   715: 00137010    44 OBJECT  WEAK   DEFAULT   18 _ZTVNSt6__ndk110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtENS5_ISB_EESA_EE
+   716: 0010c579   212 FUNC    GLOBAL DEFAULT   16 ec_enc_bit_logp
+   717: 0010c877   104 FUNC    GLOBAL DEFAULT   16 ec_enc_patch_initial_bits
+   718: 0010755b    48 FUNC    GLOBAL DEFAULT   16 silk_InitDecoder
+   719: 00137a18     8 OBJECT  GLOBAL DEFAULT   18 silk_LBRR_flags_iCDF_ptr
+   720: 0002f47f     6 OBJECT  WEAK   DEFAULT   13 _ZTSPFvvE
+   721: 000fb43d   296 FUNC    GLOBAL DEFAULT   16 sh_util_write_inst
+   722: 0010c3af   238 FUNC    GLOBAL DEFAULT   16 ec_encode
+   723: 000fccf9   108 FUNC    GLOBAL DEFAULT   16 sh_trampo_free
+   724: 0003822a    32 OBJECT  GLOBAL DEFAULT   13 tf_select_table
+   725: 00124af1   164 FUNC    GLOBAL DEFAULT   16 silk_resampler_down2
+   726: 000fb3e5    48 FUNC    GLOBAL DEFAULT   16 sh_util_mprotect
+   727: 000fe6f5   220 FUNC    GLOBAL DEFAULT   16 sh_linker_get_addr_info_by_name
+   728: 000fa595    44 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_sym_addr
+   729: 000fb05d     4 FUNC    GLOBAL DEFAULT   16 shadowhook_disallow_reentrant
+   730: 0011715d   432 FUNC    GLOBAL DEFAULT   16 decode_pulses
+   731: 00116e59   132 FUNC    GLOBAL DEFAULT   16 renormalise_vector
+   732: 00122e99   264 FUNC    GLOBAL DEFAULT   16 silk_biquad_alt_stride1
+   733: 001072fd   388 FUNC    GLOBAL DEFAULT   16 opus_decoder_ctl
+   734: 0010cf71   384 FUNC    GLOBAL DEFAULT   16 silk_decode_frame
+   735: 00035c9f    18 OBJECT  GLOBAL DEFAULT   13 silk_rate_levels_BITS_Q5
+   736: 0010d86f   256 FUNC    GLOBAL DEFAULT   16 silk_insertion_sort_increasing
+   737: 00117ee9  1084 FUNC    GLOBAL DEFAULT   16 remove_doubling
+   738: 00034b36     6 OBJECT  GLOBAL DEFAULT   13 silk_LTPScales_table_Q14
+   739: 0010d681   494 FUNC    GLOBAL DEFAULT   16 silk_NLSF_stabilize
+   740: 00124d79    44 FUNC    GLOBAL DEFAULT   16 silk_scale_copy_vector16
+   741: 0002a237    42 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFvPKcS3_EEE
+   742: 000fc471    24 FUNC    GLOBAL DEFAULT   16 sh_safe_abort
+   743: 00103c45   100 FUNC    GLOBAL DEFAULT   16 sh_task_destroy
+   744: 00035f52    24 OBJECT  GLOBAL DEFAULT   13 silk_CB_lags_stage3_10_ms
+   745: 000fb3c1    16 FUNC    GLOBAL DEFAULT   16 sh_util_page_start
+   746: 00111315    28 FUNC    GLOBAL DEFAULT   16 opus_get_version_string
+   747: 00124dc3    32 FUNC    GLOBAL DEFAULT   16 silk_inner_prod_aligned
+   748: 00100065     4 FUNC    GLOBAL DEFAULT   16 sh_ref_unlock
+   749: 0010e797    42 FUNC    GLOBAL DEFAULT   16 celt_decoder_get_size
+   750: 00108b79  1020 FUNC    GLOBAL DEFAULT   16 silk_LPC_inverse_pred_gain_c
+   751: 0010b8b5  1132 FUNC    GLOBAL DEFAULT   16 silk_decode_pulses
+   752: 00034b2e     8 OBJECT  GLOBAL DEFAULT   13 silk_Quantization_Offsets_Q10
+   753: 0011ebf9    64 FUNC    GLOBAL DEFAULT   16 silk_init_encoder
+   754: 000fa315    16 FUNC    GLOBAL DEFAULT   16 shadowhook_get_mode
+   755: 000fa7dd   220 FUNC    GLOBAL DEFAULT   16 shadowhook_unhook
+   756: 000fae05     4 FUNC    GLOBAL DEFAULT   16 shadowhook_dlclose
+   757: 000faff5    92 FUNC    GLOBAL DEFAULT   16 shadowhook_unregister_dl_fini_callback
+   758: 0010c64d   228 FUNC    GLOBAL DEFAULT   16 ec_enc_icdf
+   759: 00135f68     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFvvEEE
+   760: 00136fb0     8 OBJECT  WEAK   DEFAULT   18 _ZTIFvvE
+   761: 000fbc67    54 FUNC    GLOBAL DEFAULT   16 sh_util_match_pathname
+   762: 000fcd65  1548 FUNC    GLOBAL DEFAULT   16 sh_elf_alloc
+   763: 00117971   868 FUNC    GLOBAL DEFAULT   16 pitch_search
+   764: 00034b26     2 OBJECT  GLOBAL DEFAULT   13 silk_type_offset_no_VAD_iCDF
+   765: 0010a3fd   236 FUNC    GLOBAL DEFAULT   16 silk_resampler
+   766: 00113549   766 FUNC    GLOBAL DEFAULT   16 anti_collapse
+   767: 0010b3a5   110 FUNC    GLOBAL DEFAULT   16 ec_dec_bits
+   768: 0010c8fd   570 FUNC    GLOBAL DEFAULT   16 ec_enc_done
+   769: 00118e61  1056 FUNC    GLOBAL DEFAULT   16 clt_mdct_forward_c
+   770: 001074b3    78 FUNC    GLOBAL DEFAULT   16 opus_packet_get_nb_samples
+   771: 000fed69   496 FUNC    GLOBAL DEFAULT   16 sh_switch_unhook
+   772: 001188dd   852 FUNC    GLOBAL DEFAULT   16 celt_iir
+   773: 0010d4d7    64 FUNC    GLOBAL DEFAULT   16 silk_lin2log
+   774: 0010373d    20 FUNC    GLOBAL DEFAULT   16 sh_t16_get_rewrite_inst_len
+   775: 000fd371   276 FUNC    GLOBAL DEFAULT   16 sh_elf_free
+   776: 0010d2dd   338 FUNC    GLOBAL DEFAULT   16 silk_gains_quant
+   777: 0003592c    24 OBJECT  GLOBAL DEFAULT   13 silk_gain_iCDF
+   778: 00034b3c     3 OBJECT  GLOBAL DEFAULT   13 silk_uniform3_iCDF
+   779: 00034a9b    34 OBJECT  GLOBAL DEFAULT   13 silk_pitch_contour_iCDF
+   780: 00107481     4 FUNC    GLOBAL DEFAULT   16 opus_decoder_destroy
+   781: 0010008b    42 FUNC    GLOBAL DEFAULT   16 sh_ref_decrement_count
+   782: 00103670   204 FUNC    GLOBAL DEFAULT   16 shadowhook_interceptor_glue_vfpv3d32
+   783: 000fbeb9   296 FUNC    GLOBAL DEFAULT   16 bytesig_init
+   784: 00034af8    25 OBJECT  GLOBAL DEFAULT   13 silk_stereo_pred_joint_iCDF
+   785: 000fb0cd    16 FUNC    GLOBAL DEFAULT   16 sh_errno_is_invalid
+   786: 001023c5    16 FUNC    GLOBAL DEFAULT   16 sh_enter_free
+   787: 00100f55    80 FUNC    GLOBAL DEFAULT   16 sh_recorder_get
+   788: 000fa52d   104 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_func_addr_2
+   789: 00034b4e     8 OBJECT  GLOBAL DEFAULT   13 silk_uniform8_iCDF
+   790: 0010d517    92 FUNC    GLOBAL DEFAULT   16 silk_log2lin
+   791: 0003493e    40 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_2_3_COEFS
+   792: 000fb179    24 FUNC    GLOBAL DEFAULT   16 sh_log_set_debuggable
+   793: 00034982    40 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_1_3_COEFS
+   794: 00117089   212 FUNC    GLOBAL DEFAULT   16 encode_pulses
+   795: 001362b0     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFvPKcjS3_jEEE
+   796: 000fe34d   120 FUNC    GLOBAL DEFAULT   16 sh_linker_unregister_dl_init_callback
+   797: 00110ecd    66 FUNC    GLOBAL DEFAULT   16 resampling_factor
+   798: 00035f22    42 OBJECT  GLOBAL DEFAULT   13 silk_sign_iCDF
+   799: 00122fa1   480 FUNC    GLOBAL DEFAULT   16 silk_biquad_alt_stride2_c
+   800: 001043c9   324 FUNC    GLOBAL DEFAULT   16 sh_task_undo_and_destroy
+   801: 000fa8b9   108 FUNC    GLOBAL DEFAULT   16 shadowhook_intercept_instr_addr
+   802: 00112049    96 FUNC    GLOBAL DEFAULT   16 ec_tell_frac
+   803: 0010c49d   220 FUNC    GLOBAL DEFAULT   16 ec_encode_bin
+   804: 001183e1   408 FUNC    GLOBAL DEFAULT   16 _celt_lpc
+   805: 000fe8df    52 FUNC    GLOBAL DEFAULT   16 sh_linker_is_addr_in_elf_pt_load
+   806: 00137a48    40 OBJECT  GLOBAL DEFAULT   18 silk_NLSF_CB_NB_MB
+   807: 0010a645  1616 FUNC    GLOBAL DEFAULT   16 silk_resampler_private_down_FIR
+   808: 000fc505   308 FUNC    GLOBAL DEFAULT   16 sh_xdl_open
+   809: 000fad9d    20 FUNC    GLOBAL DEFAULT   16 shadowhook_get_records
+   810: 0011d235   214 FUNC    GLOBAL DEFAULT   16 opus_encode
+   811: 00103bbd    18 FUNC    GLOBAL DEFAULT   16 sh_t16_rewrite_it_then
+   812: 000fc441    24 FUNC    GLOBAL DEFAULT   16 sh_safe_pthread_mutex_lock
+   813: 000fc4bf    34 FUNC    GLOBAL DEFAULT   16 sh_safe_munmap
+   814: 000fb055     4 FUNC    GLOBAL DEFAULT   16 shadowhook_pop_stack
+   815: 0010c385    42 FUNC    GLOBAL DEFAULT   16 ec_enc_init
+   816: 00131039    32 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_out
+   817: 00136704     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFbPKcjjjEEE
+   818: 000fc40d    52 FUNC    GLOBAL DEFAULT   16 sh_safe_pthread_setspecific
+   819: 0012c5d5 10408 FUNC    GLOBAL DEFAULT   16 celt_encode_with_ec
+   820: 00120675  2536 FUNC    GLOBAL DEFAULT   16 silk_encode_pulses
+   821: 0010dabd   200 FUNC    GLOBAL DEFAULT   16 silk_decode_pitch
+   822: 001310e9   104 FUNC    GLOBAL DEFAULT   16 opus_packet_unpad
+   823: 000fae51    72 FUNC    GLOBAL DEFAULT   16 shadowhook_dlsym_dynsym
+   824: 0012c475   156 FUNC    GLOBAL DEFAULT   16 celt_encoder_init
+   825: 0010cd15   604 FUNC    GLOBAL DEFAULT   16 silk_decode_signs
+   826: 00116981   620 FUNC    GLOBAL DEFAULT   16 op_pvq_search_c
+   827: 0003596d     3 OBJECT  GLOBAL DEFAULT   13 silk_LTP_per_index_iCDF
+   828: 00035f11    17 OBJECT  GLOBAL DEFAULT   13 silk_shell_code_table_offsets
+   829: 00106245   780 FUNC    GLOBAL DEFAULT   16 opus_decode_native
+   830: 000fcacd    48 FUNC    GLOBAL DEFAULT   16 sh_trampo_init_mgr
+   831: 00100e55   256 FUNC    GLOBAL DEFAULT   16 sh_recorder_add_unop
+   832: 000faee1    92 FUNC    GLOBAL DEFAULT   16 shadowhook_register_dl_init_callback
+   833: 00035f6a     4 OBJECT  GLOBAL DEFAULT   13 silk_Lag_range_stage3_10_ms
+   834: 000fa395    44 FUNC    GLOBAL DEFAULT   16 shadowhook_hook_func_addr
+   835: 0011315d   336 FUNC    GLOBAL DEFAULT   16 compute_band_energies
+   836: 00118579   364 FUNC    GLOBAL DEFAULT   16 celt_fir_c
+   837: 000347e4   258 OBJECT  GLOBAL DEFAULT   13 silk_LSFCosTab_FIX_Q12
+   838: 001364bc     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFbPKcjEEE
+   839: 000fb0fd    32 FUNC    GLOBAL DEFAULT   16 sh_errno_set
+   840: 000facc1   220 FUNC    GLOBAL DEFAULT   16 shadowhook_unintercept
+   841: 0003acd5    96 FUNC    GLOBAL DEFAULT   16 Java_com_nvidia_devtech_NvEventQueueActivity_mouseMoveEvent
+   842: 00137000    16 OBJECT  WEAK   DEFAULT   18 _ZTIPDoFvvE
+   843: 00102b87    22 FUNC    GLOBAL DEFAULT   16 sh_txx_is_addr_need_fix
+   844: 00100289   460 FUNC    GLOBAL DEFAULT   16 sh_hub_create
+   845: 000fecb1   172 FUNC    GLOBAL DEFAULT   16 sh_switch_hook_invisible
+   846: 0011f809   148 FUNC    GLOBAL DEFAULT   16 silk_sigm_Q15
+   847: 0002bdef    42 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFbPKcjjjEEE
+   848: 00106171   212 FUNC    GLOBAL DEFAULT   16 opus_decoder_create
+   849: 0011951d  2948 FUNC    GLOBAL DEFAULT   16 opus_fft_impl
+   850: 0010d42f   144 FUNC    GLOBAL DEFAULT   16 silk_gains_dequant
+   851: 00034b1f     3 OBJECT  GLOBAL DEFAULT   13 silk_LTPscale_iCDF
+   852: 0002a30d    44 OBJECT  WEAK   DEFAULT   13 _ZTSNSt6__ndk110__function6__baseIFvPKcjS3_jEEE
+   853: 00126789  1108 FUNC    GLOBAL DEFAULT   16 silk_find_LTP_FIX
+   854: 00102b4b    60 FUNC    GLOBAL DEFAULT   16 sh_t32_relative_jump
+   855: 001006e5    20 FUNC    GLOBAL DEFAULT   16 sh_hub_allow_reentrant
+   856: 001112e9    44 FUNC    GLOBAL DEFAULT   16 opus_strerror
+   857: 00034b22     4 OBJECT  GLOBAL DEFAULT   13 silk_type_offset_VAD_iCDF
+   858: 000349aa    40 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_1_4_COEFS
+   859: 001275c5    96 FUNC    GLOBAL DEFAULT   16 silk_LTP_scale_ctrl_FIX
+   860: 00124e05  4160 FUNC    GLOBAL DEFAULT   16 silk_noise_shape_analysis_FIX
+   861: 0012854d  1296 FUNC    GLOBAL DEFAULT   16 silk_A2NLSF
+   862: 00131151   236 FUNC    GLOBAL DEFAULT   16 opus_multistream_packet_pad
+   863: 00136f78    44 OBJECT  WEAK   DEFAULT   18 _ZTVNSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+   864: 001001f5   100 FUNC    GLOBAL DEFAULT   16 sh_hub_record
+   865: 000fe4c5   440 FUNC    GLOBAL DEFAULT   16 sh_linker_get_addr_info_by_addr
+   866: 00102b3d    14 FUNC    GLOBAL DEFAULT   16 sh_t32_restore_ip
+   867: 000fe44d   120 FUNC    GLOBAL DEFAULT   16 sh_linker_unregister_dl_fini_callback
+   868: 000fa305    16 FUNC    GLOBAL DEFAULT   16 shadowhook_get_init_errno
+   869: 0011302d    88 FUNC    GLOBAL DEFAULT   16 hysteresis_decision
+   870: 00113a71  3356 FUNC    GLOBAL DEFAULT   16 quant_all_bands
+   871: 00034a86    21 OBJECT  GLOBAL DEFAULT   13 silk_pitch_delta_iCDF
+   872: 0011a8dd   168 FUNC    GLOBAL DEFAULT   16 downmix_int
+   873: 0013703c     8 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__baseIFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtEEE
+   874: 0011621d   332 FUNC    GLOBAL DEFAULT   16 frac_div32
+   875: 00107f7d    52 FUNC    GLOBAL DEFAULT   16 silk_init_decoder
+   876: 00129b0d  3708 FUNC    GLOBAL DEFAULT   16 silk_NSQ_del_dec_c
+   877: 00106061   272 FUNC    GLOBAL DEFAULT   16 opus_decoder_init
+   878: 000fcab1    24 FUNC    GLOBAL DEFAULT   16 sh_island_free_after_dlclose
+   879: 00103ded    96 FUNC    GLOBAL DEFAULT   16 sh_task_init
+   880: 001049e9   182 FUNC    GLOBAL DEFAULT   16 xdl_dsym
+   881: 00121171  2132 FUNC    GLOBAL DEFAULT   16 silk_stereo_LR_to_MS
+   882: 000fc9c5   180 FUNC    GLOBAL DEFAULT   16 sh_island_alloc
+   883: 00104231   408 FUNC    GLOBAL DEFAULT   16 sh_task_do
+   884: 0010d0f1   492 FUNC    GLOBAL DEFAULT   16 silk_decode_parameters
+   885: 0010ac95    88 FUNC    GLOBAL DEFAULT   16 silk_resampler_private_AR2
+   886: 0011d30d  1632 FUNC    GLOBAL DEFAULT   16 opus_encoder_ctl
+   887: 000fc3c9    44 FUNC    GLOBAL DEFAULT   16 sh_safe_set_orig_addr
+   888: 000fa32d     4 FUNC    GLOBAL DEFAULT   16 shadowhook_get_recordable
+   889: 000fab59    28 FUNC    GLOBAL DEFAULT   16 shadowhook_intercept_sym_name
+   890: 0012c44d    40 FUNC    GLOBAL DEFAULT   16 celt_encoder_get_size
+   891: 00111f15   308 FUNC    GLOBAL DEFAULT   16 amp2Log2
+   892: 00122049   128 FUNC    GLOBAL DEFAULT   16 silk_encode_do_VAD_FIX
+   893: 00130c4b     6 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_init
+   894: 000fa335    20 FUNC    GLOBAL DEFAULT   16 shadowhook_get_disable
+   895: 000fa38d     4 FUNC    GLOBAL DEFAULT   16 shadowhook_get_errno
+   896: 000fb051     4 FUNC    GLOBAL DEFAULT   16 shadowhook_get_prev_func
+   897: 00116503   258 FUNC    GLOBAL DEFAULT   16 celt_cos_norm
+   898: 00136fa4    12 OBJECT  WEAK   DEFAULT   18 _ZTINSt6__ndk110__function6__funcIPFvvENS_9allocatorIS3_EES2_EE
+   899: 0011ac71  8744 FUNC    GLOBAL DEFAULT   16 opus_encode_native
+   900: 00130c45     6 FUNC    GLOBAL DEFAULT   16 opus_repacketizer_get_size
+   901: 00034ac8    12 OBJECT  GLOBAL DEFAULT   13 silk_pitch_contour_10_ms_iCDF
+   902: 0003603a     3 OBJECT  GLOBAL DEFAULT   13 silk_nb_cbk_searchs_stage3
+   903: 00135f28    20 OBJECT  WEAK   DEFAULT   18 _ZTVNSt6__ndk117bad_function_callE
+   904: 00102571  1292 FUNC    GLOBAL DEFAULT   16 sh_t32_rewrite
+   905: 00101461    32 FUNC    GLOBAL DEFAULT   16 sh_recorder_dump
+   906: 000faf99    92 FUNC    GLOBAL DEFAULT   16 shadowhook_register_dl_fini_callback
+   907: 0011730d   772 FUNC    GLOBAL DEFAULT   16 pitch_downsample
+   908: 000349d2    40 OBJECT  GLOBAL DEFAULT   13 silk_Resampler_1_6_COEFS
+   909: 00137058    16 OBJECT  WEAK   DEFAULT   18 _ZTIPFvRKNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEtE

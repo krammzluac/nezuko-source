@@ -1,0 +1,85 @@
+There are 22 section headers, starting at offset 0x183d0:
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .dynsym           DYNSYM          00000114 000114 001630 10   A  2   1  4
+  [ 2] .dynstr           STRTAB          00001744 001744 001558 00   A  0   0  1
+  [ 3] .hash             HASH            00002c9c 002c9c 0009b0 04   A  1   0  4
+  [ 4] .rel.dyn          REL             0000364c 00364c 000dc0 08   A  1   0  4
+  [ 5] .rel.plt          REL             0000440c 00440c 0001e0 08   A  1   6  4
+  [ 6] .plt              PROGBITS        000045ec 0045ec 0002e4 00  AX  0   0  4
+  [ 7] .text             PROGBITS        000048d0 0048d0 00e43c 00  AX  0   0  8
+  [ 8] .ARM.extab        PROGBITS        00012d0c 012d0c 000640 00   A  0   0  4
+  [ 9] .ARM.exidx        ARM_EXIDX       0001334c 01334c 000d40 08  AL  7   0  4
+  [10] .rodata           PROGBITS        0001408c 01408c 001a74 00   A  0   0  4
+  [11] .fini_array       FINI_ARRAY      00017638 016638 000008 00  WA  0   0  4
+  [12] .init_array       INIT_ARRAY      00017640 016640 000020 00  WA  0   0  4
+  [13] .data.rel.ro      PROGBITS        00017660 016660 0006e8 00  WA  0   0  8
+  [14] .dynamic          DYNAMIC         00017d48 016d48 000100 08  WA  2   0  4
+  [15] .got              PROGBITS        00017e4c 016e4c 0001b4 00  WA  0   0  4
+  [16] .data             PROGBITS        00018000 017000 001294 00  WA  0   0  4
+  [17] .bss              NOBITS          00019294 018294 200948 00  WA  0   0  4
+  [18] .comment          PROGBITS        00000000 018294 000026 01  MS  0   0  1
+  [19] .note.gnu.gold-version NOTE            00000000 0182bc 00001c 00      0   0  4
+  [20] .ARM.attributes   ARM_ATTRIBUTES  00000000 0182d8 000032 00      0   0  1
+  [21] .shstrtab         STRTAB          00000000 01830a 0000c5 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), y (purecode), p (processor specific)
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 7 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  PHDR           0x000034 0x00000034 0x00000034 0x000e0 0x000e0 R   0x4
+  LOAD           0x000000 0x00000000 0x00000000 0x15b00 0x15b00 R E 0x1000
+  LOAD           0x016638 0x00017638 0x00017638 0x01c5c 0x2025a4 RW  0x1000
+  DYNAMIC        0x016d48 0x00017d48 0x00017d48 0x00100 0x00100 RW  0x4
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0
+  EXIDX          0x01334c 0x0001334c 0x0001334c 0x00d40 0x00d40 R   0x4
+  GNU_RELRO      0x016638 0x00017638 0x00017638 0x009c8 0x009c8 RW  0x8
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .dynsym .dynstr .hash .rel.dyn .rel.plt .plt .text .ARM.extab .ARM.exidx .rodata 
+   02     .fini_array .init_array .data.rel.ro .dynamic .got .data .bss 
+   03     .dynamic 
+   04     
+   05     .ARM.exidx 
+   06     .fini_array .init_array .data.rel.ro .dynamic .got 
+
+Dynamic section at offset 0x16d48 contains 27 entries:
+  Tag        Type                         Name/Value
+ 0x00000003 (PLTGOT)                     0x17f04
+ 0x00000002 (PLTRELSZ)                   480 (bytes)
+ 0x00000017 (JMPREL)                     0x440c
+ 0x00000014 (PLTREL)                     REL
+ 0x00000011 (REL)                        0x364c
+ 0x00000012 (RELSZ)                      3520 (bytes)
+ 0x00000013 (RELENT)                     8 (bytes)
+ 0x6ffffffa (RELCOUNT)                   437
+ 0x00000006 (SYMTAB)                     0x114
+ 0x0000000b (SYMENT)                     16 (bytes)
+ 0x00000005 (STRTAB)                     0x1744
+ 0x0000000a (STRSZ)                      5464 (bytes)
+ 0x00000004 (HASH)                       0x2c9c
+ 0x00000001 (NEEDED)                     Shared library: [liblog.so]
+ 0x00000001 (NEEDED)                     Shared library: [libstdc++.so]
+ 0x00000001 (NEEDED)                     Shared library: [libm.so]
+ 0x00000001 (NEEDED)                     Shared library: [libc.so]
+ 0x00000001 (NEEDED)                     Shared library: [libdl.so]
+ 0x0000000e (SONAME)                     Library soname: [libCLEO.so]
+ 0x0000001a (FINI_ARRAY)                 0x17638
+ 0x0000001c (FINI_ARRAYSZ)               8 (bytes)
+ 0x00000019 (INIT_ARRAY)                 0x17640
+ 0x0000001b (INIT_ARRAYSZ)               32 (bytes)
+ 0x00000010 (SYMBOLIC)                   0x0
+ 0x0000001e (FLAGS)                      SYMBOLIC BIND_NOW
+ 0x6ffffffb (FLAGS_1)                    Flags: NOW
+ 0x00000000 (NULL)                       0x0
