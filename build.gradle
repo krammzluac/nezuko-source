@@ -1,0 +1,2 @@
+// Skeleton hasil decompile; build terbukti via apktool, lihat README-BUILD.md
+plugins { id 'com.android.application' version '8.5.2' apply false }

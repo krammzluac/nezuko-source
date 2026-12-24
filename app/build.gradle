@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.nezukosamp.game'
+ compileSdk 33
+ defaultConfig { applicationId 'com.nezukosamp.game'; minSdk 21; targetSdk 28; versionCode 103; versionName '1.0.3' }
+ sourceSets { main { java.srcDirs=['../sources-java-decrypted']; res.srcDirs=['../apktool/res']; assets.srcDirs=['../apktool/assets']; jniLibs.srcDirs=['../apktool/lib']; manifest.srcFile '../apktool/AndroidManifest.xml' } }
+}
+dependencies { /* dependensi asli ter-obfuscate R8; skeleton saja */ }
